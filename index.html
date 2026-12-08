@@ -5,7 +5,7 @@
 </style>
 <nav aria-label="专题入口"><a href="#home">知识库首页</a><a href="#graph">知识图谱</a><a href="#concepts">概念表</a><a href="#index">知识元索引</a><a href="#hierarchy">层级总览</a></nav>
 <main><h1>工艺美术运动专题知识库</h1>
-<section id="home"><p>手工艺理想的兴起与流变（1851—1901）</p><p class="stats"><strong>28</strong> 个知识元　<strong>27</strong> 条存储关系</p><p>统计专题清单内两端均入选的有向记录。展示时按关系注释统一四条影响关系的方向，保留原谓词供复核。未录入关系的卡片仍计为知识元。</p><p>底本为 Victor Margolin《世界设计史》第 1 卷第 9、10、12、13 章。</p><a href="#graph">查看网络结构</a></section>
+<section id="home"><p>手工艺理想的兴起与流变（1851—1901）</p><p class="stats"><strong>28</strong> 个知识元　<strong>27</strong> 条存储关系</p><p>统计专题清单内两端均入选的有向记录。展示时按关系注释统一4 条影响关系的方向，保留原谓词供复核。未录入关系的卡片仍计为知识元。</p><p>底本为 Victor Margolin《世界设计史》第 1 卷第 9、10、12、13 章。</p><a href="#graph">查看网络结构</a></section>
 <section id="graph" hidden><h2>知识图谱</h2><div class="controls"><label>网络范围 <select id="scope"><option value="all">全部关系</option><option value="uk">英国工坊与欧陆接受</option><option value="us">美国社团、出版与演讲</option></select></label></div><div class="canvas"><svg id="network" role="group" aria-label="专题关系网络"></svg></div><p id="detail" aria-live="polite">选择节点查看关系、库内谓词与来源行号。</p></section>
 <section id="concepts" hidden><h2>概念表</h2><div id="concept-list"></div></section>
 <section id="index" hidden><h2>知识元索引</h2><label>检索知识元 <input id="query" type="search" placeholder="名称或 ID"></label><div id="unit-list"></div></section>
@@ -46,7 +46,8 @@ function make(parent,tag,attrs,value){
 }
 function draw(){
   svg.replaceChildren();
-  const selected=edges.filter(e=>scope.value==='all'||(scope.value==='us')===/L(22[1579]|23[0-9]|318|335)(\D|$)/.test(e.note) && !e.source.includes('acanthus'));
+  const american=/wright|stickley|craftsman-workshops|boston|chicago|hull-house|triggs|hubbard|roycroft|chapters-history/;
+  const selected=edges.filter(e=>scope.value==='all'||(scope.value==='us')===(american.test(e.source)||american.test(e.target)));
   const ids=new Set(selected.flatMap(e=>[e.source,e.target]));
   const visible=scope.value==='all'?nodes:nodes.filter(n=>ids.has(n.id));
   const points=new Map();
