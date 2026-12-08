@@ -155,7 +155,7 @@ function render(){
  svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+width+' '+height);
  const defs=element(svg,'defs');
  const marker=element(defs,'marker',{id:'arrow',markerWidth:7,markerHeight:7,refX:6,refY:3.5,orient:'auto'});
- element(marker,'path',{d:'M0 0L7 3.5L0 7Z',fill:'#c4a875'});
+ element(marker,'path',{d:'M0 0L7 3.5L0 7Z',fill:'#657e71'});
  layer=element(svg,'g');
  const radius=id=>id===center?24:Math.min(center?16:12,(center?9:3.8)+Math.sqrt(peers.get(id).size)*1.8);
  edgeEls=currentEdges.map(e=>{
@@ -165,7 +165,7 @@ function render(){
   const start=radius(e.source)+1,end=radius(e.target)+2;
   const bend=Math.min(34,distance*.15);
   const mx=(sx+tx)/2-uy*bend,my=(sy+ty)/2+ux*bend;
-  const edge=element(layer,'path',{class:'edge',d:'M '+(sx+ux*start)+' '+(sy+uy*start)+' Q '+mx+' '+my+' '+(tx-ux*end)+' '+(ty-uy*end),fill:'none',stroke:'#b99f70','stroke-width':center?1.45:.85,'stroke-opacity':center?.56:.34,...(center?{'marker-end':'url(#arrow)'}:{})});
+  const edge=element(layer,'path',{class:'edge',d:'M '+(sx+ux*start)+' '+(sy+uy*start)+' Q '+mx+' '+my+' '+(tx-ux*end)+' '+(ty-uy*end),fill:'none',stroke:'#718b7e','stroke-width':center?1.45:.85,'stroke-opacity':center?.56:.34,...(center?{'marker-end':'url(#arrow)'}:{})});
   element(edge,'title',{},e.note);return edge;
  });
  nodeEls=new Map();
@@ -173,9 +173,9 @@ function render(){
   const [x,y]=coords.get(n.id),r=radius(n.id);
   const node=element(layer,'g',{class:'node',tabindex:0,role:'button','aria-label':n.title});
   if(n.id===center){
-   element(node,'circle',{cx:x,cy:y,r:r+8,fill:'none',stroke:'#e4c78b','stroke-width':1.2,'aria-hidden':'true',class:'halo'});
+   element(node,'circle',{cx:x,cy:y,r:r+8,fill:'none',stroke:'#427963','stroke-width':1.2,'aria-hidden':'true',class:'halo'});
   }
-  element(node,'circle',{cx:x,cy:y,r,fill:data.palette[n.type],stroke:n.id===center?'#fae7b7':'#1b2a21','stroke-width':1.1,class:'node-dot'});
+  element(node,'circle',{cx:x,cy:y,r,fill:data.palette[n.type],stroke:n.id===center?'#36644f':'#50695b','stroke-width':1.1,class:'node-dot'});
   if(center||peers.get(n.id).size>=8){
    const label=n.title.split('（')[0];
    const active=n.id===center;
