@@ -9,15 +9,19 @@
 
 按《世界设计史》第 1 卷第 12 章准入账本提取对象，在当前图谱按 ID 去重。关系限两端均在专题范围内的记录。
 
-## 五个网页入口
+## 在线入口（GitHub Pages）
 
-- [知识库首页 HTML 文件](index.html)
-- [知识图谱 HTML 文件](knowledge-graph.html)
-- [概念表 HTML 文件](concept-table.html)
-- [知识元索引 HTML 文件](knowledge/index.html)
-- [层级总览 HTML 文件](knowledge/hierarchy/index.html)
+| 入口 | 地址 |
+| --- | --- |
+| 知识库首页 | [https://g1191694450-alt.github.io/Knowledge-base/](https://g1191694450-alt.github.io/Knowledge-base/) |
+| 知识图谱 | [https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html) |
+| 概念表 | [https://g1191694450-alt.github.io/Knowledge-base/concept-table.html](https://g1191694450-alt.github.io/Knowledge-base/concept-table.html) |
+| 知识元索引 | [https://g1191694450-alt.github.io/Knowledge-base/knowledge/index.html](https://g1191694450-alt.github.io/Knowledge-base/knowledge/index.html) |
+| 层级总览 | [https://g1191694450-alt.github.io/Knowledge-base/knowledge/hierarchy/](https://g1191694450-alt.github.io/Knowledge-base/knowledge/hierarchy/) |
 
-仓库内可直接查看下方网络，以及 [概念表](concepts.md)、[知识元索引](units.md)和[层级总览](#层级总览)。### 在浏览器中打开交互版
+仓库内可直接查看下方网络，以及 [概念表](concepts.md)、[知识元索引](units.md)和[层级总览](#层级总览)。
+
+### 在浏览器中打开交互版
 
 - **本地打开**。点击 [下载完整网页压缩包](https://github.com/g1191694450-alt/Knowledge-base/archive/refs/heads/main.zip)，先解压，再用 Chrome 或 Edge 打开解压目录最外层的 `index.html`。五个页面与 `graph.js`、`styles.css` 需保留原目录结构。
 - **在线发布**。仓库所有者在 [Settings → Pages](https://github.com/g1191694450-alt/Knowledge-base/settings/pages) 选择 `Deploy from a branch`、`main`、`/(root)`，保存后等部署成功，再点 `Visit site`。
