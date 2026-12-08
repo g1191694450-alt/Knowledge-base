@@ -17,7 +17,10 @@
 - [知识元索引 HTML 文件](knowledge/index.html)
 - [层级总览 HTML 文件](knowledge/hierarchy/index.html)
 
-仓库内可直接查看下方网络，以及 [概念表](concepts.md)、[知识元索引](units.md)和[层级总览](#层级总览)。下载仓库并在浏览器打开 index.html 可运行五个独立网页。
+仓库内可直接查看下方网络，以及 [概念表](concepts.md)、[知识元索引](units.md)和[层级总览](#层级总览)。### 在浏览器中打开交互版
+
+- **本地打开**。点击 [下载完整网页压缩包](https://github.com/g1191694450-alt/Knowledge-base/archive/refs/heads/main.zip)，先解压，再用 Chrome 或 Edge 打开解压目录最外层的 `index.html`。五个页面与 `graph.js`、`styles.css` 需保留原目录结构。
+- **在线发布**。仓库所有者在 [Settings → Pages](https://github.com/g1191694450-alt/Knowledge-base/settings/pages) 选择 `Deploy from a branch`、`main`、`/(root)`，保存后等部署成功，再点 `Visit site`。
 
 ## 知识图谱
 
