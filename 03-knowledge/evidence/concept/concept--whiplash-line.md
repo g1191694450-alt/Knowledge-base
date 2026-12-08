@@ -1,0 +1,9 @@
+# 证据：鞭形线（Whiplash Line）
+
+- ku_id：`units/concepts/concept--whiplash-line`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 12 'Art Nouveau and the Urge to Decorate' (Chinese translation).
+- 说明：第 12 章第一遍写回，引文为 `full-ch12.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-concept--whiplash-line-001 | units/concepts/concept--whiplash-line | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L200-L242 | 在新艺术中的地位很大程度上是因为他对鞭形<br>线从植物世界向有着曲线美的铁支架的转化，<br>这种形式成为他几个建筑的中心主旨。他在布<br>鲁塞尔为比利时工人阶级做了很多家居设计，<br>他为工程师和同胞共济会设计的住所塔塞尔公<br>馆(Hotel Tassel) ——埃米尔-塔赛尔(Emile<br>Tassel)——依然是他的建筑设计中最被人所屡<br>屡提及的。霍塔试图创造一种一体化的室内设计,<br>鞭形线不仅在铁栏杆上很明显，从一楼到二楼的<br>弧形楼梯上也是如此，在灯具，甚至天窗彩绘玻<br>璃上也有一些图案(图12.01 )。<br>霍塔的铁卷须是英国设计哲学的对立面，<br>尤其是拉斯金和查尔斯•伊斯特列克(Charles<br>图12.01:维克多•霍塔，塔赛尔旅馆台阶，布鲁塞尔，1893年。<br>版权信息：The Wolfsonjan ~ Florida International University,<br>Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,<br>XB1990.1561.1, Photo: David Almeida<br>Eastlake)忠诚于材料的断言。根据他们的观点，<br>铁不能表现得像植物茎秆一样柔顺。但霍塔的思<br>想来源不在英国的设计思想中。他对铁的恣意<br>使用更多地与象征主义者对技巧的理念相关， 292<br>而不是对室内设计准则的忠诚。对于霍塔的表<br>现性室内设计而言的一个很好的先例是法国作<br>家于斯曼(J. K. Huysman )的小说 《逆天》(/<br>rebours) o故事的主人公是一个自我隔绝在纯<br>净的房子里，将他的生活用于培育感觉的男人。<br>但与于斯曼的英雄德•泽森特(Des Esseintes)<br>的颓废不同，霍塔保持了一种潜在的理性主义。<br>塔赛尔公馆的鞭形线经常被直线或拱形框起来，<br>他的室内设计没有像德•泽森特那样，将感性淹<br>没。在底部，霍塔的设计意识显示了对法国建筑<br>师和思想家魏欧勒♦勒•杜克(EugEeViolIet-<br>le-Duc, 1814—1879年)的准则的致敬，他喜欢<br>通过铁的可见性应用强调建筑的结构而不是将它<br>隐藏起来。魏欧勒对出于装饰目的的铁支架的<br>支持在被铁树叶缠绕的哥特式拱门上很明显。<br>这种样式在他影响深远的1872年的书籍《建筑<br>访谈》(Entretiens sur / 'Architecture)中绘有插<br>图。或许正是法国建筑师赫克托，吉玛德(Hector<br>Guimard)在19世纪90年代时在巴黎对霍塔的<br>鞭形线的吸收，最终使霍塔的个人做法成为一种<br>国际化新艺术风格的典型形象。据说 霍塔曾对吉<br>玛德说 ，"我舍弃了花和叶，而选择了茎"。 | basic_fact | book_2015-margolin-world-design-history | — |

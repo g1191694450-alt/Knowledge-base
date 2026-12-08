@@ -1,0 +1,610 @@
+# 第30章 拉丁美洲：智利、阿根廷
+
+来源注册阶段（2026-12-08）：转录、图片与 PDF 原件已入库；共 40 个逐行块，覆盖 563 行，尚未进行候选决策。
+
+## 逐块核查与建卡（2026-12-08）
+
+按原文标题与 40 个历史区块逐块复核，新增 **511** 张卡、证据 511 份，新增关系 0 条。
+
+### 新增卡
+
+- 智利工人联合会（L9），institution--federacion-obrera-de-chile。
+- 社会主义工人党（L9），institution--partido-obrero-socialista。
+- 路易斯·埃米利奥·雷卡瓦伦（L9），person--luis-emilio-recabarren。
+- 新智利共产党（L9），institution--communist-party-of-chile。
+- 智利社会党（L9），institution--socialist-party-of-chile。
+- 进口替代（L11），concept--import-substitution。
+- 卡洛斯·伊瓦涅斯（L13），person--carlos-ibanez。
+- 1925年宪法（L13），work--chilean-constitution-1925。
+- 阿图罗·亚历山德里（L15），person--arturo-alessandri。
+- 人民阵线（智利）（L15），institution--popular-front-chile。
+- 佩德罗·阿吉雷尔·塞尔达（L17），person--pedro-aguirre-cerda。
+- 激进党（L17），institution--radical-party。
+- 智利经济发展局（L17），institution--corfo。
+- 智利国家社会主义运动（L19），institution--movimiento-nacional-socialista-de-chile。
+- 豪尔赫·冈萨雷斯·冯·马雷斯（L19），person--jorge-gonzalez-von-mares。
+- 卡洛斯·凯勒（L19），person--carlos-keller。
+- nacistas意识形态（L19），concept--nacistas。
+- 《工作》（智利MNS）（L19），publication--trabajo-mns。
+- 国家法西斯党（L19），institution--partido-nacional-facista。
+- 《祖国》（L19），publication--la-patria。
+- 国家社会主义运动（1940）（L19），institution--movimiento-nacional-socialista-1940。
+- 胡安·安东尼奥·里奥斯（L21），person--juan-antonio-rios。
+- 国家电力公司（L21），institution--endesa。
+- 国家石油公司（L21），institution--enap。
+- 太平洋钢铁公司（L21），institution--cap。
+- 瓦奇巴托钢铁厂（L21），building--huachipato-steelworks。
+- 南美太平洋战争（L25），event--war-of-the-pacific。
+- 智利军工厂和军械库（L25），institution--famae。
+- 工业促进协会（L27），institution--sociedad-de-fomento-fabril。
+- 工业和农业展览（L29），event--industrial-and-agricultural-exhibition-1904。
+- 亨利·基尔希（L29），person--henry-kirsch。
+- 百年独立庆典（L29），event--centenary-of-independence-santiago-1910。
+- 瓦尔帕莱索金属加工公司（L31），institution--valparaiso-metalworking。
+- V.墨默斯·布雷纳公司（L31），institution--v-momus-breynat。
+- 国立容器及搪瓷器皿厂（L31），institution--fabrica-nacional-de-envases-y-enlozados。
+- 奥斯卡·斯密斯·龙顿（L33），person--oscar-smits-longton。
+- 工业化床具公司（L33），institution--compania-industrial-de-catres。
+- 西撒·穆扎得（L33），institution--casa-muzard。
+- 智利社会铸造厂（L35），institution--sociedad-fundicion-de-chile。
+- 第126号机车（L35），work--locomotive-no-126。
+- 何塞·曼努埃尔·巴尔梅斯达（L35），person--jose-manuel-balmaceda。
+- 卡洛斯·科西尼奥（L39），person--carlos-cousino。
+- 奥古斯丁·爱德华兹·马克-克鲁尔（L39），person--augustin-edwards-macclure。
+- 福特（智利）（L41），institution--ford-chile。
+- 胜家缝纫（智利）（L41），institution--singer-chile。
+- 美国胜利唱机公司（L41），institution--rca-victor-chile。
+- 智利柯蒂斯-莱特飞机厂（L41），institution--fabrica-chilena-de-aviones-curtiss-wright。
+- 柯蒂斯·莱特（L41），institution--curtiss-wright。
+- 弗朗西斯科·安东尼奥·恩西纳（L43），person--francisco-antonio-encina。
+- 《我们的经济劣势，其原因及其后果》（L43），work--nuestra-inferioridad-economica。
+- 工业和公共工程部（L47），institution--ministry-of-industry-and-public-works。
+- 发展部（L47），institution--development-ministry。
+- 制造业总局（L47），institution--direccion-general-de-industrias-fabriles。
+- 伊比利亚美洲博览会（L51），event--ibero-american-exposition-seville-1929。
+- 何塞·马丁内斯（L51），person--jose-martinez。
+- 塞维利亚智利馆（L51），building--chilean-pavilion-seville-1929。
+- 马普切印第安（L51），culture--mapuche。
+- 纽约世博会智利馆（L53），building--chilean-pavilion-new-york-1939。
+- 特奥多·史密斯-米勒（L53），person--theodore-smith-miller。
+- 卡米洛·莫里（L53），person--camilo-mori。
+- “选择智利产品”运动（L55），concept--choose-chilean-products。
+- 金属制造商公司（L57），institution--madesma。
+- 铜制品公司（L57），institution--madeco。
+- 进出口银行（L57），institution--export-import-bank。
+- 艺术和贸易学院（L61），institution--escuela-de-artes-y-oficios-santiago。
+- 《工业艺术》（L61），publication--el-arte-industrial。
+- 美术学院（L65），institution--academy-of-fine-arts-chile。
+- 智利大学美术院系（L65），institution--school-of-fine-arts-university-of-chile。
+- 弗吉尼亚·阿里亚斯（L67），person--virginio-arias。
+- 巴黎装饰艺术学院（L67），institution--ecole-des-arts-decoratifs。
+- 装饰艺术学校（L67），institution--school-of-decorative-arts-santiago。
+- 爱德华多·卡斯蒂略·埃斯皮诺萨（L67），person--eduardo-castillo-espinoza。
+- 卡洛斯·伊斯米特（L71），person--carlos-isamitt。
+- 国际装饰艺术博览会（L71），event--exposition-internationale-des-arts-decoratifs-1925。
+- 智利大学应用艺术学院（L71），institution--school-of-applied-arts-chile。
+- 智利本土身份设计（L73），concept--chilean-national-identity-design。
+- 亚伯·古铁雷斯（L75），person--abel-gutierrez。
+- 《智利土著绘画》（L75），work--dibujos-indigenas-de-chile。
+- 何塞·佩罗蒂（L77），person--jose-perotti。
+- 蒙帕纳斯集团（L82），institution--grupo-montparnasse。
+- 工匠尊严（L84），concept--craftsman-dignity。
+- 智利海报设计学院（L84），institution--chilean-poster-design-school。
+- 塞万提斯印刷（L93），institution--imprenta-cervantes。
+- 巴塞罗那平版印刷（L93），institution--imprenta-y-litografia-barcelona。
+- 社会宇宙平版印刷（L93），institution--sociedad-imprenta-y-litografia-universo。
+- 美国字体公司（L93），institution--american-typefounders。
+- 《杂志印刷》（L93），publication--revista-tipografica。
+- 《图文新闻》（L93），publication--noticias-graficas。
+- 曼努埃尔·拉莫斯·乔托尔纳（L93），person--manuel-ramos-ochotorena。
+- 照相凸版印刷术（L93），concept--photomechanical-printing。
+- 《排版人》（L95），publication--el-tipografo。
+- 智利印刷艺术总会（L95），institution--liga-general-del-arte-de-la-imprenta-en-chile。
+- 智利印刷工人联合会（L95），institution--federacion-obrera-de-la-imprenta-de-chile。
+- 《小丑》（L99），publication--el-payaso。
+- 约书亚·史密斯·梭罗（L99），person--josue-smith-solar。
+- 《漫画评论》（L99），publication--la-revista-comica。
+- 《评论画报》（L99），publication--la-revista-ilustrada-chile。
+- 《圣地亚哥评论》（L99），publication--la-revista-de-santiago。
+- 《智利画报》（L101），publication--chile-ilustrada。
+- 亚历山大·弗雷（L103），person--alejandro-faure。
+- 路易斯·费尔南多·罗哈斯（L101），person--luis-fernando-rojas。
+- 《智利歌剧》（L103），publication--la-lira-chilena。
+- 《智利荣耀专辑》（L105），work--album-de-las-glorias-de-chile。
+- 《智利通史》（L105），work--historia-general-de-chile。
+- 埃米利奥·杜普雷（L105），person--emilio-dupre。
+- 何塞·弗拉多利（L105），person--jose-foradori。
+- 胡安·马丁（L105），person--juan-martin。
+- 蜿蜒出版社（L107），institution--editorial-zig-zag。
+- 《圣地亚哥水星报》（L107），publication--el-mercurio-de-santiago。
+- 宇宙印刷公司（L107），institution--imprenta-universo。
+- 《事件》（L107），publication--sucesos。
+- 威廉·菲利普斯（L112），person--william-phillips。
+- 《蜿蜒》（智利）（L112），publication--zig-zag-magazine。
+- 保罗·杜弗雷斯（L112），person--paul-dufresne。
+- 卡洛斯·佐尔齐（L112），person--carlos-zorzi。
+- 莱昂·巴赞（L112），person--leon-bazin。
+- 朱利奥·博佐（胡子）（L112），person--julio-bozo。
+- 何塞·迪兰（可乐）（L112），person--jose-delano。
+- 《黄玉》（L112），publication--topaze。
+- 农民胡安·维德约（L112），concept--juan-verdejo。
+- 佩德罗·苏巴洛盖索（滑稽）（L112），person--pedro-subercaseaux。
+- 唐·费德里科·冯·皮尔斯纳（L112），work--don-federico-von-pilsner。
+- 唐·奥托（L112），work--don-otto。
+- 埃德蒙多·塞尔（L112），person--edmundo-searle。
+- 纳撒尼尔·考克斯·门德斯（L114），person--nathaniel-cox-mendez。
+- 兰贝托·卡罗（L114），person--lamberto-caro。
+- 埃米利奥·阿尔瓦雷斯（L114），person--emilio-alvarez。
+- 圣地亚哥·保罗（L114），person--santiago-pulgar。
+- 约翰·奥利弗（L114），person--juan-oliver。
+- 《青年》（L116），publication--el-peneca。
+- 《奔跑者》（L116），publication--corre-viela。
+- 《选择》（L116），publication--selecta。
+- 《家庭》（L116），publication--familia。
+- 《太平洋杂志》（L116），publication--pacifico-magazine。
+- 古斯塔夫·赫夫曼（L116），person--gustavo-helfmann。
+- 沃尔特·巴比尔（L118），person--walter-barbier。
+- 《瓦瓦冒险》（L118），work--adventures-of-huauhuau。
+- 《莱瓦克塔一家》（L118），work--levacorta-family。
+- 马里奥·席尔瓦·奥萨（核心）（L118），person--mario-silva-ossa。
+- 《冒险家昆汀》（L118），work--quintin-the-adventurer。
+- 胡里奥·阿埃瓦莱（L120），person--julio-arevale。
+- 《至所有》（智利）（L120），publication--para-todos-chile。
+- 《屏幕》（L120），publication--ecran。
+- 《极地》（L122），publication--el-polar。
+- 《南方》（L122），publication--austral。
+- 《明爱面孔》智利版（L122），publication--caras-y-caritas-chile。
+- 埃尔西利亚出版社（L124），institution--editorial-ercilla。
+- 奥西里斯出版社（L124），institution--editorial-osiris。
+- 纳西门托出版社（L124），institution--editorial-nascimento。
+- 文化出版社（智利）（L124），institution--editorial-cultura-chile。
+- 伯纳德·苏伯利克斯（L124），person--bernardo-subercaseaux。
+- 鲍里斯·格里戈里耶夫（L128），person--boris-grigoriev。
+- 古斯塔夫·卡拉斯科（L128），person--gustavo-carrasco。
+- 智利作家图书馆（L128），institution--library-of-chilean-writers。
+- 南十字架出版社（L128），institution--editorial-cruz-del-sur。
+- 《巴贝尔》（L128），publication--babel。
+- 南美洲（L132），institution--la-sudamerica。
+- 卡洛斯·博菲尔（L132），person--carlos-bofill。
+- 阿图罗·爱德华兹（L132），person--arturo-edwards。
+- 博菲尔-爱德华兹公司（L132），institution--bofill-edwards。
+- 奥斯卡·芬克（L132），person--oscar-fonck。
+- 芬克宣传公司（L132），institution--propaganda-fonck。
+- 帕布罗·彼得罗维奇（L134），person--pablo-petrowitsch。
+- 鲁克·阿隆广告公司（L134），institution--lucho-aron-publicidad。
+- 查尔斯·洛波特（L138），person--charles-loupot。
+- 圣拉斐尔·奎因（L138），institution--st-raphael-quinine。
+- 圣·卡洛琳娜葡萄园（L138），institution--vina-santa-carolina。
+- 圣·卡洛琳娜商标（L138），work--santa-carolina-label。
+- 美国荷兰女佣（L138），concept--american-dutch-maid。
+- 克洛赞洗涤剂（L138），institution--klenzodetergent。
+- 洛斯·安第斯火柴（L138），institution--los-andes-matches。
+- 迦特与查韦斯（L138），institution--gathy-chaves。
+- 拉坦普洛茶业（L142），institution--te-ratampuro。
+- 德摩尼奥茶业（L142），institution--te-demonio。
+- 拉坦普洛茶业海报（L142），work--ratampuro-poster。
+- 巴塞罗那海报竞赛（L144），event--barcelona-poster-competitions。
+- 《蜿蜒》创刊海报（L144），work--zig-zag-launch-poster。
+- 奥托·乔治（L148），person--otto-georgi。
+- 学生海报比赛（1916）（L148），event--student-poster-competition-1916。
+- 奥托·乔治春节海报（L148），work--georgi-spring-festival-poster。
+- 以赛亚·卡韦松（L150），person--isaias-cabezon。
+- 卡韦松学生日海报（L150），work--cabezon-poster。
+- 美好年代（L150），concept--belle-epoque。
+- 装饰构成和海报设计工作室（L152），institution--decorative-composition-and-poster-workshop。
+- “28人”（L154），concept--generation-of-28。
+- 国家美术馆（L154），institution--national-museum-of-fine-arts。
+- 阿纳·科尔特斯（L156），person--ana-cortes。
+- 安德烈·洛奇（L156），person--andre-lhote。
+- 阿图罗·阿德里亚佐拉（L158），person--arturo-adriazola。
+- 路易斯·特龙科斯（L158），person--luis-troncoso。
+- 费尔南多·伊巴拉（L158），person--fernando-ibarra。
+- 尼古拉斯·马丁内斯（L158），person--nicolas-martinez。
+- 圣地亚哥·纳蒂诺（L158），person--santiago-nattino。
+- 卢佩西奥·阿兰西维亚（L158），person--lupercio-arancibia。
+- 亨特·卡塞雷斯（L158），person--hector-caceres。
+- 路易斯·奥维多（L158），person--luis-oviedo。
+- 卡米洛·莫里智利当代艺术展海报（L160），work--camilo-mori-chilean-contemporary-art-poster。
+- 凯蒂·戈德曼（L162），person--kitty-goldmann。
+- 弗朗西斯科·奥塔（L162），person--francisco-otta。
+- 壳牌石油（L162），institution--shell-oil。
+- 第4届百年独立庆典（L164），event--fourth-centenary-celebration-santiago。
+- 拜耳（L164），institution--bayer。
+- 智利轮船线公司（L164），institution--chilean-steamship-line。
+- 智利海报设计师联盟（L166），institution--union-cartelistas-de-chile。
+- 当代海报展览（L166），event--contemporary-poster-exhibition-1944。
+- 排字工联合会（L170），institution--sociedad-union-de-los-tipografos。
+- 《社会主义者》（L170），publication--el-socialista。
+- 《命令》（L170），publication--consigna。
+- 《方向》（L170），publication--rumbos。
+- 《阻塞》（L170），publication--barricada。
+- 《人民的觉醒》（L170），publication--el-despertar-del-pueblo。
+- 《世纪》（智利）（L170），publication--el-siglo。
+- 《红旗》（L170），publication--bandera-roja。
+- 格里芬封面（L170），concept--griffin-cover。
+- 费尔南多·马科斯（L174），person--fernando-marcos。
+- 马里奥·科瓦兰（L174），person--mario-corvalan。
+- 俄罗斯革命（L174），event--russian-revolution。
+- 马科斯青年联合会会议海报（L174），work--marcos-youth-meeting-poster。
+- 马科斯土地改革海报（L174），work--marcos-land-reform-poster。
+- 卡洛斯·萨格雷多（L176），person--carlos-sagredo。
+- 莫里《世纪》复刊海报（L176），work--mori-el-siglo-relaunch-poster。
+- 北方工作室（L176），institution--estudios-norte。
+- 伦敦哈罗兹（阿根廷）（L185），institution--harrods-argentina。
+- 加斯&查韦斯（L185），institution--gath-and-chavez。
+- 月亮集市（L185），institution--bazar-la-luna。
+- 巴黎集市（L185），institution--bazar-paris。
+- 阿尔帕戈塔斯股份公司（L187），institution--alpargatas。
+- 胡埃·埃切加莱（L187），person--juan-etchegaray。
+- 道格拉斯·弗雷泽（L187），person--douglas-fraser。
+- 国家百年博览会（L189），event--exposicion-international-del-centenario。
+- 五月革命（L189），event--may-revolution。
+- 弗朗西斯科·贾诺蒂（L189），person--francisco-gianotti。
+- 弗吉尼亚·科伦坡（L189），person--virginio-colombo。
+- 佩德罗·瓦塞纳和孙斯（L193），institution--pedro-vasena-and-sons。
+- 阿根廷工业联盟（L195），institution--union-industrial-argentina。
+- 雪佛兰双辉腾（L195），work--chevrolet-double-phaeton。
+- “特别阿根廷”车型（L195），work--especial-argentino。
+- 奥克兰（L195），institution--oakland。
+- 庞蒂亚克（L195），institution--pontiac。
+- “集体”公共交通工具（L197），work--colectivo。
+- 英国有轨电车系统（L197），concept--british-tramways-buenos-aires。
+- 胡安·庇隆（L199），person--juan-peron。
+- 托尔夸托·迪特拉（L201），person--torcuato-di-tella。
+- 美国工业机械学会（L201），institution--sociedad-industrial-americana-de-maquinarias。
+- 亚历杭德罗·布斯蒂略（L203），person--alejandro-bustillo。
+- 李奥-李奥宾馆（L203），building--llao-llao-hotel。
+- 孔德小组（L203），institution--comte-group。
+- 让-米歇尔·弗兰克（L207），person--jean-michel-frank。
+- “大象椅”（L207），work--elephant-chair。
+- 瓦拉迪米若·阿科斯塔（L209），person--wladimiro-acosta。
+- 悬臂式钢管椅（L209），work--cantilever-steel-chair。
+- 南方集团（L211），institution--grupo-austral。
+- 安东尼·波内特（L211），person--antoni-bonet。
+- 豪尔赫·法拉利-哈达伊（L211），person--jorge-ferrari-hardoy。
+- 胡安·库昌（L211），person--juan-kurchan。
+- 加泰罗尼亚现代建筑师和设计师团体（L211），institution--gatpac。
+- BKF椅（L211），work--bkf-chair。
+- “蝴蝶椅”（L211），concept--butterfly-chair。
+- 工人住房合作社（L213），institution--hogar-obrero-cooperativa。
+- 阿根廷社会党（L213），institution--argentine-socialist-party。
+- 胡安·B.·胡斯托（L213），person--juan-b-justo。
+- 萨科·雷佩托（L213），person--nicolas-repetto。
+- 理想家园展览（布宜诺斯艾利斯1934）（L213），event--ideal-home-exhibition-1934。
+- “超级合作”（L215），concept--supercoops。
+- 纽约世博会阿根廷馆（L217），building--argentine-pavilion-new-york-1939。
+- 阿曼多·安斯（L217），person--armando-dans。
+- 艾玛·伯格（L217），person--aymar-embury。
+- 《唐吉诃德》（L226），publication--don-quijote。
+- 《庞奇》（L226），publication--punch。
+- 欧斯塔基奥·佩利塞尔（L228），person--eustaquio-pellicer。
+- 爱德华多·阿尔瓦雷斯（L230），person--eduardo-alvarez。
+- 《Viruta y Chicharrón》（L230），work--viruta-y-chicharron。
+- 现代艺术（arte moderno）（L232），concept--arte-moderno。
+- 《现代生活》（L232），publication--la-vida-moderna。
+- 奥雷利奥·希门尼斯（L232），person--aurelio-gimenez。
+- 亚历杭德罗·鲁克斯（L232），person--alejandro-roux。
+- 《国家》（L232），publication--la-nacion。
+- 胡里奥·马拉加·格列奈（L232），person--julio-malaga-grenet。
+- 亚历杭德罗·西里奥（L234），person--alejandro-sirio。
+- 恩里克·拉雷塔（L234），person--enrique-laretta。
+- 《唐拉米罗的荣耀》（L234），work--la-gloria-de-don-ramiro。
+- 《更超级》（L239），publication--plus-ultra。
+- 《弗莱·莫克》（L239），publication--fray-mocho。
+- 唐·阿尔贝托·海恩斯（L241），person--don-alberto-haynes。
+- 《家》（L241），publication--el-hogar。
+- 《阿根廷世界》（L241），publication--el-mundo-argentino。
+- 《体育世界》（L241），publication--mundo-deportivo。
+- 《农业世界》（L241），publication--mundo-agrario。
+- 《儿童世界》（L241），publication--mundo-infantil。
+- 《世界》（L243），publication--el-mundo-argentina。
+- 《新闻》（阿根廷）（L243），publication--la-prensa。
+- 轶事插图（L249），concept--anecdotal-illustration。
+- “巴西”咖啡馆（L249），institution--la-brasilena。
+- 奥斯卡·史蒂伯格（L251），person--oscar-steimberg。
+- 奥斯卡·特拉维萨（L251），person--oscar-traversa。
+- 阿根廷广告风格转变（L251），concept--argentine-advertising-transition。
+- 马泽西海报出版社（L255），institution--editorial-affiches-mauzan。
+- 拜耳阿司匹林（L257），institution--bayer-aspirin。
+- 克罗斯利收音机（L257），institution--crosley-radio。
+- 克兰芬香烟（L257），institution--craven-cigarettes。
+- 卡帕诺苦艾酒（L257），institution--carpano-vermouth。
+- 季里奥止痛药（L257），institution--geniol。
+- 季里奥钉子钢针海报（L257），work--geniol-poster-nails。
+- 季里奥立体人物（L257），work--geniol-display-figure。
+- 马克斯·格吕克斯曼（L261），person--max-glucksmann。
+- 阿根廷早期电影海报（L261），concept--film-poster-early-argentina。
+- 《我们》杂志（阿根廷）（L269），publication--nosotros。
+- 豪尔赫·路易斯·博尔赫斯（L269），person--jorge-luis-borges。
+- 佛罗里达作家团体（L269），concept--florida-group。
+- 《马丁·费罗》（L269），publication--martin-fierro。
+- 《棱镜》杂志（L269），publication--prisma。
+- 《弓》（L269），publication--proa。
+- 《南方》（L269），publication--sur。
+- 博埃小组（L269），concept--boedo-group。
+- 明晰出版社（L269），institution--editorial-claridad。
+- 安东尼奥·萨莫拉（L271），person--antonio-zamora。
+- 《思想家》（L271），work--los-pensadores。
+- 莱诺铸排机（L271），work--linotype-machine。
+- 《明晰》（L273），publication--claridad。
+- 《明晰》（法国）（L273），publication--clarte。
+- 亨利·巴布斯（L273），person--henri-barbusse。
+- 洛萨达出版社（L275），institution--editorial-losada。
+- 胡安·拉蒙·希门内斯（L275），person--juan-ramon-jimenez。
+- 《普拉特罗和我》（L275），work--platero-y-yo。
+- 雅各布·赫梅林（L277），person--jacobo-hermelin。
+- 路易斯·塞亚内（L277），person--luis-seoane。
+- 艾莫西出版社（L277），institution--emece-editores。
+- 诺瓦出版社（L277），institution--editorial-nova。
+- 《文学邮件》（L277），publication--correo-literario。
+- 千日战争（L283），event--thousand-days-war。
+- 巴拿马运河条约（L285），event--panama-canal-treaty-1903。
+- 拉斐尔·雷耶斯·佩雷托（L287），person--rafael-reyes-prieto。
+- 拉斐尔·努涅斯（L287），person--rafael-nunez。
+- 巴拿马帽子（L289），concept--panama-hat。
+- 安蒂奥基亚省车间（L291），institution--antioquia-workshops。
+- 桑坦德省编织车间（L291），culture--santander-weaving-workshops。
+- 阿尔贝托·梅厄·莫拉（L299），person--alberto-mayor-mora。
+- 柯特耶尔（L301），institution--coltejer。
+- 贝洛纺织厂（L301），institution--bello-textile。
+- 奥拉诺火柴厂（L301），institution--olano。
+- 剑麻纤维分离机（L301），concept--sisal-fiber-machine。
+- 农业工业展览会（L305），event--agroindustrial-exhibition-1871。
+- 百年纪念活动委员会（L305），institution--centenary-organizing-committee。
+- 拉蒙·冈萨雷斯·瓦伦西亚（L307），person--ramon-gonzalez-valencia。
+- 工业馆（L309），building--industrial-pavilion-centenary。
+- 机械设备馆（L309），building--machinery-pavilion-centenary。
+- 马里亚诺·桑斯（L309），person--mariano-sanz-de-santamaria。
+- 市政剧院（L309），building--municipal-theater-bogota。
+- 哥伦比亚烟草公司（L315），institution--compania-colombiana-de-tabaco。
+- 《科学管理原理》（L315），work--principles-of-scientific-management。
+- 亨利·法约尔（L315），person--henri-fayol。
+- 豪尔赫·埃夸瓦里亚（L317），person--jorge-echavarria。
+- 佩德罗·奈尔·奥斯皮纳（L317），person--pedro-nel-ospina。
+- 艺术和贸易学院（哥伦比亚）（L323），institution--escuelas-de-artes-y-oficios-colombia。
+- 装饰工业艺术专业学校（L325），institution--escuela-profesional-de-artes-decorativas-e-industriales。
+- 安德烈斯·德·圣塔·马利亚（L325），person--andres-de-santa-maria。
+- 麦德林美术学院（L329），institution--medellin-academy-of-fine-arts。
+- 里卡多·伦多（L329），person--ricardo-rendon。
+- 佩佩·墨西亚（L329），person--pepe-mexia。
+- 何塞·波萨达·埃切维里（L329），person--jose-posada-echeverri。
+- 埃拉迪奥·维莱兹（L329），person--eladio-velez。
+- 洛斯·潘尼达斯（L329），concept--los-panidas。
+- 《潘尼达斯评论》（L329），publication--revista-las-panidas。
+- 波哥大美术学院（L329），institution--bogota-academy-of-fine-arts。
+- 《图形》（L331），publication--el-grafico。
+- 《天气》（L331），publication--el-tiempo。
+- 《科洛莫斯》（L331），publication--cromos。
+- 科里奥拉诺·雷多（L331），person--coriolano-leudo。
+- 里纳尔多·斯堪多洛格里克（L331），person--rinaldo-scandroglio。
+- 柯塔巴科（L333），institution--coltabaco。
+- 《静物》（L333），publication--el-bodegon。
+- 《潘》（L333），publication--pan。
+- “北美印第安人”卷烟包装（L335），work--pielroja-packaging。
+- 珀斯托博恩（L337），institution--postobon。
+- Freskola广告（L337），work--freskola-ad。
+- 阿尔瓦罗·梅迪纳（L339），person--alvaro-medina。
+- 巴伐利亚啤酒公司（L341），institution--bavaria-brewery。
+- 国际巧克力公司（L341），institution--international-chocolate-company。
+- 路易斯·爱德华多·维科（L341），person--luis-eduardo-vieco。
+- 亨伯托·查韦斯（L341），person--humberto-chavez。
+- 第1届玻利瓦尔运动会（L343），event--first-bolivarian-games。
+- 塞尔吉奥·特鲁希略·马格纳特（L345），person--sergio-trujillo-magnenat。
+- 玻利瓦尔运动会海报（L345），work--bolivarian-games-poster。
+- 《印度杂志》（L347），publication--revista-de-las-indias。
+- 《铃铃》（L347），publication--rin-rin。
+- 圣地亚哥·马丁内斯·德尔加多（L349），person--santiago-martinez-delgado。
+- 芝加哥美术学院（L349），institution--school-of-the-art-institute-of-chicago。
+- 塔里辛（L349），institution--taliesin。
+- 哥伦比亚保险公司（L351），institution--compania-colombiana-de-seguros。
+- 《文化》（L351），publication--vida。
+- 《印刷》（L353），publication--estampa。
+- 冈萨洛·阿里扎（L353），person--gonzalo-ariza。
+- 德国新摄影（L353），concept--new-photography-germany。
+- 阿道夫·桑佩尔（L355），person--adolfo-samper。
+- 阿尔贝托·阿兰戈·乌里韦（L355），person--alberto-arango-uribe。
+- 佩皮·戈麦斯（L355），person--pepe-gomez。
+- 《波哥大漫画》（L355），publication--bogota-comico。
+- 《漫画周》（L355），publication--semana-comica。
+- 西普里亚诺·卡斯特罗将军（L361），person--cipriano-castro。
+- 胡安·维森特·戈麦斯将军（L361），person--juan-vicente-gomez。
+- 海湾石油（L363），institution--gulf-oil。
+- 埃拉泽尔·洛佩斯·孔特雷拉斯（L367），person--eleazar-lopez-contreras。
+- 美术学院（L367），institution--academia-de-bellas-artes-venezuela。
+- 加拉加斯造型艺术与应用艺术学院（L367），institution--escuela-de-artes-plasticas-y-artes-aplicadas-de-caracas。
+- 安东尼奥·埃多蒙·孟山都（L367），person--antonio-edmundo-monsanto。
+- 三年计划（L369），concept--three-year-plan-venezuela。
+- 纽约世博会委内瑞拉馆（L369），building--venezuelan-pavilion-new-york-1939。
+- 斯基德莫尔 & 奥因斯（L369），institution--skidmore-and-owings。
+- 约翰·莫尔斯（L369），person--john-morse。
+- 路易斯·阿尔弗雷多·洛佩斯·梅德兹（L369），person--luis-alfredo-lopez-mendez。
+- 伊萨亚斯·梅迪亚纳·安加里塔（L371），person--isaias-mediana-angarita。
+- 《插图跛子》（L377），publication--el-cojo-ilustrado。
+- 跛脚烟草厂（L377），institution--fabrica-de-tabacos-el-cojo。
+- 《祖利亚插图》（L377），publication--el-zulia-ilustrado。
+- 《留声机》（L377），publication--el-fonografo。
+- 商业平版印刷和活板印刷（L379），institution--litografia-y-tipografia-del-comercio。
+- 皮乌斯·施莱格特（L379），person--pius-schlageter。
+- 爱德华多·施莱格特（L379），person--eduardo-schlageter。
+- 《路灯》（L379），publication--el-farol。
+- 瓦加斯活版印刷（L381），institution--tipografia-vargas。
+- 胡安·德·古鲁萨加（L381），person--juan-de-guruceaga。
+- 编辑精英（L383），institution--editorial-elite。
+- 《精英》（L383），publication--elite。
+- 《世界》（L385），publication--mundial。
+- 《鹦鹉》（L385），publication--kakadu。
+- 《胡安·比姆巴特》（L385），publication--juan-bimbita。
+- 《现在》（委内瑞拉）（L385），publication--ahora。
+- 马里亚诺·麦地那（恐惧）（L385），person--mariano-medina-febres。
+- 胡安·比姆巴特形象（L385），work--juan-bimbita-character。
+- 莱昂西奥·马丁内斯（莱昂）（L387），person--leoncio-martinez。
+- 拉斐尔·里奥罗·奥拉马斯（L387），person--rafael-rivero-oramas。
+- 敦促艺术复兴的报纸文章（L389），work--artistic-revival-article。
+- 美术圈（委内瑞拉）（L389），institution--circulo-de-bellas-artes-venezuela。
+- 弗朗西斯科·皮门特尔（乔布·皮姆）（L391），person--francisco-pimentel。
+- 《面具》（委内瑞拉）（L391），publication--fantoches。
+- 《雪豹、老虎、狮子》（L393），publication--onza-tigre-leon。
+- 《三色》（委内瑞拉）（L393），publication--tricolor-venezuela。
+- 亚瑟·乌斯拉尔·佩特里（L395），person--arturo-uslar-pietri。
+- 朱莉安·帕德龙（L395），person--julian-padron。
+- 罗慕洛·加列戈斯（L395），person--romulo-gallegos。
+- 《芭芭拉夫人》（L395），work--dona-barbara。
+- 卡洛斯·克鲁兹-迭斯（L395），person--carlos-cruz-diez。
+- 巴勒斯（L401），institution--burroughs。
+- 高露洁（L401），institution--colgate。
+- 劳尔·桑塔纳（L403），person--raul-santana。
+- 娇兰（L403），institution--guerlain。
+- 亚历山大·阿方索·拉林（阿尔法）（L405），person--alejandro-alfonso-larrain。
+- 图形总和（L405），institution--grafica-sum。
+- 阿尔法广告公司（L405），institution--publicidad-alfa。
+- 委内瑞拉公共广告公司（L407），institution--vepaco。
+- 红旗香烟（L407），institution--bandera-roja-cigarettes。
+- ARS广告（L407），institution--ars-publicidad。
+- 卡洛斯·爱德华多·弗里亚斯（L407），person--carlos-eduardo-frias。
+- 安佐拉&弗里亚斯（L407），institution--anzola-and-frias。
+- 埃德加·安佐拉（L407），person--edgar-anzola。
+- 意大利工匠车间（L411），concept--uruguayan-italian-craftsmen。
+- 何塞·巴特列·奥多涅斯（L413），person--jose-batlle-y-ordonez。
+- 总统和国家行政委员会分权（L415），concept--presidential-and-national-administrative-councils。
+- 美术圈（乌拉圭）（L419），institution--circulo-de-bellas-artes-uruguay。
+- 卡洛斯·玛丽亚·埃雷拉（L419），person--carlos-maria-herrera。
+- 普兰西莫（L421），concept--planismo。
+- 塞尚（L421），person--paul-cezanne。
+- 卡梅尔·阿尔扎敦（L423），person--carmelo-de-arzadun。
+- 吉列尔莫·拉博德（L423），person--guillermo-laborde。
+- 多明戈·巴祖罗（L423），person--domingo-bazurro。
+- 温贝托·卡萨（L423），person--humberto-causa。
+- 吉列尔莫·罗德里格斯（L423），person--guillermo-rodriguez。
+- 维森特·普格（L423），person--vicente-puig。
+- 建筑学院（L427），institution--school-of-architecture-uruguay。
+- 国立工艺美术学院（L427），institution--escuela-nacional-de-artes-y-oficios-uruguay。
+- 佩德罗·菲加里（L427），person--pedro-figari。
+- 区域艺术展（L427），event--exhibition-of-regional-art-1916。
+- 地域主义（L429），concept--regionalism-uruguay。
+- 罗曼·贝罗（L431），person--roman-berro。
+- 第1届泛美建筑师大会（L431），event--first-pan-american-congress-of-architects。
+- 米洛·贝雷塔（L433），person--mira-beretta。
+- 卡洛斯·瓦斯·费雷拉（L433），person--carlos-vaz-ferreira。
+- 瓦斯·费雷拉住宅天花板（L433），work--vaz-ferreira-house-ceiling。
+- 高等工业教育委员会（L437），institution--higher-industrial-education-council。
+- 佩德罗·布兰斯·维亚勒（L437），person--pedro-blanes-viale。
+- 妇女工业学校（L437），institution--escuela-industria-feminina。
+- 《工作》（乌拉圭）（L439），publication--trabajo-uruguay。
+- 拉博德壁画与海报（L441），work--laborde-mural-and-poster。
+- 拉博德套装戏服与木门浮雕（L441），work--laborde-costumes-wood-doors。
+- 马丁学校（L443），institution--ecole-martine。
+- 国家工业展览会（L445），event--national-industrial-exhibition-1928。
+- 乌拉圭周（L445），event--uruguayan-week-1931。
+- 工作大学（L445），institution--universidad-del-trabajo。
+- 何塞·F.阿里亚斯（L445），person--jose-f-arias。
+- 卡维利亚家具公司（L449），institution--muebleria-caviglia。
+- 吉奥瑞里奥·珂丹诺（L449），institution--giorello-y-cordano。
+- 巴可葡萄酒（L459），institution--baco-wine。
+- 何塞·博罗（L459），person--jose-borro。
+- 维森特·阿卡里诺（L459），person--vicente-acarino。
+- 《世界年鉴》（L463），publication--anales-mundanos。
+- 《年鉴》（L463），publication--anales。
+- 卡洛斯·阿尔贝托·卡斯特拉诺斯（L463），person--carlos-alberto-castellanos。
+- 《乌拉圭世界》（L465），publication--mundo-uruguay。
+- 卡普若广告公司（L465），institution--capurro-advertising。
+- 安瑟莫·卡伯恩（L465），person--anselmo-carbone。
+- 奥拉西奥（L465），person--horacio-photographer。
+- 阿尔弗雷多·坎托（L465），person--alfredo-canto。
+- 极端主义（L469），concept--ultraismo。
+- 阿尔弗雷多·马里奥·费雷罗（L469），person--alfredo-mario-ferreiro。
+- 《吃巴士的人：有石脑油气味的诗》（L469），work--el-hombre-que-se-comio-un-autobus。
+- 梅尔基奥·梅登德·马格里诺斯（L469），person--melchior-mendez-magarinos。
+- 《羽毛》（L469），publication--la-pluma。
+- 华金·托雷斯-加西亚（L471），person--joaquin-torres-garcia。
+- 圆和方（L471），institution--cercle-et-carre。
+- 建筑艺术协会（L473），institution--asociacion-de-arte-constructivo。
+- 《瑞莫乌多》（L473），publication--removedor。
+
+### 逐块核查结果
+
+| 块 | 原文范围 | 具体对象或原文标签 | 决策及理由 |
+|---|---|---|---|
+| ch30-b01 | L1-L6 | 章名与年份 | 未建卡。章名只标记全章范围，不单独构成知识元。 |
+| ch30-b02 | L7-L22 | 智利工人联合会、社会主义工人党、路易斯·埃米利奥·雷卡瓦伦、新智利共产党、智利社会党、进口替代、卡洛斯·伊瓦涅斯、1925年宪法、阿图罗·亚历山德里、人民阵线（智利）、佩德罗·阿吉雷尔·塞尔达、激进党、智利经济发展局、智利国家社会主义运动、豪尔赫·冈萨雷斯·冯·马雷斯、卡洛斯·凯勒、nacistas意识形态、《工作》（智利MNS）、国家法西斯党、《祖国》、国家社会主义运动（1940）、胡安·安东尼奥·里奥斯、国家电力公司、国家石油公司、太平洋钢铁公司、瓦奇巴托钢铁厂 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b03 | L23-L44 | 南美太平洋战争、智利军工厂和军械库、工业促进协会、工业和农业展览、亨利·基尔希、百年独立庆典、瓦尔帕莱索金属加工公司、V.墨默斯·布雷纳公司、国立容器及搪瓷器皿厂、奥斯卡·斯密斯·龙顿、工业化床具公司、西撒·穆扎得、智利社会铸造厂、第126号机车、何塞·曼努埃尔·巴尔梅斯达、卡洛斯·科西尼奥、奥古斯丁·爱德华兹·马克-克鲁尔、福特（智利）、胜家缝纫（智利）、美国胜利唱机公司、智利柯蒂斯-莱特飞机厂、柯蒂斯·莱特、弗朗西斯科·安东尼奥·恩西纳、《我们的经济劣势，其原因及其后果》 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b04 | L45-L58 | 工业和公共工程部、发展部、制造业总局、伊比利亚美洲博览会、何塞·马丁内斯、塞维利亚智利馆、马普切印第安、纽约世博会智利馆、特奥多·史密斯-米勒、卡米洛·莫里、“选择智利产品”运动、金属制造商公司、铜制品公司、进出口银行 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b05 | L59-L88 | 艺术和贸易学院、《工业艺术》、美术学院、智利大学美术院系、弗吉尼亚·阿里亚斯、巴黎装饰艺术学院、装饰艺术学校、爱德华多·卡斯蒂略·埃斯皮诺萨、卡洛斯·伊斯米特、国际装饰艺术博览会、智利大学应用艺术学院、智利本土身份设计、亚伯·古铁雷斯、《智利土著绘画》、何塞·佩罗蒂、蒙帕纳斯集团、工匠尊严、智利海报设计学院 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b06 | L89-L90 | 智利平面设计标题 | 未建卡。节标题只切换主题范围，具体内容在印刷排版、期刊书籍、广告海报等后续小节。 |
+| ch30-b07 | L91-L96 | 塞万提斯印刷、巴塞罗那平版印刷、社会宇宙平版印刷、美国字体公司、《杂志印刷》、《图文新闻》、曼努埃尔·拉莫斯·乔托尔纳、照相凸版印刷术、《排版人》、智利印刷艺术总会、智利印刷工人联合会 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b08 | L97-L129 | 《小丑》、约书亚·史密斯·梭罗、《漫画评论》、《评论画报》、《圣地亚哥评论》、《智利画报》、亚历山大·弗雷、路易斯·费尔南多·罗哈斯、《智利歌剧》、《智利荣耀专辑》、《智利通史》、埃米利奥·杜普雷、何塞·弗拉多利、胡安·马丁、蜿蜒出版社、《圣地亚哥水星报》、宇宙印刷公司、《事件》、威廉·菲利普斯、《蜿蜒》（智利）、保罗·杜弗雷斯、卡洛斯·佐尔齐、莱昂·巴赞、朱利奥·博佐（胡子）、何塞·迪兰（可乐）、《黄玉》、农民胡安·维德约、佩德罗·苏巴洛盖索（滑稽）、唐·费德里科·冯·皮尔斯纳、唐·奥托、埃德蒙多·塞尔、纳撒尼尔·考克斯·门德斯、兰贝托·卡罗、埃米利奥·阿尔瓦雷斯、圣地亚哥·保罗、约翰·奥利弗、《青年》、《奔跑者》、《选择》、《家庭》、《太平洋杂志》、古斯塔夫·赫夫曼、沃尔特·巴比尔、《瓦瓦冒险》、《莱瓦克塔一家》、马里奥·席尔瓦·奥萨（核心）、《冒险家昆汀》、胡里奥·阿埃瓦莱、《至所有》（智利）、《屏幕》、《极地》、《南方》、《明爱面孔》智利版、埃尔西利亚出版社、奥西里斯出版社、纳西门托出版社、文化出版社（智利）、伯纳德·苏伯利克斯、鲍里斯·格里戈里耶夫、古斯塔夫·卡拉斯科、智利作家图书馆、南十字架出版社、《巴贝尔》 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b09 | L130-L167 | 南美洲、卡洛斯·博菲尔、阿图罗·爱德华兹、博菲尔-爱德华兹公司、奥斯卡·芬克、芬克宣传公司、帕布罗·彼得罗维奇、鲁克·阿隆广告公司、查尔斯·洛波特、圣拉斐尔·奎因、圣·卡洛琳娜葡萄园、圣·卡洛琳娜商标、美国荷兰女佣、克洛赞洗涤剂、洛斯·安第斯火柴、迦特与查韦斯、拉坦普洛茶业、德摩尼奥茶业、拉坦普洛茶业海报、巴塞罗那海报竞赛、《蜿蜒》创刊海报、奥托·乔治、学生海报比赛（1916）、奥托·乔治春节海报、以赛亚·卡韦松、卡韦松学生日海报、美好年代、装饰构成和海报设计工作室、“28人”、国家美术馆、阿纳·科尔特斯、安德烈·洛奇、阿图罗·阿德里亚佐拉、路易斯·特龙科斯、费尔南多·伊巴拉、尼古拉斯·马丁内斯、圣地亚哥·纳蒂诺、卢佩西奥·阿兰西维亚、亨特·卡塞雷斯、路易斯·奥维多、卡米洛·莫里智利当代艺术展海报、凯蒂·戈德曼、弗朗西斯科·奥塔、壳牌石油、第4届百年独立庆典、拜耳、智利轮船线公司、智利海报设计师联盟、当代海报展览 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b10 | L168-L177 | 排字工联合会、《社会主义者》、《命令》、《方向》、《阻塞》、《人民的觉醒》、《世纪》（智利）、《红旗》、格里芬封面、费尔南多·马科斯、马里奥·科瓦兰、俄罗斯革命、马科斯青年联合会会议海报、马科斯土地改革海报、卡洛斯·萨格雷多、莫里《世纪》复刊海报、北方工作室 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b11 | L178-L221 | 伦敦哈罗兹（阿根廷）、加斯&查韦斯、月亮集市、巴黎集市、阿尔帕戈塔斯股份公司、胡埃·埃切加莱、道格拉斯·弗雷泽、国家百年博览会、五月革命、弗朗西斯科·贾诺蒂、弗吉尼亚·科伦坡、佩德罗·瓦塞纳和孙斯、阿根廷工业联盟、雪佛兰双辉腾、“特别阿根廷”车型、奥克兰、庞蒂亚克、“集体”公共交通工具、英国有轨电车系统、胡安·庇隆、托尔夸托·迪特拉、美国工业机械学会、亚历杭德罗·布斯蒂略、李奥-李奥宾馆、孔德小组、让-米歇尔·弗兰克、“大象椅”、瓦拉迪米若·阿科斯塔、悬臂式钢管椅、南方集团、安东尼·波内特、豪尔赫·法拉利-哈达伊、胡安·库昌、加泰罗尼亚现代建筑师和设计师团体、BKF椅、“蝴蝶椅”、工人住房合作社、阿根廷社会党、胡安·B.·胡斯托、萨科·雷佩托、理想家园展览（布宜诺斯艾利斯1934）、“超级合作”、纽约世博会阿根廷馆、阿曼多·安斯、艾玛·伯格 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b12 | L222-L223 | 商业艺术、广告和出版标题 | 未建卡。节标题只切换主题范围，具体内容在插图杂志和书籍设计后续小节。 |
+| ch30-b13 | L224-L244 | 《唐吉诃德》、《庞奇》、欧斯塔基奥·佩利塞尔、爱德华多·阿尔瓦雷斯、《Viruta y Chicharrón》、现代艺术（arte moderno）、《现代生活》、奥雷利奥·希门尼斯、亚历杭德罗·鲁克斯、《国家》、胡里奥·马拉加·格列奈、亚历杭德罗·西里奥、恩里克·拉雷塔、《唐拉米罗的荣耀》、《更超级》、《弗莱·莫克》、唐·阿尔贝托·海恩斯、《家》、《阿根廷世界》、《体育世界》、《农业世界》、《儿童世界》、《世界》、《新闻》（阿根廷） | 有准入对象。列明可独立定位的对象。 |
+| ch30-b14 | L245-L262 | 轶事插图、“巴西”咖啡馆、奥斯卡·史蒂伯格、奥斯卡·特拉维萨、阿根廷广告风格转变、马泽西海报出版社、拜耳阿司匹林、克罗斯利收音机、克兰芬香烟、卡帕诺苦艾酒、季里奥止痛药、季里奥钉子钢针海报、季里奥立体人物、马克斯·格吕克斯曼、阿根廷早期电影海报 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b15 | L263-L278 | 《我们》杂志（阿根廷）、豪尔赫·路易斯·博尔赫斯、佛罗里达作家团体、《马丁·费罗》、《棱镜》杂志、《弓》、《南方》、博埃小组、明晰出版社、安东尼奥·萨莫拉、《思想家》、莱诺铸排机、《明晰》、《明晰》（法国）、亨利·巴布斯、洛萨达出版社、胡安·拉蒙·希门内斯、《普拉特罗和我》、雅各布·赫梅林、路易斯·塞亚内、艾莫西出版社、诺瓦出版社、《文学邮件》 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b16 | L279-L280 | 哥伦比亚标题 | 未建卡。国别标题只切换主题范围，具体内容在工业化、百年展和平面设计后续小节。 |
+| ch30-b17 | L281-L302 | 千日战争、巴拿马运河条约、拉斐尔·雷耶斯·佩雷托、拉斐尔·努涅斯、巴拿马帽子、安蒂奥基亚省车间、桑坦德省编织车间、阿尔贝托·梅厄·莫拉、柯特耶尔、贝洛纺织厂、奥拉诺火柴厂、剑麻纤维分离机 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b18 | L303-L312 | 农业工业展览会、百年纪念活动委员会、拉蒙·冈萨雷斯·瓦伦西亚、工业馆、机械设备馆、马里亚诺·桑斯、市政剧院 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b19 | L313-L320 | 哥伦比亚烟草公司、《科学管理原理》、亨利·法约尔、豪尔赫·埃夸瓦里亚、佩德罗·奈尔·奥斯皮纳 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b20 | L321-L326 | 艺术和贸易学院（哥伦比亚）、装饰工业艺术专业学校、安德烈斯·德·圣塔·马利亚 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b21 | L327-L356 | 麦德林美术学院、里卡多·伦多、佩佩·墨西亚、何塞·波萨达·埃切维里、埃拉迪奥·维莱兹、洛斯·潘尼达斯、《潘尼达斯评论》、波哥大美术学院、《图形》、《天气》、《科洛莫斯》、科里奥拉诺·雷多、里纳尔多·斯堪多洛格里克、柯塔巴科、《静物》、《潘》、“北美印第安人”卷烟包装、珀斯托博恩、Freskola广告、阿尔瓦罗·梅迪纳、巴伐利亚啤酒公司、国际巧克力公司、路易斯·爱德华多·维科、亨伯托·查韦斯、第1届玻利瓦尔运动会、塞尔吉奥·特鲁希略·马格纳特、玻利瓦尔运动会海报、《印度杂志》、《铃铃》、圣地亚哥·马丁内斯·德尔加多、芝加哥美术学院、塔里辛、哥伦比亚保险公司、《文化》、《印刷》、冈萨洛·阿里扎、德国新摄影、阿道夫·桑佩尔、阿尔贝托·阿兰戈·乌里韦、佩皮·戈麦斯、《波哥大漫画》、《漫画周》 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b22 | L357-L358 | 委内瑞拉标题 | 未建卡。国别标题只切换主题范围，具体内容在政治经济、杂志书籍和广告后续小节。 |
+| ch30-b23 | L359-L372 | 西普里亚诺·卡斯特罗将军、胡安·维森特·戈麦斯将军、海湾石油、埃拉泽尔·洛佩斯·孔特雷拉斯、美术学院、加拉加斯造型艺术与应用艺术学院、安东尼奥·埃多蒙·孟山都、三年计划、纽约世博会委内瑞拉馆、斯基德莫尔 & 奥因斯、约翰·莫尔斯、路易斯·阿尔弗雷多·洛佩斯·梅德兹、伊萨亚斯·梅迪亚纳·安加里塔 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b24 | L373-L374 | 委内瑞拉平面设计标题 | 未建卡。节标题只切换主题范围，具体内容在杂志、报纸和书籍后续小节。 |
+| ch30-b25 | L375-L396 | 《插图跛子》、跛脚烟草厂、《祖利亚插图》、《留声机》、商业平版印刷和活板印刷、皮乌斯·施莱格特、爱德华多·施莱格特、《路灯》、瓦加斯活版印刷、胡安·德·古鲁萨加、编辑精英、《精英》、《世界》、《鹦鹉》、《胡安·比姆巴特》、《现在》（委内瑞拉）、马里亚诺·麦地那（恐惧）、胡安·比姆巴特形象、莱昂西奥·马丁内斯（莱昂）、拉斐尔·里奥罗·奥拉马斯、敦促艺术复兴的报纸文章、美术圈（委内瑞拉）、弗朗西斯科·皮门特尔（乔布·皮姆）、《面具》（委内瑞拉）、《雪豹、老虎、狮子》、《三色》（委内瑞拉）、亚瑟·乌斯拉尔·佩特里、朱莉安·帕德龙、罗慕洛·加列戈斯、《芭芭拉夫人》、卡洛斯·克鲁兹-迭斯 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b26 | L397-L408 | 巴勒斯、高露洁、劳尔·桑塔纳、娇兰、亚历山大·阿方索·拉林（阿尔法）、图形总和、阿尔法广告公司、委内瑞拉公共广告公司、红旗香烟、ARS广告、卡洛斯·爱德华多·弗里亚斯、安佐拉&弗里亚斯、埃德加·安佐拉 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b27 | L409-L416 | 意大利工匠车间、何塞·巴特列·奥多涅斯、总统和国家行政委员会分权 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b28 | L417-L424 | 美术圈（乌拉圭）、卡洛斯·玛丽亚·埃雷拉、普兰西莫、塞尚、卡梅尔·阿尔扎敦、吉列尔莫·拉博德、多明戈·巴祖罗、温贝托·卡萨、吉列尔莫·罗德里格斯、维森特·普格 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b29 | L425-L434 | 建筑学院、国立工艺美术学院、佩德罗·菲加里、区域艺术展、地域主义、罗曼·贝罗、第1届泛美建筑师大会、米洛·贝雷塔、卡洛斯·瓦斯·费雷拉、瓦斯·费雷拉住宅天花板 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b30 | L435-L452 | 高等工业教育委员会、佩德罗·布兰斯·维亚勒、妇女工业学校、《工作》（乌拉圭）、拉博德壁画与海报、拉博德套装戏服与木门浮雕、马丁学校、国家工业展览会、乌拉圭周、工作大学、何塞·F.阿里亚斯、卡维利亚家具公司、吉奥瑞里奥·珂丹诺 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b31 | L453-L460 | 巴可葡萄酒、何塞·博罗、维森特·阿卡里诺 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b32 | L461-L466 | 《世界年鉴》、《年鉴》、卡洛斯·阿尔贝托·卡斯特拉诺斯、《乌拉圭世界》、卡普若广告公司、安瑟莫·卡伯恩、奥拉西奥、阿尔弗雷多·坎托 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b33 | L467-L478 | 极端主义、阿尔弗雷多·马里奥·费雷罗、《吃巴士的人：有石脑油气味的诗》、梅尔基奥·梅登德·马格里诺斯、《羽毛》、华金·托雷斯-加西亚、圆和方、建筑艺术协会、《瑞莫乌多》 | 有准入对象。列明可独立定位的对象。 |
+| ch30-b34 | L479-L480 | 图书总标题 | 未建卡。书目区总标题，具体内容在 b35-b40。 |
+| ch30-b35 | L481-L510 | 智利书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch30-b36 | L511-L532 | 阿根廷书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch30-b37 | L533-L536 | 哥伦比亚书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch30-b38 | L537-L547 | 委内瑞拉书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch30-b39 | L548-L554 | 乌拉圭书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch30-b40 | L555-L563 | 文章目录 | 未建卡。期刊文章著录只作为研究入口，按手册不建知识元卡。 |
+
+### 去重保留
+
+- L41 通用汽车（智利）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L82 毕加索。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L82 格里斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L82 莱热。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L93 莫里斯·富勒·本顿。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L93 百老汇字体。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L103 儒勒·科雷特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L120 《杜邦公报》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L128 毛里西奥·阿姆斯特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L174 西班牙内战。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L195 奥兹莫比尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L199 奥古斯丁·胡斯托将军。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L201 电冰箱（阿根廷）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L209 新法兰克福。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L209 恩斯特·梅。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L228 《面孔与面具》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L228 曼努埃尔·梅奥尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L232 何塞·马利亚·曹。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L249 普里瓦·里夫蒙特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L253 阿喀琉斯·马泽西。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L253 阿道夫·霍恩斯坦。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L253 利奥波尔多·梅替科维茨。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L255 吉诺·波卡西莱。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L257 航普汽车。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L265 弗朗西斯科·弗朗科将军。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L275 阿蒂利奥·罗西。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L275 《坎普画报》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L315 弗雷德里克·温斯洛·泰勒。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L333 乔治·莱皮佩。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L349 弗兰克·劳埃德·赖特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L349 《时尚先生》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L349 联邦艺术项目。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L363 标准石油。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L401 米其林。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L407 出版（公司）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L433 赫克多·吉马德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L433 维克托·霍塔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L433 约瑟夫·霍夫曼。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L443 保罗·波雷特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L465 《星期六晚邮报》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L465 诺曼·洛克威尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。

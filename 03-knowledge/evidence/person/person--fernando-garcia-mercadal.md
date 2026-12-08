@@ -1,0 +1,5 @@
+# 证据：费尔南达·加西亚·梅卡达
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--fernando-garcia-mercadal-001 | units/persons/person--fernando-garcia-mercadal | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L598 | Jeanneret）短期共事过的约瑟夫·尤伊斯·塞尔特（Josep Lluís Sert, 1901—1983），以及何塞普·托雷斯·格拉夫（Josep Torres Clave, 1906—1939）、莱蒙·杜兰·雷诺兹（Raimon Duran Reynals, 1895—1966）、赫尔曼·罗德里格斯·阿里亚斯（Germán Rodríguez Arias, 1902—1987）和西克斯特·伊列斯卡斯（Sixt Illescas, 1903—1986）。普里莫·德·里维拉的统治结束时，理性主义运动已经扩展到其他城市——圣塞巴斯蒂安（San Sebastian）、萨拉戈萨（Zaragoza）、毕尔巴鄂（Bilbao）以及马德里。费尔南达·加西亚（Fernandal García Mercadal, 1896—1986）是马德里理性主义建筑师中的领军人物，他是德国建筑师汉斯·珀尔茨希（Hans Poelzig）的门徒，同时也是勒·柯布西耶的仰慕者。1930年，一个自称“西班牙当代建筑进步建筑师和技工团”（Grupo de Artistas y Tecnicos Españoles para el Progreso de la Arquitectura Contemporanea/Group of Spanish Architects and Technicians for the Progress of Contemporary Architecture，简称GATEPAC）的新组织建立。这个组织吸纳了包括“巴塞罗那核心”（Barcelona nucleus）在内的其他所有组织，并沿用了这一名称。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

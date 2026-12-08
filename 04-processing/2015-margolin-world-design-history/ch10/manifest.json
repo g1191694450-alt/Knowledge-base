@@ -1,0 +1,85 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch10",
+  "title": "第10章 手工艺理想与艺术运动：英国及其他地区（1861—1915）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch10.md",
+  "source_sha256": "61b914fbc47ded4ea076c1dcd84cc4e36e6c9eac454d4c03f7d6e892f3262ad0",
+  "lines": 1866,
+  "non_empty": 1832,
+  "blocks": 35,
+  "status": "completed",
+  "created": "2026-12-06",
+  "stage": "第二批重跑：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 29,
+    "blocks_no_candidate": 6,
+    "blocks_pending": 0,
+    "semantic_units": 67,
+    "candidates": 152,
+    "admit": 140,
+    "pending": 0,
+    "reject": 12,
+    "applied": 140,
+    "new_cards": 40,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch10.md",
+      "sha256": "sha256:61b914fbc47ded4ea076c1dcd84cc4e36e6c9eac454d4c03f7d6e892f3262ad0"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch10.md"
+    ]
+  },
+  "input_fingerprint": "sha256:17b88f9db222c6d14e174092e23850cf5dffc30cca2e4a50b4133a94416995a9",
+  "coverage": {
+    "source_blocks_total": 35,
+    "source_blocks_reviewed": 35,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1866,
+    "scope_lines_reviewed": 1866
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:eb3ea49108d8fec6d775fdfc9304c3fab96720d1ea1029e7e6fd98e5c233add5",
+    "semantic-units.jsonl": "sha256:c67f9cd235ecd697fade57f01ba1998a66bb1670cdba61e44abb8643ae17c556",
+    "candidate-ledger.jsonl": "sha256:65ac6ec2339d530d9aaef155ae283f6c598a6e70f8e411a270229ed1ed1be87d",
+    "summary.md": "sha256:b9e46d511f89999d151515d2d16980c5ffebcb4269525930b6de59f5f1b35302"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:17b88f9db222c6d14e174092e23850cf5dffc30cca2e4a50b4133a94416995a9",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "batch_followup": {
+    "new_cards": 0,
+    "current_cards": 98,
+    "without_ku": 9,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 40,
+    "current_cards": 138,
+    "without_ku": 6,
+    "date": "2026-12-08",
+    "reference_interval": [
+      136,
+      163
+    ],
+    "active_chapter_cards_with_cross_references": 140,
+    "new_evidence_verified": 40
+  }
+}

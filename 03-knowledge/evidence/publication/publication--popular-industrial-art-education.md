@@ -1,0 +1,7 @@
+# 证据：《通俗工业艺术教育》
+
+- ku_id：`units/publications/publication--popular-industrial-art-education`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--popular-industrial-art-education-001 | units/publications/publication--popular-industrial-art-education | 出版；内容 | 2015-margolin-world-design-history | full-ch13.md L139 | 史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用。该校创建于1873年，培训工业制图教师。尽管史密斯的教学有不少是借鉴英国体制的，但他还是在写生练习和装饰品临摹的基础上补充了机械制图，这是他从法国人那里学到的。他的绘画教学方法改弦更张，这在许多出版物中都有记载，其中一本名为《通俗工业艺术教育》（Popular Industrial Art Education），该书出版于1882年，对后世意义深远。史密斯对美国艺术设计教育的影响是非常广泛的。他在百年博览会上的展品无疑昭示了这一点。到了1884年，美国大多数城市在其公立学校中都已设立了绘画必修分级课程，尽管此时人们对史密斯体制的兴趣已不似从前了，而是更喜欢一种注重每个孩子的创造性的绘画教学。尽管如此，史密斯强调透视、正射投影的教学以及手绘技巧，这还是为工业设计教学的教学模式打下了基础。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

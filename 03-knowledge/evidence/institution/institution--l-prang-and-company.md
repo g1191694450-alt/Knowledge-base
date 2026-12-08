@@ -1,0 +1,7 @@
+# 证据：L.普朗公司
+
+- ku_id：`units/institutions/institution--l-prang-and-company`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--l-prang-and-company-001 | units/institutions/institution--l-prang-and-company | 创建；早期工艺 | 2015-margolin-world-design-history | full-ch13.md L487 | 平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang and Company）。普朗是一个德国人，他在十年前移民到波士顿，当时他还是一个年轻人。他与别人合伙，设计平版图样，当时用的还是手工印刷。像柯里尔和艾伍兹一样，普朗出版了一些美术复制品，但他也有专项，那就是内战场景和地图。当然，他没有限于版画。他还生产小型成套卡片，上面印有精炼的花卉、动物、儿童和鸟类图样。它们被称作“小纸片”，大家都搜集它们，以至于成为19世纪大众文化的主要工艺品之一。普朗满脑子都是商业意识，他开发了一个重大节日的卡片生产序列，如圣诞节、复活节、情人节、生日和新年等。他不是第一个设计生产这些卡片的人，但他使它们在美国流行起来。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

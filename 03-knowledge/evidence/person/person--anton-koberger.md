@@ -1,0 +1,5 @@
+# 证据：安东·克伯格
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--anton-koberger-001 | units/persons/person--anton-koberger | 描述与知识主体 | 2015-margolin-world-design-history | full-ch06.md L202 | 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司，它是15世纪至16世纪最大的印刷商。克伯格公司拥有24家出版社，雇用工匠数目超过100人，包括排字工人、校审、印刷工、彩饰工和装订工等。六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述，共使用645块原创雕版组成了1,800多幅木刻插图。克伯格雇用了一位能力强而名声小的纽伦堡祭坛用品印刷匠麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）以及其继子威尔海姆·普莱登沃夫（Wihelm Pleydenwurff，约1460—1494年）来描绘插图、制作雕版以及准备印刷木版。考虑到经济因素，在展示著名历史人物或城市风景时，工匠们制作的雕版都是可以重复利用的（图6.05）。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

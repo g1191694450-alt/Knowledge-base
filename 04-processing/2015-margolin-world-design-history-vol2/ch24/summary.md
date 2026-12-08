@@ -1,0 +1,660 @@
+# 第24章 西欧与南欧
+
+来源注册阶段（2026-12-08）：转录、图片与 PDF 原件已入库；共 45 个逐行块，覆盖 956 行，尚未进行候选决策。
+
+## 逐块核查与建卡（2026-12-08）
+
+按原文标题与 45 个历史区块逐块复核，新增 **530** 张卡、证据 530 份，新增关系 0 条。
+
+### 新增卡
+
+- 国际联盟（L8），institution--league-of-nations。
+- 贝尼托·墨索里尼（L8），person--benito-mussolini。
+- 安东尼奥·萨拉萨尔（L8），person--antonio-salazar。
+- 弗朗西斯科·佛朗哥（L8），person--francisco-franco。
+- 雷克斯特党（L10），institution--rexist-party。
+- 普里莫·德·里维拉（L12），person--primo-de-rivera。
+- 威廉·皮纳特（L16），person--willem-penaat。
+- 荷兰三方同盟（L18），institution--dutch-triple-alliance。
+- 荷兰工业博览会（L24），institution--nederlandsche-jaarbeurs。
+- 工业艺术协会（BKI）（L26-L28），institution--bond-voor-kunst-in-industrie。
+- 阿姆斯特丹学派（L32），concept--amsterdam-school。
+- 米歇尔·德·克勒克（L32），person--michel-de-klerk。
+- 皮特·克雷莫（L32），person--piet-kramer。
+- 扬·格拉塔（L32），person--jan-gratama。
+- 船屋（L34），building--scheepvarthuis。
+- 扬·凡·德·梅（L34），person--jan-van-der-mey。
+- 希尔多·克洛普（L38），person--hildo-krop。
+- 蜂巢百货公司（L40），institution--de-bijenkorf。
+- “住宅”家具公司（L40），institution--t-woonhuys。
+- 亨德里克斯·韦德维尔德（L50），person--hendricus-wijdeveld。
+- 赫尔曼·芬斯特林（L50），person--herman-finsterlin。
+- “曲折风格”（L55），concept--wendingen-style。
+- 新海牙学派（L59），concept--new-hague-school。
+- 亨克·沃达（L59），person--henk-wouda。
+- Pössenbacher工作室（L59），institution--possenbacher。
+- 爱德华·菲佛（L59），person--eduard-pfeiffer。
+- Pander公司（L59），institution--pander。
+- 科尔·艾伦斯（L63），person--cor-alons。
+- 布鲁诺特（L63），person--j-brunott。
+- 弗里茨·史班嘉德（L63），person--frits-spanjaard。
+- LOV家具厂（L65），institution--lov-furniture-factory。
+- 杰瑞特·佩尔特（L65），person--gerrit-pelt。
+- 森文斯坦别墅椅（L61），work--sevensteijn-chair。
+- 塞米（L69），person--j-f-semey。
+- “新阿姆斯特丹”号室内（L69），work--nieuw-amsterdam-interior。
+- 风格派（L73），concept--de-stijl。
+- 皮特·蒙德里安（L73），person--piet-mondrian。
+- 维尔莫什·哈查尔（L73），person--vilmos-huszar。
+- 罗伯特·范特霍夫（L73），person--robert-van-t-hoff。
+- 扬·维尔斯（L73），person--jan-wils。
+- 《风格》杂志（L73），publication--de-stijl-journal。
+- 舍恩马克尔斯（L75），person--m-h-j-schoenmaekers。
+- 巴特·范·德·列克（L75），person--bart-van-der-leck。
+- 巴特·德·里赫特（L79），person--bart-de-ligt。
+- 皮特·克拉哈默尔（L81），person--piet-klaarhamer。
+- 乌德勒支工艺美术博物馆（L81），institution--utrecht-museum-arts-crafts。
+- 红蓝椅（L83），work--red-blue-chair。
+- 施罗德住宅（L94），building--schroder-house。
+- 特鲁斯·施罗德（L94），person--truus-schroder。
+- 哈托格诊所灯具（L96），work--de-hartog-clinic-lamp。
+- “基建”建筑俱乐部（L102），institution--de-opbouw。
+- 凡·德·瓦特（L102），person--l-c-van-der-vlugt。
+- 吉斯本（L102），person--w-h-gispen。
+- W. H. 吉斯本公司（L102），institution--w-h-gispen-co。
+- Giso吊灯（L104），work--giso-lamp。
+- 范内尔工厂（L104），building--van-nelle-factory。
+- 乔纳斯·布林克曼（L111），person--johannes-brinkman。
+- 新建筑运动（L111），concept--nieuwe-bouwen。
+- 荷兰功能主义ABC杂志（L113），publication--abc-journal。
+- 新法兰克福（L113），concept--neue-frankfurt。
+- 莱尔丹玻璃公司（L117），institution--leerdam-glassworks。
+- 库赤斯（L117），person--p-m-cochius。
+- 德·巴泽尔（L117），person--k-p-c-de-bazel。
+- 雅克·琼戈特（L117），person--jac-jongert。
+- 科内利斯·德·罗姆（L117），person--cornelis-de-lorm。
+- Ovata玻璃器皿（L117），work--ovata-glassware。
+- 安德里斯·科皮尔（L117），person--andries-dirk-copier。
+- Peer玻璃器皿（L117），work--peer-glassware。
+- Glide玻璃器皿（L117），work--glide-glassware。
+- 梅茨公司（L121），institution--metz-co。
+- 约瑟夫·德·里乌夫（L121），person--joseph-de-leeuw。
+- 利伯提百货（L121），institution--liberty-london。
+- 德·普勒格纺织公司（L121），institution--de-ploeg。
+- 德·迪斯泰尔公司（L121），institution--de-distel。
+- 奥提·伯杰（L121），person--otti-berger。
+- 保罗·布朗伯格（L123），person--paul-bromberg。
+- Krat低价家具系列（L123），work--krat-furniture。
+- 迪欧·布儒瓦（L125），person--djo-bourgeois。
+- 艾尔玛·别尔科维奇（L125），person--elmar-berkovich。
+- 荷兰家庭主妇协会（L129），institution--dutch-association-housewives。
+- 凯瑟琳·毕秋（L129），person--catherine-beecher。
+- 格雷特·舒特-利霍茨基（L129），person--grete-schutte-lihotsky。
+- 荷兰式厨房（L129），work--holland-kitchen。
+- J. W. 扬森（L129），person--j-w-janzen。
+- 皮特·兹瓦特（L131），person--piet-zwart。
+- Bruynzeel公司（L131），institution--bruynzeel。
+- Bruynzeel厨房（L131），work--bruynzeel-kitchen。
+- 奥托·凡·图森布鲁克（L133），person--otto-van-tussenbroek。
+- 凡·德·赫姆公司（L133），institution--van-der-heem。
+- Erres品牌（L133），institution--erres。
+- SZ3真空吸尘器（L133），work--sz3-vacuum。
+- 阿里·费尔贝克（L133），person--ari-verbeek。
+- “发现”公司（L133），institution--inventum。
+- 钢管电加热器（L133），work--inventum-heater。
+- 飞利浦公司（L141），institution--philips。
+- 安东·飞利浦（L141），person--anton-philips。
+- 杰拉德·飞利浦（L141），person--gerard-philips。
+- Philite酚醛树脂（L143），concept--philite。
+- 列奥·贝克兰（L143），person--leo-baekeland。
+- “歌唱大师”收音机（L143），work--master-singer-radio。
+- 飞利格拉芙（L145），work--philigraaf。
+- 亚历山大·霍洛维茨（L145），person--alexandre-horowitz。
+- 飞利浦剃须刀（L145），work--philishave。
+- 路易斯·卡尔夫（L147），person--louis-kalff。
+- 飞利浦设计院（L147），institution--philips-design-institute。
+- 1937年巴黎博览会（L149），event--paris-exposition-1937。
+- 马塞尔·巴格涅特（L149），person--marcel-baugniet。
+- A. M. 卡桑德尔（L149），person--a-m-cassandre。
+- 福克飞机公司（L151），institution--fokker-aircraft-company。
+- “红色男爵”三翼飞机（L151），work--red-baron-aircraft。
+- 福克F-7飞机（L151），work--fokker-f7。
+- “铁皮鹅”飞机（L151），work--tin-goose。
+- 埃德塞尔·福特（L151），person--edsel-ford。
+- 荷兰皇家航空公司（L153），institution--klm。
+- 福克7B飞机（L153），work--fokker-7b。
+- 巴达维亚（L153），place--batavia。
+- 比利时航空（L155），institution--sabena。
+- 瑞士航空（L155），institution--swissair。
+- 扬·凡·科里本（L159），person--jan-van-krimpen。
+- 阿姆斯特丹字体铸造公司（L178），institution--type-foundry-amsterdam。
+- 中世纪荷兰体（L178），work--hollandsche-mediaeval。
+- 艾拉斜体（L180），work--ella-italic。
+- 中世纪伊拉斯谟体（L180），work--erasmus-mediaeval。
+- 格劳秀斯体（L180），work--grotius。
+- 诺贝尔体（L180），work--nobel-type。
+- 艾格蒙特体（L180），work--egmont-type。
+- 天秤体（L180），work--libra-type。
+- W.L.&J.布鲁斯出版社（L182），institution--w-l-j-brusse。
+- 罗兰·霍尔斯特-范·德·肖克（L182），person--henriette-roland-holst。
+- 理查德·罗兰·霍尔斯特（L182），person--richard-roland-holst。
+- 卢泰西亚体（L219），work--lutetia-type。
+- 荷兰恩斯赫德公司（L217），institution--enschede。
+- 安提戈涅体（L221），work--antigone-type。
+- 罗穆卢斯体（L221），work--romulus-type。
+- 卡罗尔·阿道夫·莱恩·卡谢（L225），person--carel-lion-cachet。
+- 扬·斯吕特（L227），person--jan-sluijters。
+- 威利·斯洛特（L227），person--willy-sluiters。
+- 皮特·凡·德·赫姆（L227），person--piet-van-der-hem。
+- 拉乌尔·海克斯（L227），person--raoul-hynckes。
+- C. H. 凡·德·里乌夫（L235），person--c-h-van-der-leeuw。
+- 鹿特丹学院装饰和工业艺术学院（L237），institution--rotterdam-academy。
+- 杰勒德·基尔扬（L237），person--gerard-kiljan。
+- 保罗·舒特马（L239），person--paul-schuitema。
+- 扬·奇肖尔德（L243），person--jan-tschichold。
+- 库尔特·施威特（L245），person--kurt-schwitters。
+- 荷兰电缆工厂（L247），institution--nkf。
+- “typotekt”排版观（L247），concept--typotekt。
+- 《热点》广告（L253），work--hot-spots-ad。
+- 约翰尼斯·卡尼斯（L263），person--johannis-canis。
+- 波鸿联合公司（L263），institution--bochumer-verein。
+- 《De Wapens Neder》（L269），publication--de-wapens-neder。
+- 《Nieuw Rusland》（L269），publication--nieuw-rusland。
+- 《Links Richten》（L269），publication--links-richten。
+- “联赛电影”（L269），institution--filmliga。
+- “八与建设”（L269），institution--de-8-en-opbouw。
+- 海牙皇家艺术学院（L271），institution--royal-academy-fine-arts-hague。
+- 维姆·布鲁斯（L271），person--wim-brusse。
+- 亨尼·卡恩（L273），person--henny-cahn。
+- 卡斯·奥修斯（L275），person--cas-oorthuys。
+- 马克·科尔索夫（L275），person--mark-kolthoff。
+- 《Afweerfront》（L275），publication--afweerfront。
+- 乔·沃斯奎尔（L275），person--jo-voskui。
+- OV20设计事务所（L275），institution--ov20。
+- 《独裁者的奥运会》海报（L275），work--dictators-olympics-poster。
+- 新艺术学院（L277），institution--nieuwe-kunst-school。
+- 保罗·雪铁龙（L277），person--paul-citroen。
+- 汉乔·罗斯（L282），person--hajo-rose。
+- Co-op 2设计公司（L282），institution--co-op-2。
+- 《国际纺织物》（L284），publication--international-textiles。
+- 伦敦运输局（L288），institution--london-transport。
+- 让·凡·罗延（L288），person--jean-francois-van-royen。
+- 荷兰邮局（L288），institution--ptt。
+- 媒体和宣传服务部（L292），institution--ppd。
+- P. G. 德·佩特（L292），person--p-g-de-pater。
+- W. F. 豪维（L292），person--w-f-gouwe。
+- 应用艺术研究所（L292），institution--institute-applied-arts。
+- P. A. H. 霍夫曼（L294），person--p-a-h-hofman。
+- 威廉敏娜女王（L296），person--queen-wilhelmina。
+- 《PTT之书》（L298），publication--het-boek-van-ptt。
+- 尼古拉斯·德·古（L298），person--nicolaas-de-koo。
+- 鹿特丹学院协会（L298），institution--rotterdam-school-association。
+- 亨德里克·尼古拉斯·沃克曼（L302），person--hendrik-werkman。
+- 《下一个电话》（L304），publication--the-next-call。
+- “druksels”单型印刷品（L304），concept--druksels。
+- 威廉·桑德伯格（L308），person--willem-sandberg。
+- ISOTYPE图形统计系统（L308），concept--isotype。
+- 阿姆斯特丹市立博物馆（L312），institution--stedelijk-museum。
+- 迪克·埃尔夫（L316），person--dick-elffers。
+- 布鲁塞尔皇家美术学院（L324），institution--academie-royale-beaux-arts。
+- 1925年巴黎博览会比利时馆（L324），building--belgian-pavilion-1925。
+- 德科恩兄弟公司（L324），institution--de-coene-freres。
+- 阿尔伯特一世国王（L328），person--king-albert-i。
+- 卡米勒·胡斯曼（L328），person--camille-huysmans。
+- 高等装饰艺术学院（L330），institution--isad。
+- 香格里拉坎布尔修道院（L330），building--abbey-la-cambre。
+- 休·何斯德（L330），person--huib-hoste。
+- 乔伊斯·麦恩（L330），person--joris-minne。
+- 伊丽莎白·德·桑德里尔（L330），person--elizabeth-de-saedeleer。
+- 卢西恩·德·洛克（L330），person--lucien-de-roeck。
+- 保罗·德尔沃（L330），person--paul-delvaux。
+- “7艺术”运动（L336），concept--sept-arts。
+- 《7艺术》期刊（L336），publication--sept-arts-journal。
+- 皮埃尔·布尔热瓦（L336），person--pierre-bourgeois。
+- 卡尔·梅斯（L336），person--karl-maes。
+- 约瑟夫·佩特斯（L336），person--jozef-peeters。
+- 维克多·塞尔夫朗克（L336），person--victor-servranckx。
+- 威利·凯塞尔斯（L340），person--willy-kessels。
+- 维克多·德·康塞尔家具工厂（L340），institution--victor-de-cunsel。
+- 比利时国家铁路公司（L344），institution--belgian-national-railways。
+- 1930年国际海事和殖民地展（L349），event--maritime-colonial-exhibition-1930。
+- 1935年布鲁塞尔世界博览会（L349），event--brussels-worlds-fair-1935。
+- “古老的布鲁塞尔”重建（L349），work--old-brussels。
+- 1937年巴黎世界博览会比利时馆（L351），event--paris-worlds-fair-1937-belgium。
+- 工匠卧室（L353），work--artisans-bedroom。
+- ISAD印刷店（L357），institution--isad-print-shop。
+- Indépendent字体（L359），work--independant-type。
+- G.科莱特（L367），person--g-colette。
+- J.杜富尔（L367），person--j-dufour。
+- 《综述》（L369），publication--the-overview。
+- 米歇尔·瑟福尔（L369），person--michel-seuphor。
+- “闪烁工作坊”（L369），institution--atelier-fulgura。
+- 阿根廷灯泡宣传材料（L369），work--argenta-lamp-campaign。
+- 范德·埃尔斯特烟草公司（L371），institution--vander-elst。
+- “贝尔加女士”商标（L371），work--miss-belga。
+- “广告创作”公司（L371），institution--les-creations-publicitaires。
+- 克莱斯勒汽车（L371），institution--chrysler。
+- “飞翔的苏格兰人”海报（L371），work--flying-scotsman-poster。
+- 奥古斯特·曼波（L373），person--august-mambour。
+- 国营法布里克公司（L373），institution--fabrique-nationale。
+- 乔斯·科恩（L373），person--jos-coene。
+- 约瑟夫·宾德（L373），person--joseph-binder。
+- 勒内·马格利特（L386），person--rene-magritte。
+- “东戈”广告工作室（L386），institution--dongo。
+- 《形象的叛逆》（L386），work--treachery-of-images。
+- 雷克斯主义（L386），concept--rexism。
+- 反雷克斯主义海报（L386），work--hitler-mirror-poster。
+- 《技术和构造的艺术风格》（L390），work--der-stil-book。
+- 联邦技术大学（L390），institution--federal-polytechnic-zurich。
+- 洛桑工业艺术博物馆（L392），institution--lausanne-industrial-art-museum。
+- 日内瓦应用艺术学校（L392），institution--geneva-applied-arts-school。
+- 苏黎世应用艺术博物馆（L392），institution--zurich-applied-arts-museum。
+- 苏黎世应用艺术学校（L392），institution--zurich-applied-arts-school。
+- 巴塞尔综合贸易学校（L392），institution--basel-gewerbeschule。
+- 查尔斯·拉波拉特尼（L394），person--charles-leplattinier。
+- 拉绍德封应用艺术学校（L394），institution--la-chaux-de-fonds-school。
+- L'Oeuvre（L396），institution--loeuvre。
+- 瑞士工业同盟（L396），institution--swiss-werkbund。
+- 1914年瑞士国际展览会（L398），event--swiss-national-exhibition-1914。
+- 1918年瑞士工业同盟展览会（L398），event--swiss-werkbund-exhibition-1918。
+- 1922年国家应用艺术展览会（L398），event--swiss-applied-arts-exhibition-1922。
+- 西格弗里德·吉迪翁（L400），person--sigfried-giedion。
+- 海因里希·沃尔夫林（L400），person--heinrich-wolfflin。
+- 维尔纳·莫泽（L402），person--werner-moser。
+- 鲁道夫·格雷伯（L402），person--rudolf-graber。
+- “住宅需求”公司（L402），institution--wohnbedarf。
+- “十二月工厂”（L402），institution--embruw-werke。
+- 豪尔根-格拉鲁斯（L402），institution--horgen-glarus。
+- 麦克斯·恩斯特·艾弗里（L402），person--max-ernst-haefeli。
+- “内置闪光灯”落地灯（L402），work--built-in-flash-lamp。
+- 亨·布雷登迪克（L402），person--hin-bredendieck。
+- BAG灯具制造商（L402），institution--bag-lamp。
+- 派拉德公司（L408），institution--paillard。
+- 尼古拉斯·沃达斯（L408），person--nicolas-vadasz。
+- 艾铁恩·沃达斯（L408），person--etienne-vadasz。
+- 积家（L410），institution--jaeger-le-coultre。
+- 指南针相机（L410），work--compass-camera。
+- 奥托弗恩公司（L410），institution--autophon。
+- 沃尔特·凯斯廷（L410），person--walter-kesting。
+- 瑞士联邦铁路公司（L412），institution--sbb。
+- “红箭”火车（L412），work--red-arrow-train。
+- 保罗·亚雷（L412），person--paul-jaray。
+- 1939年瑞士国家展览会（L414），event--landi-1939。
+- 皮埃尔·戈沙（L419），person--pierre-gauchat。
+- “兰迪”椅（L421），work--landi-chair。
+- 汉斯·科雷（L421），person--hans-coray。
+- 传统村落（L421），concept--dorfli。
+- 汉斯·艾尔尼（L423），person--hans-erni。
+- 狄奥斐卢斯·史丹林（L427），person--theophile-steinlen。
+- 费迪南德·霍德勒（L427），person--ferdinand-hodler。
+- 库诺·艾米特（L427），person--cuno-amiet。
+- 奥古斯托·贾科梅蒂（L427），person--augusto-giacometti。
+- 埃米尔·卡蒂诺克斯（L427），person--emile-cardinaux。
+- 1914年国家展览会海报（L429），work--cardinaux-exhibition-poster。
+- 伯克哈特·曼戈尔德（L431），person--burkhard-mangold。
+- 奥托·鲍姆贝格尔（L433），person--otto-baumberger。
+- 尼克劳斯·施特克林（L433），person--niklaus-stoecklin。
+- 奥托·莫拉克（L433），person--otto-morach。
+- J.E.沃尔芬博格印刷商（L433），institution--wolfensberger。
+- 加巴止咳药海报（L439），work--gaba-poster。
+- 雨果·劳比（L439），person--hugo-laubi。
+- 卡尔·伯克利（L439），person--carl-bockli。
+- 查尔斯·库恩（L439），person--charles-kuhn。
+- “汉堡-凯尔”男装公司（L447），institution--pkz。
+- PKZ大衣海报（L447），work--pkz-coat-poster。
+- 约翰·阿尔纳（L451），person--johann-arnhold。
+- 赫尔曼·布莱瑟尔（L451），person--hermann-blaser。
+- 亚历克斯·狄格曼（L451），person--alex-diggelman。
+- 彼得·波克哈瑟（L451），person--peter-birkhauser。
+- 巴塞尔Kunsthalle美术馆（L455），institution--kunsthalle-basel。
+- 苏黎世达达主义（L455），concept--dada-zurich。
+- 新生活派（L457），concept--das-neue-leben。
+- 桑迪·沙文斯基（L459），person--xanti-schawinsky。
+- 西奥·巴尔莫（L459），person--theo-ballmer。
+- 马克斯·比尔（L459），person--max-bill。
+- 卡罗拉·吉迪翁·维科尔（L459），person--carola-giedion-welcker。
+- 格奥尔·施密特（L459），person--georg-schmidt。
+- 瑞士构成主义ABC杂志（L461），publication--abc-swiss。
+- 《G》杂志（L461），publication--g-magazine。
+- 《艺术的价值》（L463），work--die-kunstismen。
+- 1929年苏黎世俄罗斯展（L467），event--russian-exhibition-zurich。
+- 沃尔特·塞利克斯（L469），person--walter-cyliax。
+- 弗雷茨兄弟印刷厂（L469），institution--fretz-brothers。
+- 瑞士《工作》（L469），publication--das-werk。
+- 《印刷月刊》（L469），publication--typographische-monatsblatter。
+- 赫伯特·马特（L473），person--herbert-matter。
+- Debernet & Peignot印刷厂（L473），institution--debernet-peignot。
+- 麦克斯·达兰（L481），person--max-dalang。
+- 艺术广告局（L481），institution--atelier-kunstlerische-reklame。
+- J.沃尔特·汤普森（L481），person--j-walter-thompson。
+- 雨果·闵斯特伯格（L481），person--hugo-munsterberg。
+- 理查德·保罗·洛斯（L483），person--richard-paul-lohse。
+- 阿洛伊斯·卡瑞吉（L483），person--alois-carigiet。
+- 汉斯·诺伊堡（L483），person--hans-neuburg。
+- 福克旺学校（L485），institution--folkwang-school。
+- Injecta压铸厂广告（L487），work--injecta-ads。
+- Thécla钢铁厂（L487），institution--thecla。
+- 汉斯·特罗默尔（L497），person--hans-trommer。
+- 广告图形工作室（L497），institution--atelier-reklame-grafik。
+- 让·克里斯托弗出版社（L499），institution--jean-christophe-verlag。
+- 欧罗巴出版社（L499），institution--europa-verlag。
+- 古腾堡图书协会（L499），institution--gutenberg-book-guild。
+- 卡米尔·格雷塞（L503），person--camille-graeser。
+- 维丽娜·罗温伯格（L503），person--verena-loewensberg。
+- 里奥·卢比（L503），person--leo-leuppi。
+- 安联艺术家协会（L503），institution--allianz。
+- 瑞士平面设计师协会（L503），institution--swiss-graphic-designers-association。
+- 苏黎世美术馆（L507），institution--zurich-kunsthaus。
+- “具象建筑”宣言（L507），concept--konkrete-gestaltung。
+- “比尔广告”工作室（L518），institution--bill-reklame。
+- 《信息》杂志（L522），publication--information-magazine。
+- 柏林德国建筑展（L524），event--german-building-exhibition-berlin。
+- 波兹南国际交通和旅游展（L524），event--poznan-traffic-tourism-exhibition。
+- 1936年米兰三年展（L524），event--milan-triennale-1936。
+- 《Casabella》（L524），publication--casabella。
+- 本诺·施瓦贝（L526），person--benno-schwabe。
+- 《不对称排版》（L528），work--asymmetric-typography。
+- 《乔治·特朗普城》（L530），work--georg-trump-city。
+- 《彭罗斯年刊》（L532），publication--penrose-annual。
+- 恩斯特·凯勒（L540），person--ernst-keller。
+- 沃尔特·卡奇（L544），person--walter-kach。
+- 赫尔曼·艾迪本（L544），person--hermann-eidenbenz。
+- 杰拉尔·麦丁格（L544），person--gerard-miedinger。
+- 阿尔佛雷德·威廉姆（L544），person--alfred-willimann。
+- 亨利·斯坦纳（L544），person--heiri-steiner。
+- 沃尔特·哈代格（L544），person--walter-herdeg。
+- 《Graphis》（L544），publication--graphis。
+- 汉斯·芬斯勒（L546），person--hans-finsler。
+- Gotica字体（L562），work--gotica-type。
+- Matura字体（L562），work--matura-type。
+- Symphonie字体（L562），work--symphonie-type。
+- 多拉·豪特（L571），person--dora-hauth。
+- 弗里达·阿伦巴赫·梅尔（L571），person--frida-allenbach-meier。
+- 海琳·哈斯鲍尔-瓦拉斯（L571），person--helene-haasbauer-wallrath。
+- “实用厨房”展览海报（L571），work--practical-kitchen-poster。
+- 加泰罗尼亚（L575），place--catalonia。
+- 1888年巴塞罗那世界博览会（L575），event--barcelona-universal-exhibition-1888。
+- 地方主义者联盟（L577），institution--lliga-regionalista。
+- 联邦组织（L577），institution--mancomunitat。
+- 多梅内克·蒙塔内尔（L579），person--lluis-domenech-montaner。
+- 普格·卡特费茨（L579），person--josep-puig-cadafalch。
+- 装饰艺术推广协会（L579），institution--fad。
+- 1929年巴塞罗那国际展览（L583），event--barcelona-international-exhibition-1929。
+- 1929年伊比利亚美洲展（L585），event--iberian-american-exhibition-1929。
+- 国家宫（L587），building--national-palace-barcelona。
+- 新百年主义（L587），concept--noucentisme。
+- 欧金尼·奥尔斯（L587），person--eugeni-dors。
+- 巴塞罗那德国馆（L594），building--german-pavilion-barcelona。
+- 加泰罗尼亚当代建筑进步建筑师和技工团（L596），institution--gatcpac。
+- 约瑟夫·塞尔特（L596），person--josep-lluis-sert。
+- 何塞普·托雷斯·格拉夫（L598），person--josep-torres-clave。
+- 莱蒙·杜兰·雷诺兹（L598），person--raimon-duran-reynals。
+- 赫尔曼·罗德里格斯·阿里亚斯（L598），person--german-rodriguez-arias。
+- 西克斯特·伊列斯卡斯（L598），person--sixt-illescas。
+- 费尔南达·加西亚·梅卡达（L598），person--fernando-garcia-mercadal。
+- 西班牙当代建筑进步建筑师和技工团（L598），institution--gatepac。
+- 《A.C.: 当代活动文献》（L600），publication--ac-documentos。
+- “今日住所家具装饰”商店（L602），institution--midva。
+- Rolaco-MAC公司（L604），institution--rolaco-mac。
+- 路易斯·费杜奇·鲁伊斯（L604），person--luiz-feduchi-ruiz。
+- 文森特·易塞德（L604），person--vicente-eced。
+- 装饰艺术大楼（L604），building--art-deco-carrion。
+- 首都电影院（L604），institution--capitol-cinema。
+- 奇科特酒吧（L611），institution--bar-chicote。
+- 路易斯·萨托（L611），person--luiz-gutierrez-soto。
+- Solac家电公司（L613），institution--solac。
+- Iberia收音机（L613），work--iberia-radio。
+- La Cuadra电动汽车（L615），work--la-cuadra-car。
+- Elizalde豪华汽车（L615），work--elizalde-car。
+- 埃米利奥·巴萨高迪（L617），person--emilio-basagoiti。
+- J-12汽车（L617），work--hispano-suiza-j12。
+- 弗朗西斯·阿西斯·加里（L623），person--francesc-assis-gali。
+- “艺术学校”（L623），institution--escola-d-art。
+- 琼·米罗（L621），person--joan-miro。
+- 萨尔瓦多·达利（L621），person--salvador-dali。
+- 费德里科·里巴斯（L625），person--federico-ribas。
+- 塞尔瓦多·巴尔托洛齐（L625），person--salvador-bartolozzi。
+- 拉斐尔·佩纳戈斯（L625），person--rafael-de-penagos。
+- “芬芳少女”（L625），institution--perfumeria-gal。
+- Perfumería Calber（L625），institution--perfumeria-calber。
+- Myrurgia（L625），institution--myrurgia。
+- 爱德华多·詹纳（L625），person--eduardo-jenner。
+- Perfumería Floralia（L625），institution--perfumeria-floralia。
+- 加耶哈出版社（L631），institution--calleja-publisher。
+- 哈维尔·戈斯（L633），person--javier-gose。
+- Suderal除臭剂海报（L633），work--suderal-poster。
+- 约瑟夫·莫雷尔（L635），person--josep-morrell。
+- “莫芙特”丝袜海报（L635），work--molfort-poster。
+- 20世纪福克斯（L635），institution--twentieth-century-fox。
+- “莫诺普尔汽油”海报（L635），work--monopol-gasoline-poster。
+- 安东尼奥·莫林（L637），person--antonio-moline。
+- 帕科·里维拉（L637），person--paco-ribera。
+- 何塞普·阿卢马（L637），person--josep-aluma。
+- 安东尼·克拉夫（L637），person--antoni-clave。
+- 米高梅（L637），institution--mgm。
+- 《化身博士》海报（L637），work--dr-jekyll-poster。
+- 阿图罗·巴利斯特（L639），person--arturo-ballester。
+- 何塞普·雷诺（L639），person--josep-renau。
+- 普罗米修斯出版社（L639），institution--prometeo。
+- 文森特·布拉斯科·艾贝尼兹（L639），person--vicente-blasco-ibanez。
+- 杰克·伦敦（L639），person--jack-london。
+- 赫利奥斯-百讯达（L641），institution--helios-publicitas。
+- 洛斯·蒂罗勒斯（L641），institution--los-tiroleses。
+- 公共盛会（L641），institution--publicidad-gala。
+- 塞斯·巴拉尔（L641），institution--seix-barral。
+- 弗兰茨·史朱沃（L643），person--franz-schuwer。
+- 德尔格兄弟（L643），institution--draeger-freres。
+- 米格尔·耐罗（L643），person--miguel-narro。
+- 马蒂·巴斯（L643），person--marti-bas。
+- 洛伦佐·戈尼伊（L643），person--lorenzo-goni。
+- 埃瓦里斯特·莫拉（L643），person--evarist-mora。
+- 理查德·格拉特·米拉克莱（L643），person--ricard-giralt-miracle。
+- 尼克劳·米拉莱斯（L643），person--nicolau-miralles。
+- 玛嘉广告公司（L645），institution--maga。
+- 百迅达（L645），institution--publicitas。
+- 普雷·卡塔拉·匹克（L647），person--pere-catala-pic。
+- 希托尼特里纳药片广告（L647），work--citronitrina-ad。
+- 何塞普·萨拉（L647），person--josep-sala。
+- 洛卡珠宝公司（L647），institution--roca-jewelry。
+- 《新世界》（L649），publication--nuevo-mundo。
+- 《反思》（L649），publication--reflejos。
+- 《黑白》（L649），publication--blanco-y-negro。
+- 《八方》（L649），publication--dacii-dalla。
+- 威尔·法伯（L649），person--will-faber。
+- 毛利西奥·阿姆斯特（L651），person--mauricio-amster。
+- 《艺术》（L653），publication--arte-journal。
+- 安瑞科·克罗斯-比达尔（L653），person--enric-crous-vidal。
+- “拉丁图形”运动（L653），concept--grafica-latina。
+- 吉尔勒莫·门多萨（L653），person--guillermo-de-mendoza。
+- 西班牙内战（L657），event--spanish-civil-war。
+- 弗朗西斯科·拉戈·卡瓦列罗（L661），person--francisco-largo-caballero。
+- 马德里防卫委员会（L663），institution--junta-defensa-madrid。
+- 宣传委员会（L663），institution--commissariat-propaganda。
+- 专业设计师联盟（L665），institution--sindicat-dibuixants。
+- 赫利奥斯·戈麦斯（L665），person--helios-gomez。
+- 卡尔斯·丰奇塞雷（L665），person--carles-fontsere。
+- 詹姆斯·蒙哥马利·弗莱格（L665），person--james-montgomery-flagg。
+- 德米特里·摩尔（L665），person--dmitri-moor。
+- 何塞普·巴达萨诺（L669），person--josep-bardasano。
+- 何塞普·艾斯博特（L669），person--josep-espert。
+- 何塞·布里奥内斯（L669），person--jose-briones。
+- 斯坦伯格兄弟（L669），institution--stenberg-brothers。
+- 布尔什维克革命（L671），concept--bolshevik-revolution。
+- 苏维埃社会主义现实主义（L671），concept--soviet-socialist-realism。
+- 《粉碎法西斯主义》海报（L673），work--smash-fascism-poster。
+- 曼纽尔·蒙莱昂（L673），person--manuel-monleon。
+- 《新文化》（L679），publication--nueva-culture。
+- 《十月》（L679），publication--octubre。
+- 《研究》（L679），publication--estudios。
+- 普拉多博物馆（L681），institution--prado-museum。
+- 《格尔尼卡》壁画（L681），work--guernica-mural。
+- 1937年西班牙馆（L683），building--spanish-republic-pavilion-1937。
+- 路易斯·拉卡萨（L683），person--luis-lacasa。
+- 《加泰罗尼亚农民的反抗》（L683），work--catalan-peasant-in-revolt。
+- 埃莱夫塞里奥斯·韦尼泽洛斯（L689），person--eleutherios-venizelos。
+- 青年土耳其党（L689），institution--young-turks。
+- 乔治二世（L693），person--king-george-ii。
+- 伊万尼斯·梅塔克萨斯（L695），person--ioannis-metaxas。
+- “第三希腊文明”（L695），concept--third-hellenic-civilization。
+- 国家青年组织（L697），institution--eon。
+- 阿耳特弥斯·亚戈（L701），person--artemis-yagou。
+- 希腊产品常设展（L707），event--permanent-exhibition-greek-products。
+- 弗基昂·迪米特里亚迪斯（L704），person--fokion-dimitriadis。
+- 宇宙冶金公司（L709），institution--kosmos-metallurgical。
+- 忒弥斯公司（L709），institution--thermis。
+- 屈塔希亚陶器（L713），concept--kioutacheia。
+- 埃尔维拉无线电公司（L715），institution--elvira-radio。
+- 斯维塔蒂斯工艺美术学校（L717），institution--sivitanidios-school。
+- 法国国立工艺美术学院（L717），institution--ecole-nationale-arts-metiers。
+- 雅典国家技术大学（L717），institution--national-technical-university-athens。
+- 希腊工业家和手工艺联合会（L717），institution--federation-greek-industrialists。
+- 希腊《工作》（L719），publication--erga。
+- 玛丽亚·尼古拉斯（L727），person--maria-nicholas。
+- 朗布罗普洛斯兄弟百货公司（L727），institution--lambropoulos-brothers。
+- 卡赞扎基斯-斯波拉凯斯工作室（L737），institution--kastanakis-spachis。
+- 尼可斯·卡赞扎基斯（L737），person--nikos-kastanakis。
+- A.斯波拉凯斯（L737），person--a-spachis。
+- 帕帕斯查特斯烟草公司（L737），institution--papastratos。
+- GEO广告公司（L739），institution--geo-agency。
+- 艾格拉斯·西奥多洛保罗斯（L739），person--aggelos-theodoropoulos。
+- 柯达（L741），institution--kodak。
+- 歌手缝纫机公司（L741），institution--singer。
+- 格瑞克广告公司（L743），institution--greka。
+- 科斯塔斯·科加斯（L743），person--kostas-kotzias。
+- DITS广告公司（L743），institution--dits。
+- 塞奥佐罗·塔桑蒂利斯（L743），person--theodoros-tsantilis。
+- 阿尔玛广告公司（L743），institution--alma。
+- 塔索斯·巴瑞利斯（L743），person--tassos-bryonis。
+- 梅涅特广告公司（L743），institution--menetor。
+- 塔基斯·西奥多洛保罗斯（L743），person--takis-theofilopoulos。
+- 艾格拉斯·特洛安诺斯（L743），person--aggelos-troianos。
+- 米诺斯广告公司（L743），institution--minos。
+- 米诺斯·西米尼迪斯（L743），person--minos-symeonidis。
+- 帕诺思·艾拉凡提诺斯（L745），person--panos-aravantinos。
+- 科斯塔斯·西奥罗基蒂斯（L745），person--kostas-theologidis。
+- 斯蒂芬诺斯·艾尔玛利奥提斯（L745），person--stephanos-almaliotis。
+- 帕里克里斯·维赞提奥斯（L745），person--perikles-vyzantios。
+- 希腊国家旅游局（L747），institution--greek-national-tourism。
+- 赛勒斯·波丽克罗尼埃迪（L747），person--celest-polychroniadi。
+- 乔治斯·古纳罗伯勒斯（L747），person--georgios-gounaropoulos。
+- 《胜利，自由》海报（L753），work--victory-freedom-poster。
+
+### 逐块核查结果
+
+| 块 | 原文范围 | 具体对象或原文标签 | 决策及理由 |
+|---|---|---|---|
+| ch24-b01 | L1-L5 | 章首图像链接与章名 | 未建卡。章首图链接无图名与独立信息；章名只标记全章范围。 |
+| ch24-b02 | L6-L13 | 国际联盟、贝尼托·墨索里尼、安东尼奥·萨拉萨尔、弗朗西斯科·佛朗哥、雷克斯特党、普里莫·德·里维拉 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b03 | L14-L29 | 威廉·皮纳特、荷兰三方同盟、荷兰工业博览会、工业艺术协会（BKI） | 有准入对象。列明可独立定位的对象。 |
+| ch24-b04 | L30-L56 | 阿姆斯特丹学派、米歇尔·德·克勒克、皮特·克雷莫、扬·格拉塔、船屋、扬·凡·德·梅、希尔多·克洛普、蜂巢百货公司、“住宅”家具公司、亨德里克斯·韦德维尔德、赫尔曼·芬斯特林、“曲折风格” | 有准入对象。列明可独立定位的对象。 |
+| ch24-b05 | L57-L70 | 新海牙学派、亨克·沃达、Pössenbacher工作室、爱德华·菲佛、Pander公司、科尔·艾伦斯、布鲁诺特、弗里茨·史班嘉德、LOV家具厂、杰瑞特·佩尔特、森文斯坦别墅椅、塞米、“新阿姆斯特丹”号室内 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b06 | L71-L99 | 风格派、皮特·蒙德里安、维尔莫什·哈查尔、罗伯特·范特霍夫、扬·维尔斯、《风格》杂志、舍恩马克尔斯、巴特·范·德·列克、巴特·德·里赫特、皮特·克拉哈默尔、乌德勒支工艺美术博物馆、红蓝椅、施罗德住宅、特鲁斯·施罗德、哈托格诊所灯具 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b07 | L100-L138 | “基建”建筑俱乐部、凡·德·瓦特、吉斯本、W. H. 吉斯本公司、Giso吊灯、范内尔工厂、乔纳斯·布林克曼、新建筑运动、荷兰功能主义ABC杂志、新法兰克福、莱尔丹玻璃公司、库赤斯、德·巴泽尔、雅克·琼戈特、科内利斯·德·罗姆、Ovata玻璃器皿、安德里斯·科皮尔、Peer玻璃器皿、Glide玻璃器皿、梅茨公司、约瑟夫·德·里乌夫、利伯提百货、德·普勒格纺织公司、德·迪斯泰尔公司、奥提·伯杰、保罗·布朗伯格、Krat低价家具系列、迪欧·布儒瓦、艾尔玛·别尔科维奇、荷兰家庭主妇协会、凯瑟琳·毕秋、格雷特·舒特-利霍茨基、荷兰式厨房、J. W. 扬森、皮特·兹瓦特、Bruynzeel公司、Bruynzeel厨房、奥托·凡·图森布鲁克、凡·德·赫姆公司、Erres品牌、SZ3真空吸尘器、阿里·费尔贝克、“发现”公司、钢管电加热器 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b08 | L139-L156 | 飞利浦公司、安东·飞利浦、杰拉德·飞利浦、Philite酚醛树脂、列奥·贝克兰、“歌唱大师”收音机、飞利格拉芙、亚历山大·霍洛维茨、飞利浦剃须刀、路易斯·卡尔夫、飞利浦设计院、1937年巴黎博览会、马塞尔·巴格涅特、A. M. 卡桑德尔、福克飞机公司、“红色男爵”三翼飞机、福克F-7飞机、“铁皮鹅”飞机、埃德塞尔·福特、荷兰皇家航空公司、福克7B飞机、巴达维亚、比利时航空、瑞士航空 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b09 | L157-L175 | 扬·凡·科里本 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b10 | L176-L183 | 阿姆斯特丹字体铸造公司、中世纪荷兰体、艾拉斜体、中世纪伊拉斯谟体、格劳秀斯体、诺贝尔体、艾格蒙特体、天秤体、W.L.&J.布鲁斯出版社、罗兰·霍尔斯特-范·德·肖克、理查德·罗兰·霍尔斯特 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b11 | L184-L222 | 卢泰西亚体、荷兰恩斯赫德公司、安提戈涅体、罗穆卢斯体 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b12 | L223-L240 | 卡罗尔·阿道夫·莱恩·卡谢、扬·斯吕特、威利·斯洛特、皮特·凡·德·赫姆、拉乌尔·海克斯、C. H. 凡·德·里乌夫、鹿特丹学院装饰和工业艺术学院、杰勒德·基尔扬、保罗·舒特马 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b13 | L241-L285 | 扬·奇肖尔德、库尔特·施威特、荷兰电缆工厂、“typotekt”排版观、《热点》广告、约翰尼斯·卡尼斯、波鸿联合公司、《De Wapens Neder》、《Nieuw Rusland》、《Links Richten》、“联赛电影”、“八与建设”、海牙皇家艺术学院、维姆·布鲁斯、亨尼·卡恩、卡斯·奥修斯、马克·科尔索夫、《Afweerfront》、乔·沃斯奎尔、OV20设计事务所、《独裁者的奥运会》海报、新艺术学院、保罗·雪铁龙、汉乔·罗斯、Co-op 2设计公司、《国际纺织物》 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b14 | L286-L299 | 伦敦运输局、让·凡·罗延、荷兰邮局、媒体和宣传服务部、P. G. 德·佩特、W. F. 豪维、应用艺术研究所、P. A. H. 霍夫曼、威廉敏娜女王、《PTT之书》、尼古拉斯·德·古、鹿特丹学院协会 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b15 | L300-L317 | 亨德里克·尼古拉斯·沃克曼、《下一个电话》、“druksels”单型印刷品、威廉·桑德伯格、ISOTYPE图形统计系统、阿姆斯特丹市立博物馆、迪克·埃尔夫 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b16 | L318-L319 | 比利时节标题 | 未建卡。节标题只切换国家范围，具体内容在后续小节。 |
+| ch24-b17 | L320-L333 | 布鲁塞尔皇家美术学院、1925年巴黎博览会比利时馆、德科恩兄弟公司、阿尔伯特一世国王、卡米勒·胡斯曼、高等装饰艺术学院、香格里拉坎布尔修道院、休·何斯德、乔伊斯·麦恩、伊丽莎白·德·桑德里尔、卢西恩·德·洛克、保罗·德尔沃 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b18 | L334-L341 | “7艺术”运动、《7艺术》期刊、皮埃尔·布尔热瓦、卡尔·梅斯、约瑟夫·佩特斯、维克多·塞尔夫朗克、威利·凯塞尔斯、维克多·德·康塞尔家具工厂 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b19 | L342-L354 | 比利时国家铁路公司、1930年国际海事和殖民地展、1935年布鲁塞尔世界博览会、“古老的布鲁塞尔”重建、1937年巴黎世界博览会比利时馆、工匠卧室 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b20 | L355-L387 | ISAD印刷店、Indépendent字体、G.科莱特、J.杜富尔、《综述》、米歇尔·瑟福尔、“闪烁工作坊”、阿根廷灯泡宣传材料、范德·埃尔斯特烟草公司、“贝尔加女士”商标、“广告创作”公司、克莱斯勒汽车、“飞翔的苏格兰人”海报、奥古斯特·曼波、国营法布里克公司、乔斯·科恩、约瑟夫·宾德、勒内·马格利特、“东戈”广告工作室、《形象的叛逆》、雷克斯主义、反雷克斯主义海报 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b21 | L388-L424 | 《技术和构造的艺术风格》、联邦技术大学、洛桑工业艺术博物馆、日内瓦应用艺术学校、苏黎世应用艺术博物馆、苏黎世应用艺术学校、巴塞尔综合贸易学校、查尔斯·拉波拉特尼、拉绍德封应用艺术学校、L'Oeuvre、瑞士工业同盟、1914年瑞士国际展览会、1918年瑞士工业同盟展览会、1922年国家应用艺术展览会、西格弗里德·吉迪翁、海因里希·沃尔夫林、维尔纳·莫泽、鲁道夫·格雷伯、“住宅需求”公司、“十二月工厂”、豪尔根-格拉鲁斯、麦克斯·恩斯特·艾弗里、“内置闪光灯”落地灯、亨·布雷登迪克、BAG灯具制造商、派拉德公司、尼古拉斯·沃达斯、艾铁恩·沃达斯、积家、指南针相机、奥托弗恩公司、沃尔特·凯斯廷、瑞士联邦铁路公司、“红箭”火车、保罗·亚雷、1939年瑞士国家展览会、皮埃尔·戈沙、“兰迪”椅、汉斯·科雷、传统村落、汉斯·艾尔尼 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b22 | L425-L452 | 狄奥斐卢斯·史丹林、费迪南德·霍德勒、库诺·艾米特、奥古斯托·贾科梅蒂、埃米尔·卡蒂诺克斯、1914年国家展览会海报、伯克哈特·曼戈尔德、奥托·鲍姆贝格尔、尼克劳斯·施特克林、奥托·莫拉克、J.E.沃尔芬博格印刷商、加巴止咳药海报、雨果·劳比、卡尔·伯克利、查尔斯·库恩、“汉堡-凯尔”男装公司、PKZ大衣海报、约翰·阿尔纳、赫尔曼·布莱瑟尔、亚历克斯·狄格曼、彼得·波克哈瑟 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b23 | L453-L512 | 巴塞尔Kunsthalle美术馆、苏黎世达达主义、新生活派、桑迪·沙文斯基、西奥·巴尔莫、马克斯·比尔、卡罗拉·吉迪翁·维科尔、格奥尔·施密特、瑞士构成主义ABC杂志、《G》杂志、《艺术的价值》、1929年苏黎世俄罗斯展、沃尔特·塞利克斯、弗雷茨兄弟印刷厂、瑞士《工作》、《印刷月刊》、赫伯特·马特、Debernet & Peignot印刷厂、麦克斯·达兰、艺术广告局、J.沃尔特·汤普森、雨果·闵斯特伯格、理查德·保罗·洛斯、阿洛伊斯·卡瑞吉、汉斯·诺伊堡、福克旺学校、Injecta压铸厂广告、Thécla钢铁厂、汉斯·特罗默尔、广告图形工作室、让·克里斯托弗出版社、欧罗巴出版社、古腾堡图书协会、卡米尔·格雷塞、维丽娜·罗温伯格、里奥·卢比、安联艺术家协会、瑞士平面设计师协会、苏黎世美术馆、“具象建筑”宣言 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b24 | L513-L537 | “比尔广告”工作室、《信息》杂志、柏林德国建筑展、波兹南国际交通和旅游展、1936年米兰三年展、《Casabella》、本诺·施瓦贝、《不对称排版》、《乔治·特朗普城》、《彭罗斯年刊》 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b25 | L538-L572 | 恩斯特·凯勒、沃尔特·卡奇、赫尔曼·艾迪本、杰拉尔·麦丁格、阿尔佛雷德·威廉姆、亨利·斯坦纳、沃尔特·哈代格、《Graphis》、汉斯·芬斯勒、Gotica字体、Matura字体、Symphonie字体、多拉·豪特、弗里达·阿伦巴赫·梅尔、海琳·哈斯鲍尔-瓦拉斯、“实用厨房”展览海报 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b26 | L573-L580 | 加泰罗尼亚、1888年巴塞罗那世界博览会、地方主义者联盟、联邦组织、多梅内克·蒙塔内尔、普格·卡特费茨、装饰艺术推广协会 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b27 | L581-L618 | 1929年巴塞罗那国际展览、1929年伊比利亚美洲展、国家宫、新百年主义、欧金尼·奥尔斯、巴塞罗那德国馆、加泰罗尼亚当代建筑进步建筑师和技工团、约瑟夫·塞尔特、何塞普·托雷斯·格拉夫、莱蒙·杜兰·雷诺兹、赫尔曼·罗德里格斯·阿里亚斯、西克斯特·伊列斯卡斯、费尔南达·加西亚·梅卡达、西班牙当代建筑进步建筑师和技工团、《A.C.: 当代活动文献》、“今日住所家具装饰”商店、Rolaco-MAC公司、路易斯·费杜奇·鲁伊斯、文森特·易塞德、装饰艺术大楼、首都电影院、奇科特酒吧、路易斯·萨托、Solac家电公司、Iberia收音机、La Cuadra电动汽车、Elizalde豪华汽车、埃米利奥·巴萨高迪、J-12汽车 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b28 | L619-L654 | 弗朗西斯·阿西斯·加里、“艺术学校”、琼·米罗、萨尔瓦多·达利、费德里科·里巴斯、塞尔瓦多·巴尔托洛齐、拉斐尔·佩纳戈斯、“芬芳少女”、Perfumería Calber、Myrurgia、爱德华多·詹纳、Perfumería Floralia、加耶哈出版社、哈维尔·戈斯、Suderal除臭剂海报、约瑟夫·莫雷尔、“莫芙特”丝袜海报、20世纪福克斯、“莫诺普尔汽油”海报、安东尼奥·莫林、帕科·里维拉、何塞普·阿卢马、安东尼·克拉夫、米高梅、《化身博士》海报、阿图罗·巴利斯特、何塞普·雷诺、普罗米修斯出版社、文森特·布拉斯科·艾贝尼兹、杰克·伦敦、赫利奥斯-百讯达、洛斯·蒂罗勒斯、公共盛会、塞斯·巴拉尔、弗兰茨·史朱沃、德尔格兄弟、米格尔·耐罗、马蒂·巴斯、洛伦佐·戈尼伊、埃瓦里斯特·莫拉、理查德·格拉特·米拉克莱、尼克劳·米拉莱斯、玛嘉广告公司、百迅达、普雷·卡塔拉·匹克、希托尼特里纳药片广告、何塞普·萨拉、洛卡珠宝公司、《新世界》、《反思》、《黑白》、《八方》、威尔·法伯、毛利西奥·阿姆斯特、《艺术》、安瑞科·克罗斯-比达尔、“拉丁图形”运动、吉尔勒莫·门多萨 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b29 | L655-L686 | 西班牙内战、弗朗西斯科·拉戈·卡瓦列罗、马德里防卫委员会、宣传委员会、专业设计师联盟、赫利奥斯·戈麦斯、卡尔斯·丰奇塞雷、詹姆斯·蒙哥马利·弗莱格、德米特里·摩尔、何塞普·巴达萨诺、何塞普·艾斯博特、何塞·布里奥内斯、斯坦伯格兄弟、布尔什维克革命、苏维埃社会主义现实主义、《粉碎法西斯主义》海报、曼纽尔·蒙莱昂、《新文化》、《十月》、《研究》、普拉多博物馆、《格尔尼卡》壁画、1937年西班牙馆、路易斯·拉卡萨、《加泰罗尼亚农民的反抗》 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b30 | L687-L698 | 埃莱夫塞里奥斯·韦尼泽洛斯、青年土耳其党、乔治二世、伊万尼斯·梅塔克萨斯、“第三希腊文明”、国家青年组织 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b31 | L699-L724 | 阿耳特弥斯·亚戈、希腊产品常设展、弗基昂·迪米特里亚迪斯、宇宙冶金公司、忒弥斯公司、屈塔希亚陶器、埃尔维拉无线电公司、斯维塔蒂斯工艺美术学校、法国国立工艺美术学院、雅典国家技术大学、希腊工业家和手工艺联合会、希腊《工作》 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b32 | L725-L756 | 玛丽亚·尼古拉斯、朗布罗普洛斯兄弟百货公司、卡赞扎基斯-斯波拉凯斯工作室、尼可斯·卡赞扎基斯、A.斯波拉凯斯、帕帕斯查特斯烟草公司、GEO广告公司、艾格拉斯·西奥多洛保罗斯、柯达、歌手缝纫机公司、格瑞克广告公司、科斯塔斯·科加斯、DITS广告公司、塞奥佐罗·塔桑蒂利斯、阿尔玛广告公司、塔索斯·巴瑞利斯、梅涅特广告公司、塔基斯·西奥多洛保罗斯、艾格拉斯·特洛安诺斯、米诺斯广告公司、米诺斯·西米尼迪斯、帕诺思·艾拉凡提诺斯、科斯塔斯·西奥罗基蒂斯、斯蒂芬诺斯·艾尔玛利奥提斯、帕里克里斯·维赞提奥斯、希腊国家旅游局、赛勒斯·波丽克罗尼埃迪、乔治斯·古纳罗伯勒斯、《胜利，自由》海报 | 有准入对象。列明可独立定位的对象。 |
+| ch24-b33 | L757-L758 | 参考文献总标题 | 未建卡。书目区总标题，具体内容在 b34-b45。 |
+| ch24-b34 | L759-L776 | 文献综述 | 未建卡。作者与书名仅提供后世研究入口，按手册不算知识元。 |
+| ch24-b35 | L777-L778 | 著作标题 | 未建卡。书目分类标题，不单独构成知识元。 |
+| ch24-b36 | L779-L790 | 综合书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b37 | L791-L833 | 荷兰书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b38 | L834-L845 | 比利时书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b39 | L846-L882 | 瑞士书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b40 | L883-L897 | 西班牙书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b41 | L898-L903 | 希腊书目 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch24-b42 | L904-L935 | 著作章节目录 | 未建卡。章节著录只作为研究入口，按手册不建知识元卡。 |
+| ch24-b43 | L936-L945 | 论文目录 | 未建卡。期刊论文和特刊著录只作为研究入口，按手册不建知识元卡。 |
+| ch24-b44 | L946-L949 | 博硕士论文目录 | 未建卡。学位论文著录只作为研究入口，按手册不建知识元卡。 |
+| ch24-b45 | L950-L956 | 网络资料目录 | 未建卡。网络资料著录只作为研究入口，按手册不建知识元卡。 |
+
+### 去重保留
+
+- L8 阿道夫·希特勒。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L16 工艺和工业艺术协会（VANK）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L50 《曲折》杂志。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L67 装饰艺术风格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L73 特奥·凡·杜斯伯格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L77 J. J. P. 奥德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L81 格里特·里特维德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L98 新客观主义。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L102 马特·斯坦。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L113 威森霍夫住房展览。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L113 恩斯特·梅。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L123 《室内设计》杂志。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L125 索尼亚·德劳内。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L129 克里斯汀·弗雷德里克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L151 安东尼·福克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L151 亨利·福特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L159 舒尔德·亨德里克·德·鲁斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L159 “新版面”运动。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L219 斯坦利·莫里森。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L225 扬·托勒普。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L225 克里斯·勒博。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L227 《Simplicissimus》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L245 埃尔·利西茨基。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L247 《两个正方形》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L247 《为声音》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L263 麦克斯·布尔查兹。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L275 约翰·哈特菲尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L284 拉兹洛·莫霍利·纳吉。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L288 弗兰克·皮克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L308 奥托·纽拉特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L322 亨利·凡·德·威尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L324 维克多·霍塔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L330 维克多·布尔热瓦。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L371 里奥·马福特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L371 雷明顿打字机。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L375 超现实主义。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L390 戈特弗里德·森佩尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L394 勒·柯布西耶。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L394 《德国装饰艺术运动研究》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L400 国际现代建筑协会。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L402 阿尔瓦·阿尔托。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L402 马塞尔·布劳耶。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L427 尤金·格拉赛。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L431 爱德华·潘菲尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L457 汉斯·阿尔普。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L457 苏菲·陶柏·阿尔普。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L459 汉斯·迈耶。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L459 沃尔特·格罗皮乌斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L459 约翰内斯·伊顿。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 《Veshch》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L473 费尔南德·莱热。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L473 阿梅德·奥占芳。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L481 弗雷德里克·温斯洛·泰勒。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L485 安东·斯坦科夫斯基。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L499 马立克出版社。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L562 伊姆雷·莱内尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L562 Corvinus字体。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L579 安东尼·高迪。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L579 欧塞比·桂尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L594 巴塞罗那椅。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L598 汉斯·珀尔茨希。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L615 马克·毕吉特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L617 希斯巴诺-苏莎公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L625 厄特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L625 朱尔斯·谢雷特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L633 保罗·波烈。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L645 通用汽车。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。

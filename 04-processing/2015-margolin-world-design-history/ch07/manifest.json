@@ -1,0 +1,73 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch07",
+  "title": "第7章 文化的交汇（1200—1750）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch07.md",
+  "source_sha256": "15caea2a351cf9532a4e96f6839295c64aec5d554d581436ea50e11ebed4309f",
+  "lines": 571,
+  "non_empty": 333,
+  "blocks": 30,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "全量精跑补跑：标题块反向核查",
+  "counts": {
+    "blocks_read": 16,
+    "blocks_no_candidate": 14,
+    "blocks_pending": 0,
+    "semantic_units": 16,
+    "candidates": 97,
+    "admit": 91,
+    "pending": 0,
+    "reject": 6,
+    "applied": 91,
+    "new_cards": 0,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch07.md",
+      "sha256": "sha256:15caea2a351cf9532a4e96f6839295c64aec5d554d581436ea50e11ebed4309f"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch07.md"
+    ]
+  },
+  "input_fingerprint": "sha256:0ee14944ac572d00f6d404c378f439aa6b7d9531badfbb024c0599950e3bd0ec",
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 571,
+    "scope_lines_reviewed": 571
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:8348ca8a8adf08dca2ce49f213a5d32900bc38cc656fd2f568e9f86604b6511e",
+    "semantic-units.jsonl": "sha256:ab7168502a2f77859246e535b826bbaf481f601e84cc6c1b3bcd9c7d77a0d4c3",
+    "candidate-ledger.jsonl": "sha256:c507efe461a39520801cd09a90b621fb6d6f2d1c92194120a78c613404ddfeba",
+    "summary.md": "sha256:e091a942a877bc5275ca0de563fd233d4bcc65c090c8ded25ba223c55a0c52e7"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:0ee14944ac572d00f6d404c378f439aa6b7d9531badfbb024c0599950e3bd0ec",
+    "omission_count": 0,
+    "acceptance_boundary": "沿用既有章覆盖记录。按原文标题逐块反查来源图及候选，复读未准入空块及补登涉及的段落。仅核对本地转写。"
+  },
+  "profile": "compact-v4",
+  "batch_followup": {
+    "new_cards": 0,
+    "current_cards": 91,
+    "without_ku": 14,
+    "date": "2026-12-08"
+  }
+}

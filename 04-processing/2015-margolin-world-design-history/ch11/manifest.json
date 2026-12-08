@@ -1,0 +1,80 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch11",
+  "title": "第11章 博览会时代：英国之外的欧洲",
+  "profile": "compact-v4",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch11.md",
+      "sha256": "sha256:7c3cab9910f8ad2bd6416172aafabfd1d944ef91b178de84c264d9ea958f086f"
+    }
+  ],
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch11.md",
+  "source_sha256": "7c3cab9910f8ad2bd6416172aafabfd1d944ef91b178de84c264d9ea958f086f",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch11.md"
+    ]
+  },
+  "input_fingerprint": "sha256:a04c15081ecfe59bf459a57ab41ac54dd3f0d5b8e35e7d31585a18cbe72b17dd",
+  "coverage": {
+    "source_blocks_total": 28,
+    "source_blocks_reviewed": 28,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 444,
+    "scope_lines_reviewed": 444
+  },
+  "counts": {
+    "semantic_units": 27,
+    "candidates": 51,
+    "admit": 51,
+    "reject": 0,
+    "pending": 0,
+    "applied": 51,
+    "deferred": 0,
+    "new_cards": 38,
+    "blocks_read": 28,
+    "blocks_no_candidate": 3
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:a04c15081ecfe59bf459a57ab41ac54dd3f0d5b8e35e7d31585a18cbe72b17dd",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:664bda5997b7379645c11755be35c8dcadee2c151bede87cbd59dd85962b5edf",
+    "semantic-units.jsonl": "sha256:f639c40a737228ec61a530ac1f5038facbe75f617b9970f2e52e061db1331103",
+    "candidate-ledger.jsonl": "sha256:4bb97d8d2e222cc58f0a52d1814986e02bed244125e1c508597de656e1d57743",
+    "summary.md": "sha256:70a74dedaa5088ad43465444df4eab81262409210ac0c160e64d28089b9e3105"
+  },
+  "stage": "第二批重跑：独立对象与空块复审",
+  "batch_followup": {
+    "new_cards": 1,
+    "current_cards": 108,
+    "without_ku": 5,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 38,
+    "current_cards": 146,
+    "without_ku": 3,
+    "date": "2026-12-08",
+    "reference_interval": [
+      134,
+      161
+    ],
+    "active_chapter_cards_with_cross_references": 146,
+    "new_evidence_verified": 38
+  }
+}

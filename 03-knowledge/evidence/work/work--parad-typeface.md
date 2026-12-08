@@ -1,0 +1,5 @@
+# 证据：Parad字体
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-work--parad-typeface-001 | units/works/work--parad-typeface | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L277 | 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。正像协会鼓励奥列佛工厂雇用艺术家爱德华德·哈尔德和西蒙·戈特那样，协会也鼓励 Norstedt & Sonsto 出版商聘请艺术家阿克·科穆丽亚（Akke Kumlien, 1884—1949）作为全职艺术顾问。从1916年他在那工作起很多年里，科穆丽亚设计了无数新古典主义风格的书籍封面及标题页。他还创造了一种重要的且使用广泛的瑞典字体——科穆丽亚，由邮票铸造厂（Stempel）于1943年在德国发布。科穆丽亚的书籍设计方法一直受瑞典建筑强大的新古典主义影响。虽然与从1930年斯德哥尔摩展览引入的新功能主义风格相比，科穆丽亚是一名传统主义者，但他设计的书籍封面却有干净简洁的现代外观。他为每个字母做了精致的装饰。二战后科穆丽亚继承者卡尔-艾瑞克·福斯贝格（Karl-Erik Forsberg, 1914—1995）曾担任过出版商Almqvist & Wiksell的艺术总监和书籍设计师。福斯贝格早年曾在Baseland接受过排版师培训，同科穆丽亚一样他也设计字体，包括1938年的Parad和1941年的Lunda。两种字体均由贝尔林铸造厂（Berling）在隆德发布。早期在杂志《女孩》（fammen）中的现代化排版风格倾向非常明显，《女孩》的编辑同时也是画家的乔治·保利（Georg Pauli, 1855—1935）是瑞典时尚立体主义的倡导者。保利的新版式来源于玛拉美（Mallarmé）和马里内蒂（Marinetti）诗歌的自由排版。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

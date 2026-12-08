@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch36",
+  "title": "第36章 亚洲：日本",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch36.md",
+  "source_sha256": "5acb6fb3a78766732bd1e9f1903516b513b693a597e839347a233d0071ee85bb",
+  "lines": 675,
+  "non_empty": 348,
+  "blocks": 24,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 13,
+    "blocks_no_candidate": 11,
+    "blocks_pending": 24,
+    "semantic_units": 24,
+    "candidates": 326,
+    "new_cards": 307,
+    "admit": 307,
+    "reject": 19,
+    "applied": 307
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch36.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch36.md",
+      "sha256": "sha256:5acb6fb3a78766732bd1e9f1903516b513b693a597e839347a233d0071ee85bb"
+    }
+  ],
+  "input_fingerprint": "sha256:fd72dea363e9f5cbe169ea2fc63e07c64c3cf5ff7ada03274c19fdef85cc4f0e",
+  "coverage": {
+    "source_blocks_total": 24,
+    "source_blocks_reviewed": 24,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 675,
+    "scope_lines_reviewed": 675
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a62f0fb6a0559227da4033614480ad3a62aff8de405c7a05004b8e2db8f65215",
+    "semantic-units.jsonl": "sha256:8bc40872ffb2b085e241e146296a8f71be29c8038f147bef99faff354cb57a9d",
+    "candidate-ledger.jsonl": "sha256:b345e344520756c41f333dc8639d3e0b85dc2225f42fcfdf7af7c3d815730ee8",
+    "summary.md": "sha256:be0f1a424632353277089c7c537d9fe25a2bc03795d4d1458e50445f42784d19"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:fd72dea363e9f5cbe169ea2fc63e07c64c3cf5ff7ada03274c19fdef85cc4f0e",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

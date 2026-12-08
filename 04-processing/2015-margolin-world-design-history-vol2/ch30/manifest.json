@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch30",
+  "title": "第30章 拉丁美洲：智利、阿根廷",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch30.md",
+  "source_sha256": "830d29580c758872c027fa2ca19094722d5a22139cde05839ee253f1aff0acb8",
+  "lines": 563,
+  "non_empty": 288,
+  "blocks": 40,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 27,
+    "blocks_no_candidate": 13,
+    "blocks_pending": 40,
+    "semantic_units": 40,
+    "candidates": 552,
+    "new_cards": 511,
+    "admit": 511,
+    "reject": 41,
+    "applied": 511
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch30.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch30.md",
+      "sha256": "sha256:830d29580c758872c027fa2ca19094722d5a22139cde05839ee253f1aff0acb8"
+    }
+  ],
+  "input_fingerprint": "sha256:43069c6d64ee88569a229e6c19a797c1cc4f4de9bcca7921fc689d60e11653be",
+  "coverage": {
+    "source_blocks_total": 40,
+    "source_blocks_reviewed": 40,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 563,
+    "scope_lines_reviewed": 563
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f514cb5cb25484f05d4206cec250abcc537549a8c93f3cc71c88935dab3f3aca",
+    "semantic-units.jsonl": "sha256:8920a2f1d219ada2a796d900c199ef25eccfcb1b122615478b97f270e5802792",
+    "candidate-ledger.jsonl": "sha256:400fac6652921ac7ed092112ae959cd42b8494af3c3f0cc15020460114671e41",
+    "summary.md": "sha256:848249e81281efbdf55924e690df472be03ac6e9748f8d6abc36c5777339f8df"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:43069c6d64ee88569a229e6c19a797c1cc4f4de9bcca7921fc689d60e11653be",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

@@ -1,0 +1,42 @@
+---
+title: 卡尔·米勒斯
+name_en: Carl Milles
+type: person
+sources:
+- citation: Victor Margolin, World History of Design, Vol. 2, 2015, ch. 28 'United States' (Chinese translation).
+  location: full-ch28.md L627
+  doc_id: 2015-margolin-world-design-history-vol2
+  sentence_summary: 瑞典雕塑家，领导克兰布鲁克雕塑车间。
+  evidence_ref:
+    doc_id: 2015-margolin-world-design-history-vol2
+    source_file: 02-sources/2015-margolin-world-design-history-vol2/full-ch28.md
+    source_span: L627
+    source_file_status: present
+created: '2026-12-08'
+updated:
+- date: '2026-12-08'
+  note: 第二卷逐块核查建卡
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+## 描述
+
+**中文：** 瑞典雕塑家，领导克兰布鲁克雕塑车间。
+
+**English:** Carl Milles.
+
+## 知识主体
+
+| 项目 | 内容 | 证据 |
+|---|---|---|
+| 核心内容 | 瑞典雕塑家，领导克兰布鲁克雕塑车间。 | ch28 L627 |
+
+## 来源语境
+
+本章本地转写 L627，仅据该段陈述，未比对图像或PDF。
+
+## 关系
+
+（暂无）

@@ -1,0 +1,9 @@
+# 证据：阿尔登格·索菲奇（Ardengo Soffici，1879—1964）
+
+- ku_id：`units/persons/person--ardengo-soffici`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 18 'The Artistic and Literary Avant-Garde' (Chinese translation).
+- 说明：第 18 章第一遍写回，引文为 `full-ch18.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--ardengo-soffici-001 | units/persons/person--ardengo-soffici | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L415 | 索菲奇为《拉谢巴》页面创作的词语组合，有点类似于马里内蒂的，尽管他的创作更为克制。他分享了马里内蒂和阿波利奈尔的创作，同时对创作视觉叙事感兴趣，这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione），他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分，“黎明”的消息由多种字体印刷（图18.16）。对角线从图片的顶部延伸至咖啡杯，这也是桌子的线，在桌上有茶杯、茶托和报纸。索菲奇提供的无文字照片在形式上与立体派拼贴是最接近的。主要的区别在于，他由自己的排版文本组成而不是依靠粘贴报纸。在《拉谢巴》之后，索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中，连同其他排版形式的诗一起，转载了“在车站的自助餐”。 | basic_fact | book_2015-margolin-world-design-history | — |

@@ -1,0 +1,9 @@
+# 证据：《工艺美术运动的篇章》
+
+- ku_id：`units/publications/publication--chapters-history-arts-and-crafts-movement`
+- 来源：Victor Margolin, World History of Design, Vol. 1, ch. 13, American Arts and Crafts section (Chinese translation).
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--chapters-history-arts-and-crafts-movement-001 | units/publications/publication--chapters-history-arts-and-crafts-movement | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | full-ch13.md L225 | 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。基于这种理论，奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs, 1865—1930年）提出了一个激进的建议：创建一种“新工业制度”。此人是芝加哥工艺美术社团的一位成员以及芝加哥大学的英文教授。特里格斯将工艺美术运动视作“跃出工厂阶段”的一条道路，从而去创造一种生产流程，它可以提升手工艺者的工作体验，为消费者提供美的产品。为了这个目的，他在1899年创建了工业艺术联盟。该联盟主办了手工培训班，建立了几个手工工坊，专门生产不同款式的家具。1902年，特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）。他在书中诠释了卡莱尔、拉斯金、莫里斯以及其他前辈的思想。工业艺术联盟一直维持到1904年，那一年，特里格斯开始筹建一所社会主义大学，即人民工业学院，其纲领是将艺术与科学的课程同实践经验结合在一起。这些实践经验来自于农耕、家具制作甚至是养蜂，尽管有人为学院捐赠了土地，但它一直没有实现，而特里格斯也在1907年去了加利福尼亚。 | bibliographic_fact | book_2015-margolin-world-design-history | 2026-12-07 |
+| evd-publication--chapters-history-arts-and-crafts-movement-ch13-001 | units/publications/publication--chapters-history-arts-and-crafts-movement | 知识主体（第 13 章补足） | 2015-margolin-world-design-history | L225 | 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。基于这种理论，奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs, 1865—1930年）提出了一个激进的建议：创建一种“新工业制度”。此人是芝加哥工艺美术社团的一位成员以及芝加哥大学的英文教授。特里格斯将工艺美术运动视作“跃出工厂阶段”的一条道路，从而去创造一种生产流程，它可以提升手工艺者的工作体验，为消费者提供美的产品。为了这个目的，他在1899年创建了工业艺术联盟。该联盟主办了手工培训班，建立了几个手工工坊，专门生产不同款式的家具。1902年，特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）。他在书中诠释了卡莱尔、拉斯金、莫里斯以及其他前辈的思想。工业艺术联盟一直维持到1904年，那一年，特里格斯开始筹建一所社会主义大学，即人民工业学院，其纲领是将艺术与科学的课程同实践经验结合在一起。这些实践经验来自于农耕、家具制作甚至是养蜂，尽管有人为学院捐赠了土地，但它一直没有实现，而特里格斯也在1907年去了加利福尼亚。 | basic_fact | book_2015-margolin-world-design-history | — |

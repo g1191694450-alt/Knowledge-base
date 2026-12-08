@@ -1,0 +1,42 @@
+---
+title: 霍斯特·P.霍斯特（Horst P. Horst）
+name_en: Horst P. Horst
+type: person
+sources:
+- citation: Victor Margolin, World History of Design, Vol. 2, 2015, ch. 22 'France' (Chinese translation).
+  location: full-ch22.md L232
+  doc_id: 2015-margolin-world-design-history-vol2
+  sentence_summary: 法国达达主义艺术家与顶级时尚摄影师，1925年后以摄影替代时装画趋势中亮相。
+  evidence_ref:
+    doc_id: 2015-margolin-world-design-history-vol2
+    source_file: 02-sources/2015-margolin-world-design-history-vol2/full-ch22.md
+    source_span: L232
+    source_file_status: present
+created: '2026-12-08'
+updated:
+- date: '2026-12-08'
+  note: 第二卷逐块核查建卡
+status: active
+evidence_status: source_backed
+confidence: medium
+---
+
+## 描述
+
+**中文：** 法国达达主义艺术家与顶级时尚摄影师，1925年后以摄影替代时装画趋势中亮相。
+
+**English:** Horst P. Horst.
+
+## 知识主体
+
+| 项目 | 内容 | 证据 |
+|---|---|---|
+| 核心内容 | 法国达达主义艺术家与顶级时尚摄影师，1925年后以摄影替代时装画趋势中亮相。 | ch22 L232 |
+
+## 来源语境
+
+本章本地转写 L232，仅据该段陈述，未比对图像或PDF。
+
+## 关系
+
+（暂无）

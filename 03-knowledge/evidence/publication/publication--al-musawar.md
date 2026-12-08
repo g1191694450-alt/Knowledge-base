@@ -1,0 +1,5 @@
+# 证据：《插画》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--al-musawar-001 | units/publications/publication--al-musawar | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L200 | 《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。1934年，新月出版公司（Dar al-Hilal）发行了另外一本周刊画报《星期一》（al-Ithnayn, The Two），在对现代生活的报道中大量增加了幽默和大众流行文化因素。内容方面，加入了当地方言书写的幽默短篇，以及对埃及上流社会的拙劣的模仿；排版方面采用和以往不同的图片并列方式，主要是一些西方和埃及电影演员以及表演艺术家。《星期一》（al-Ithnayn）的首席艺术家是胡安·森特斯（Juan Sintes，生卒不详），一位久居埃及的西班牙人。胡安·森特斯（Juan Sintes）精通卡通及漫画创作，不仅绘制杂志封面，也为文章提供插图与小插画。《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

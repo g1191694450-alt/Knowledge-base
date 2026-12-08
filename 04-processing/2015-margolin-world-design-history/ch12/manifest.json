@@ -1,0 +1,73 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch12",
+  "title": "第12章 新艺术和装饰的冲动（1890—1914）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch12.md",
+  "source_sha256": "d04764e961536fdb81f593f1e82fbb412f185442cd059c684210be80faef88e6",
+  "lines": 2948,
+  "non_empty": 2894,
+  "blocks": 55,
+  "status": "completed",
+  "created": "2026-12-06",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 47,
+    "blocks_no_candidate": 8,
+    "blocks_pending": 0,
+    "semantic_units": 79,
+    "candidates": 229,
+    "admit": 216,
+    "pending": 0,
+    "reject": 13,
+    "applied": 216,
+    "new_cards": 40,
+    "merged_into_existing": 1
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch12.md",
+      "sha256": "sha256:d04764e961536fdb81f593f1e82fbb412f185442cd059c684210be80faef88e6"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch12.md"
+    ]
+  },
+  "input_fingerprint": "sha256:8f1f56873a1d6aa46b07704238a970c13f412c44cc82d5b4d766dc674c7d97c9",
+  "coverage": {
+    "source_blocks_total": 55,
+    "source_blocks_reviewed": 55,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 2948,
+    "scope_lines_reviewed": 2948
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:778656d6c7a0a9f026d2acff9970faba0ab3cae42806cebc80347ce604215922",
+    "semantic-units.jsonl": "sha256:36cd48d2a1e1cae0fc25b58c2f9161824437af98988f145917fdd859b35258cd",
+    "candidate-ledger.jsonl": "sha256:620b95febe7bd088f985731b26b516dbe073ca48c931ec5b435d26e473a832db",
+    "summary.md": "sha256:4a0741e01c33a8704e64b7f86a2abc0eee92caa9c4e2d840f741f53c5510e000"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:8f1f56873a1d6aa46b07704238a970c13f412c44cc82d5b4d766dc674c7d97c9",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "deep_rerun": {
+    "new_cards": 40,
+    "current_cards": 213,
+    "without_ku": 8,
+    "date": "2026-12-08"
+  }
+}

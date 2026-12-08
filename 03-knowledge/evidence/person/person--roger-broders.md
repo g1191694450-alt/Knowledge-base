@@ -1,0 +1,5 @@
+# 证据：罗杰·布罗代尔
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--roger-broders-001 | units/persons/person--roger-broders | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L395 | 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。作为擅长画海上场景的艺术家，塔博瑞安为通往北非以及世界其他地区的主要航运线创作海报。在他创作的海报中，虽然并不是每一幅都出现轮船，但大部分作品都有描绘。还有一些专业的海报设计师和装饰艺术家为北非制作旅行海报，装饰艺术家包括丹什（J. H. Derche，生卒不详），最先定居于摩洛哥，1932年在那里协助组织了一场法国艺术装饰家的作品展。专业的海报创作往往要比艺术家的作品更观念化或视觉风格化，作为巴黎的年度沙龙（Arts Ménagers）的主流海报设计师，弗兰西斯·伯纳德（1853—1928）为Navigation Paquet公司创作的海报《访问摩洛哥》正体现了这一点。该海报以一个带有尖塔的风格化建筑为主题形象，小船作为背景，还融入了大号无衬线字母；罗杰·布罗代尔（Roger Broders, 1883—1953）也许是两次世界大战期间法国旅游海报的首位设计师，曾定期为P. L. M. 工作，除了他们的北非旅行线路，还推动该公司在法国的旅游目的地的多样化，例如阿尔萨斯洛林（Alsace Lorraine）、维希（Vichy）、汝拉（Jura）和法国阿尔卑斯（French Alps）。布罗代尔（Broders）尤其为人称道的是描绘里维埃拉（Côte d'Azur）多姿多彩的度假胜地的海报。不同于 A. M. 卡桑德（A. M. Cassandre）、保罗·柯林（Paul Colin）、让·卡路（Jean Carlu）更注重观念化的设计，布罗代尔特别强调的是对场景的叙事描绘。他为突尼斯郊区苏咖拉（La Soukra）的高尔夫球场做的海报设计，是少数几个没有本土主义图像的作品之一，除了前景中的年轻球童所穿的毡帽。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

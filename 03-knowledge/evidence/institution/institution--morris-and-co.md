@@ -1,0 +1,11 @@
+# 证据：莫里斯公司（Morris & Co.）
+
+- ku_id：`units/institutions/institution--morris-and-co`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 10 'The Craft Ideal and the Art Movements: Britain and Elsewhere' (Chinese translation).
+- 说明：第 10 章第一遍写回，引文为 `full-ch10.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--morris-and-co-001 | units/institutions/institution--morris-and-co | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L236-L266 | 红屋是为莫里斯和他的新婚妻子珍妮而准备<br>的，采用朴素的红砖进行建造，避免了过度装饰。<br>它朴实无华的设计包括巨大的橡木楼梯、红瓷砖<br>大厅和大砖砌烟囱，这为帮助英国家庭建筑脱离<br>当时主流时代风格指出了新方向。红屋同样为莫<br>里斯和他的拉斐尔前派朋友们提供了根据自己品<br>位设计简单定制家具的良机。这次经历促使两年<br>后“莫里斯-马歇尔-福克纳公司”(Morris,<br>Marshall, Faulkner and Co.)的成立，这家公司一<br>般也被称作"商行"。<br>在与莫里斯开始合作之前，罗塞蒂和他的朋<br>友们已经讨论 过成立一家公司生产装饰品，这种<br>方式他们认为中世纪时就曾经被人采用过。这是<br>一个很浪漫的想法，然而，他们似乎并没有察觉<br>到对于行会产品而言的严格而且经常是限定性的<br>规章条例。当莫里斯开办自己公司的时候，罗塞<br>蒂和福特•马多克斯♦布朗不是着手自己的公司，<br>图10.01:菲利普•韦伯，红屋，贝克斯利希斯，1859年。<br>版权信息：David Ball/Alamy<br>253 世界设计史1<br><!-- p.6 --><br>而是加入莫里斯那里。"莫里斯-马歇尔-福<br>克纳公司"的其他成员，除几个主要负责人外，<br>还包括爱德华•伯恩-琼斯和菲利普•韦伯。在<br>公司招股说明中，商行声称：英国在装饰艺术上<br>几乎没有表现出什么明显的成功之处，公司成员<br>公开的各种资格将能使他们就像推动商行发展那<br>231 样，去“承担任何种类的装饰、壁画或者其他的，<br>恰当地说是从所谓图纸，一直到具有艺术美的可<br>以令人接受的最小作品的制作"。 | basic_fact | book_2015-margolin-world-design-history | — |
+| evd-institution--morris-and-co-002 | units/institutions/institution--morris-and-co | 第13章补充证据 | 2015-margolin-world-design-history | full-ch13.md L331 | 在受工艺美术运动启示，为大众市场生产的家具中，有一种舒适的椅子，人们称之为“莫里斯椅”，因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Morris & Co.）设计的一种椅子（见第10章）。莫里斯椅是一种笨重的家具，有厚重的扶手和椅腿以及斜靠的椅背。通常以天鹅绒或皮革来包裹，是家具产业卖得最好的商品之一。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |
+| evd-institution--morris-and-co-003 | units/institutions/institution--morris-and-co | 第13章补充证据 | 2015-margolin-world-design-history | full-ch13.md L333 | 相比之下，芝加哥的托比家具公司（Tobey Furniture Company）则试图销售更为货真价实的工艺美术运动风格的家具。一开始，托比公司销售了一个批次的古斯塔夫·斯蒂克利设计的“布道”家具，但公司也推出了自己职员约瑟夫·泰曼（Joseph Twyman, 1842—1904年）的产品，这是工艺美术运动理念在美国最杰出的诠释者。泰曼自1898年开始统领托比公司的装饰部，他费尽心力地向公司的客户们介绍莫里斯风格的家具装饰。泰曼与奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）都是芝加哥威廉·莫里斯社团的创始者，他还在托比公司的门店里设立了莫里斯纪念室，里面满是莫里斯及其公司成员所设计的壁纸、织物、纺织品、彩色玻璃和各式家具。 | source_claim | book_2015-margolin-world-design-history | 2026-12-07 |

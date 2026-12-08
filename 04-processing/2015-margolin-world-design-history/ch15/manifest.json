@@ -1,0 +1,73 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch15",
+  "title": "第15章 其他各个地区的初步工业化（1750—1900）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch15.md",
+  "source_sha256": "72be847ea24f424664fbd130d462b5977ec447dd58e77f10a908d156dd7669e7",
+  "lines": 609,
+  "non_empty": 378,
+  "blocks": 29,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 17,
+    "blocks_no_candidate": 12,
+    "blocks_pending": 0,
+    "semantic_units": 17,
+    "candidates": 157,
+    "admit": 141,
+    "pending": 0,
+    "reject": 16,
+    "applied": 141,
+    "new_cards": 71,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch15.md",
+      "sha256": "sha256:72be847ea24f424664fbd130d462b5977ec447dd58e77f10a908d156dd7669e7"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch15.md"
+    ]
+  },
+  "input_fingerprint": "sha256:01228c5e9955145153c6fda0d77c329a9ec6c5da8cb05fa8c36f2d93336cf81f",
+  "coverage": {
+    "source_blocks_total": 29,
+    "source_blocks_reviewed": 29,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 609,
+    "scope_lines_reviewed": 609
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:1002c9e3f87ce876ebaca4aecf562c94f296a85950097988166c161e49ceb14d",
+    "semantic-units.jsonl": "sha256:6d0256bf9cc9a3cb87fde490ca1613aa209dca9daf73312fd2d06554d7c10b7c",
+    "candidate-ledger.jsonl": "sha256:cde377b32172a2037cae18336d77d5f995734fd790bcb630b28d24c6c12c56b3",
+    "summary.md": "sha256:c7b245f3f33f1a354884d0ea1b8afc678399d6f7b9a30106750717e0328c18d5"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:01228c5e9955145153c6fda0d77c329a9ec6c5da8cb05fa8c36f2d93336cf81f",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "deep_rerun": {
+    "new_cards": 71,
+    "current_cards": 141,
+    "without_ku": 12,
+    "date": "2026-12-08"
+  }
+}

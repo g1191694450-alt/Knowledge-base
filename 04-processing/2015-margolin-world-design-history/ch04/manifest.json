@@ -1,0 +1,87 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch04",
+  "title": "第4章 中世纪欧洲和伊斯兰世界",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch04.md",
+  "source_sha256": "8ef28db0c031ee1e1e53e7936fd5dd2f0e4db8ee2812e4209f63b534c3458292",
+  "lines": 247,
+  "non_empty": 129,
+  "blocks": 25,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "全量精跑补跑：标题块反向核查",
+  "counts": {
+    "blocks_read": 25,
+    "blocks_no_candidate": 4,
+    "blocks_pending": 0,
+    "semantic_units": 24,
+    "candidates": 78,
+    "admit": 76,
+    "pending": 0,
+    "reject": 2,
+    "applied": 76,
+    "new_cards": 7,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch04.md",
+      "sha256": "sha256:8ef28db0c031ee1e1e53e7936fd5dd2f0e4db8ee2812e4209f63b534c3458292"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch04.md"
+    ]
+  },
+  "input_fingerprint": "sha256:86314ae292de2a319b366e21095021f1da4e45fb6e7ca7057501a58be5ed956e",
+  "coverage": {
+    "source_blocks_total": 25,
+    "source_blocks_reviewed": 25,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 247,
+    "scope_lines_reviewed": 247
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:884f2e544530704a595254d87700e075bc07e846bdb35f396756a11236fbafc7",
+    "semantic-units.jsonl": "sha256:bbbe4a985cd0fc004d5f1b359ab0d21b030086a6b00de7e867c8e52e5aadaf32",
+    "candidate-ledger.jsonl": "sha256:8a0ef1656ccb802c7405e3138cf65644c1527c22bb47778f4317903001920730",
+    "summary.md": "sha256:d723a5c7ba29bd4a9f4e3b25d7bd9ee668df0b7a629c799d737432a85834027b"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:86314ae292de2a319b366e21095021f1da4e45fb6e7ca7057501a58be5ed956e",
+    "omission_count": 0,
+    "acceptance_boundary": "沿用既有章覆盖记录。按原文标题逐块反查来源图及候选，复读未准入空块及补登涉及的段落。仅核对本地转写。"
+  },
+  "profile": "compact-v4",
+  "reverse_audit": {
+    "new_cards": 2,
+    "current_cards": 69,
+    "without_ku": 4,
+    "date": "2026-12-08"
+  },
+  "batch_1_review": {
+    "full_source_han": 14414,
+    "body_han": 13762,
+    "included_blocks": 21,
+    "added_cards": 2,
+    "chapter_cards": 69,
+    "active_cards": 69
+  },
+  "batch_followup": {
+    "new_cards": 7,
+    "current_cards": 76,
+    "without_ku": 4,
+    "date": "2026-12-08"
+  }
+}

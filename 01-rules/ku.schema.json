@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://my-agent.local/schemas/ku.schema.json",
+  "title": "My-Agent Knowledge Unit",
+  "description": "最小知识元约束 v0.3。按 KDS 手册：元数据 14 项 + 内容五节；id 由文件名派生，不再写入 YAML。",
+  "type": "object",
+  "required": [
+    "title",
+    "name_en",
+    "type",
+    "sources",
+    "created",
+    "updated",
+    "evidence_status",
+    "confidence"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(person|family|institution|political-entity|civilization|culture|place|building|work|publication|archive|term|concept|event|procedure)--[a-z0-9][a-z0-9-]*$",
+      "description": "兼容字段；新卡不再写入 YAML，id 由文件名派生"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "person",
+        "family",
+        "institution",
+        "political-entity",
+        "civilization",
+        "culture",
+        "place",
+        "building",
+        "work",
+        "publication",
+        "archive",
+        "term",
+        "concept",
+        "event",
+        "procedure"
+      ]
+    },
+    "sub_type": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "evidence_status": {
+      "enum": [
+        "unverified",
+        "source_backed",
+        "partially_verified",
+        "externally_verified",
+        "model_supported"
+      ]
+    },
+    "confidence": {
+      "enum": ["low", "medium", "high"]
+    },
+    "consensus": {
+      "enum": ["tentative", "confirmed", "disputed"]
+    },
+    "source_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "verification_level": {
+      "enum": ["L1", "L2", "L3", "L4", "L5", "L6", "L7"]
+    },
+    "verification_methods": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "created": { "$ref": "#/$defs/date" },
+    "updated": {
+      "oneOf": [
+        { "$ref": "#/$defs/date" },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/update_entry" }
+        }
+      ]
+    },
+    "status": { "enum": ["active", "superseded"] },
+    "conflicts": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "location": { "type": "string" },
+    "last_verified": { "$ref": "#/$defs/date" },
+    "review_due": { "$ref": "#/$defs/date" },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name_original": { "type": "string" },
+    "language_original": { "type": "string" },
+    "script_original": { "type": "string" },
+    "name_latinized": { "type": "string" },
+    "name_zh": { "type": "string" },
+    "translation_status": {
+      "enum": ["confirmed", "provisional", "disputed", "machine_suggested"]
+    },
+    "translation_note": { "type": "string" },
+    "authority_sources": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "primary_domain": { "type": "string" },
+    "secondary_domains": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "primary_dimension": { "type": "string" },
+    "secondary_dimensions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "primary_theme": { "type": "string" },
+    "secondary_themes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "role_in_theme": { "type": "string" },
+    "topic_memberships": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/topic_membership" }
+    },
+    "hierarchy_scope_note": { "type": "string" },
+    "relations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/relation" }
+    },
+    "weak_associations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/weak_association" }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^([0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?|c\\. ?[0-9]{4}|[0-9]{4}/[0-9]{4})$"
+    },
+    "update_entry": {
+      "type": "object",
+      "required": ["date", "note"],
+      "properties": {
+        "date": { "$ref": "#/$defs/date" },
+        "note": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["citation", "location", "doc_id"],
+      "properties": {
+        "citation": { "type": "string", "minLength": 1 },
+        "location": { "type": "string", "minLength": 1 },
+        "doc_id": { "type": "string", "minLength": 1 },
+        "sentence_summary": { "type": "string" },
+        "url": { "type": "string" },
+        "original_quotes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["source_span", "text"],
+            "properties": {
+              "source_span": { "type": "string" },
+              "text": { "type": "string" }
+            }
+          }
+        },
+        "evidence_ref": {
+          "type": "object",
+          "properties": {
+            "doc_id": { "type": "string" },
+            "source_file": { "type": "string" },
+            "source_span": { "type": "string" },
+            "source_file_status": { "type": "string" }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "topic_membership": {
+      "type": "object",
+      "required": ["topic", "role"],
+      "properties": {
+        "topic": { "type": "string" },
+        "role": {
+          "enum": [
+            "key_person",
+            "key_institution",
+            "geographical_context",
+            "representative_work",
+            "source_publication",
+            "term_anchor",
+            "procedure",
+            "evidence_event",
+            "historical_context",
+            "boundary_case"
+          ]
+        },
+        "primary": { "type": "boolean" },
+        "scope_note": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "relation": {
+      "type": "object",
+      "required": ["relation_type", "target", "target_type"],
+      "properties": {
+        "relation_type": { "type": "string" },
+        "target": { "type": "string" },
+        "target_type": {
+          "enum": [
+            "person",
+            "family",
+            "institution",
+            "political-entity",
+            "civilization",
+            "culture",
+            "place",
+            "building",
+            "work",
+            "publication",
+            "archive",
+            "term",
+            "concept",
+            "event",
+            "procedure",
+            "topic",
+            "theme",
+            "dimension",
+            "domain"
+          ]
+        },
+        "note": { "type": "string" },
+        "evidence": { "type": "string" },
+        "evidence_ref": { "type": "string" },
+        "claim_id": { "type": "string" },
+        "confidence": { "enum": ["low", "medium", "high"] },
+        "relation_source": {
+          "enum": [
+            "explicit",
+            "inferred_by_model",
+            "inferred_by_rule",
+            "migrated_from_related"
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "evidence_backed_relation",
+            "needs_evidence",
+            "weak_inference",
+            "conflict"
+          ]
+        },
+        "bidirectional_required": { "type": "boolean" },
+        "inverse_relation_type": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "weak_association": {
+      "type": "object",
+      "required": ["target", "reason"],
+      "properties": {
+        "target": { "type": "string" },
+        "reason": { "type": "string" },
+        "confidence": { "enum": ["low", "medium", "high"] },
+        "evidence_gap": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "generated": "05-scripts/structure_build.py",
+  "topics": [
+    {
+      "id": "topic--cities-and-architecture",
+      "title": "城市、建筑与规划——城邦、宫殿、金字塔与街道网",
+      "status": "active",
+      "ku_count": 8,
+      "ku_ids": [
+        "term--city-state",
+        "building--great-pyramid-of-giza",
+        "building--palace-of-knossos",
+        "building--palace-of-phaistos",
+        "place--mohenjo-daro",
+        "culture--uruk",
+        "term--pyramid",
+        "term--obelisk"
+      ],
+      "path": "03-knowledge/structure/topics/topic--cities-and-architecture.md"
+    },
+    {
+      "id": "topic--craft-specialization",
+      "title": "工艺分工与工匠——作坊、《考工记》与社会地位",
+      "status": "active",
+      "ku_count": 8,
+      "ku_ids": [
+        "term--artisan",
+        "procedure--piece-mold-casting",
+        "procedure--sericulture",
+        "publication--kaogong-ji",
+        "term--shipwright",
+        "term--furniture",
+        "procedure--ground-stone-technology",
+        "procedure--pottery-making"
+      ],
+      "path": "03-knowledge/structure/topics/topic--craft-specialization.md"
+    },
+    {
+      "id": "topic--early-civilizations",
+      "title": "早期文明如何形成——城市、阶级、文字与国家",
+      "status": "active",
+      "ku_count": 13,
+      "ku_ids": [
+        "civilization--sumer",
+        "civilization--egypt",
+        "civilization--indus-valley",
+        "civilization--aegean",
+        "civilization--minoan",
+        "civilization--mycenaean",
+        "political-entity--xia",
+        "political-entity--shang",
+        "political-entity--zhou",
+        "culture--ubaid",
+        "culture--uruk",
+        "culture--harappan",
+        "culture--erlitou"
+      ],
+      "path": "03-knowledge/structure/topics/topic--early-civilizations.md"
+    },
+    {
+      "id": "topic--human-origins-and-periodization",
+      "title": "人类起源与史前时间框架是如何建立的？",
+      "status": "active",
+      "ku_count": 14,
+      "ku_ids": [
+        "concept--out-of-africa",
+        "concept--multiregional-hypothesis",
+        "event--out-of-africa-migration",
+        "term--homo-habilis",
+        "term--homo-erectus",
+        "term--homo-sapiens",
+        "term--neanderthal",
+        "concept--three-age-system",
+        "term--stone-age",
+        "term--paleolithic",
+        "term--mesolithic",
+        "term--neolithic",
+        "term--prehistory",
+        "term--history"
+      ],
+      "path": "03-knowledge/structure/topics/topic--human-origins-and-periodization.md"
+    },
+    {
+      "id": "topic--image-and-writing",
+      "title": "图像如何承载经验并走向文字？",
+      "status": "active",
+      "ku_count": 11,
+      "ku_ids": [
+        "culture--rock-art",
+        "culture--cave-painting",
+        "work--lascaux-cave-paintings",
+        "work--altamira-cave-paintings",
+        "work--tassili-rock-art",
+        "procedure--cave-painting-technique",
+        "term--visual-representation",
+        "term--writing-system",
+        "place--arnhem-land",
+        "place--olary",
+        "place--auditorium-cave"
+      ],
+      "path": "03-knowledge/structure/topics/topic--image-and-writing.md"
+    },
+    {
+      "id": "topic--metal-technology",
+      "title": "金属技术——青铜铸造与铁器",
+      "status": "active",
+      "ku_count": 9,
+      "ku_ids": [
+        "term--bronze",
+        "term--iron",
+        "procedure--piece-mold-casting",
+        "procedure--iron-smithing",
+        "concept--market-economy",
+        "work--bronze-square-ding",
+        "term--ding",
+        "term--gui",
+        "work--isleham-hoard"
+      ],
+      "path": "03-knowledge/structure/topics/topic--metal-technology.md"
+    },
+    {
+      "id": "topic--objects-identity-afterlife",
+      "title": "器物、身份与来世——家具、礼器与随葬",
+      "status": "active",
+      "ku_count": 9,
+      "ku_ids": [
+        "term--furniture",
+        "term--folding-chair",
+        "work--tutankhamen-throne",
+        "work--tutankhamen-folding-chair",
+        "work--hetepheres-furniture",
+        "term--ding",
+        "term--gui",
+        "term--lacquerware",
+        "concept--afterlife"
+      ],
+      "path": "03-knowledge/structure/topics/topic--objects-identity-afterlife.md"
+    },
+    {
+      "id": "topic--tool-making-as-design",
+      "title": "工具制造如何成为设计的起点？",
+      "status": "active",
+      "ku_count": 9,
+      "ku_ids": [
+        "term--design",
+        "term--tool",
+        "culture--oldowan",
+        "culture--acheulean",
+        "procedure--oldowan-flaking",
+        "procedure--acheulean-bifacial-shaping",
+        "procedure--levallois-technique",
+        "term--handaxe",
+        "work--acheulean-handaxe"
+      ],
+      "path": "03-knowledge/structure/topics/topic--tool-making-as-design.md"
+    },
+    {
+      "id": "topic--writing-and-records",
+      "title": "文字与记录——从楔形到字母，从甲骨到楷书",
+      "status": "active",
+      "ku_count": 12,
+      "ku_ids": [
+        "term--cuneiform",
+        "term--hieroglyphs",
+        "term--linear-a",
+        "term--linear-b",
+        "term--indus-script",
+        "term--oracle-bone-script",
+        "term--phoenician-alphabet",
+        "term--small-seal-script",
+        "term--regular-script",
+        "term--papyrus",
+        "term--clay-tablet",
+        "term--bamboo-slip"
+      ],
+      "path": "03-knowledge/structure/topics/topic--writing-and-records.md"
+    }
+  ],
+  "errors": []
+}

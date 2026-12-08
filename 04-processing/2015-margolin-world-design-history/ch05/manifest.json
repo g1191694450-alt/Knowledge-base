@@ -1,0 +1,87 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch05",
+  "title": "第5章 亚洲、非洲和美洲",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch05.md",
+  "source_sha256": "54b0bf8830069ba5e57bbf1969081111cb39971e3f2c7d0b32eb6860bad7ff54",
+  "lines": 269,
+  "non_empty": 143,
+  "blocks": 29,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "全量精跑补跑：标题块反向核查",
+  "counts": {
+    "blocks_read": 29,
+    "blocks_no_candidate": 4,
+    "blocks_pending": 0,
+    "semantic_units": 29,
+    "candidates": 71,
+    "admit": 69,
+    "pending": 0,
+    "reject": 2,
+    "applied": 69,
+    "new_cards": 4,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch05.md",
+      "sha256": "sha256:54b0bf8830069ba5e57bbf1969081111cb39971e3f2c7d0b32eb6860bad7ff54"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch05.md"
+    ]
+  },
+  "input_fingerprint": "sha256:8d8c213b649deac84992e062c1edfcaab53d3dafc012505a947a301aeab51417",
+  "coverage": {
+    "source_blocks_total": 29,
+    "source_blocks_reviewed": 29,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 269,
+    "scope_lines_reviewed": 269
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:87604497db401d00073b2941a175c07d254fd3c1f82fa9f82c860cf493588dc8",
+    "semantic-units.jsonl": "sha256:947aef625bbe42f5d1b76b2a08579aaa1ac7fe3ac92488d421a405487fed11f6",
+    "candidate-ledger.jsonl": "sha256:65495b73e5efc3379cdb7ffcd4db43fa27f646fa6f457ff3abc0e4ad3b6a5a7a",
+    "summary.md": "sha256:53e6d5d2b74f097ffff20e3ee117b3df8dd7f9a06f0d64d4e12a5ae3d9cc075a"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:8d8c213b649deac84992e062c1edfcaab53d3dafc012505a947a301aeab51417",
+    "omission_count": 0,
+    "acceptance_boundary": "沿用既有章覆盖记录。按原文标题逐块反查来源图及候选，复读未准入空块及补登涉及的段落。仅核对本地转写。"
+  },
+  "profile": "compact-v4",
+  "reverse_audit": {
+    "new_cards": 5,
+    "current_cards": 65,
+    "without_ku": 4,
+    "date": "2026-12-08"
+  },
+  "batch_1_review": {
+    "full_source_han": 12488,
+    "body_han": 11729,
+    "included_blocks": 25,
+    "added_cards": 5,
+    "chapter_cards": 65,
+    "active_cards": 65
+  },
+  "batch_followup": {
+    "new_cards": 4,
+    "current_cards": 69,
+    "without_ku": 4,
+    "date": "2026-12-08"
+  }
+}

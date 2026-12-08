@@ -1,0 +1,67 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch01",
+  "title": "第1章 史前时代",
+  "profile": "compact-v4",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full.md",
+      "sha256": "sha256:ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923"
+    }
+  ],
+  "source_file": "02-sources/2015-margolin-world-design-history/full.md",
+  "source_sha256": "ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full.md"
+    ]
+  },
+  "input_fingerprint": "sha256:43823d7af9e677ae70741dd3a5473275491cc10f9d3c55e39f118004613cfc29",
+  "coverage": {
+    "source_blocks_total": 8,
+    "source_blocks_reviewed": 8,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 114,
+    "scope_lines_reviewed": 114
+  },
+  "counts": {
+    "semantic_units": 7,
+    "candidates": 102,
+    "admit": 102,
+    "reject": 0,
+    "pending": 0,
+    "applied": 102,
+    "deferred": 0,
+    "new_cards": 0
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:43823d7af9e677ae70741dd3a5473275491cc10f9d3c55e39f118004613cfc29",
+    "omission_count": 0,
+    "acceptance_boundary": "仅做本地文本自洽检查，未做 PDF 逐字核对。逐块复读 full.md 正文与图注；候选召回范围限于既有 102 张卡及其证据，未对尚无卡片的对象作新准入裁决，故 new_cards=0。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:57839ea21f422c72fb464bfe12754189aa78fd13b1f60de5deb0cce70c08315b",
+    "semantic-units.jsonl": "sha256:6f188d2484e25a1cfc4354f5fc4765ba6ecefcbe5750d2c960e413b4d4ce49a4",
+    "candidate-ledger.jsonl": "sha256:3346f7cf336d246e255f48edfbe66fee65295f5b0cdb9b10809453b7f72cac58",
+    "summary.md": "sha256:6eb93dc3ebfac943536d091863aed6ab71222ea2317bd615de812e5c071c948f"
+  },
+  "batch_1_review": {
+    "full_source_han": 6863,
+    "body_han": 6221,
+    "included_blocks": 7,
+    "added_cards": 0,
+    "chapter_cards": 102,
+    "active_cards": 94
+  }
+}

@@ -1,0 +1,5 @@
+# 证据：曼努埃尔·梅普尔斯·阿瑟斯
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--manuel-maples-arce-001 | units/persons/person--manuel-maples-arce | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L320 | 最具实验性质的书籍是由 Estridentistas 出版的，这是一个由诗人曼努埃尔·梅普尔斯·阿瑟斯（Manuel Maples Arces, 1898—1981）于 1922 年至 1927 年间领导的先锋组织。1921 年年末，梅普尔斯·阿瑟斯在《环球画报》上发表了首个 Estridentistas 宣言，类似于 1909 年的马里内蒂（Marinetti）的“未来主义宣言”。阿瑟斯极力赞美了现代机器，同时，他还批判了墨西哥过去的文化，并提出了一种新的前卫美学。立体主义、达达、未来主义、俄国构成主义，以及德国表现主义都对 Estridentistas 的诗人和艺术家产生了影响，并在他们的出版物封面上以及充满动感的文字排版中得到了体现。这个组织的成员们有一些著作也在编辑文化出版。由肯·谷家［Kyn Taniya，此名为路易斯·金塔尼利亚（Luis Quintanilla）的笔名］创作的诗集《亚飞》（Avion），首先出版。随后出版的是阿瑟斯的长诗《城市：五章回布尔什维克超级诗歌》（Urbe: superpoemabolchevique en 5 cantos），并由吉恩·查洛（Jean Charlot）设计了木刻版画封面。封面上放置了一个大标题字，并配上模板字体及两座大型公寓楼的图像，以象征书中诗歌的城市主题。中性色背景上所选择的红色和黑色让人不由得联想到俄罗斯构成主义对于颜色的偏爱。不太引人注目，但同样具有实验性的是罗伯托·蒙特内格罗（Roberto Montenegro）为Estridentista在编辑文化出版社出版的另一本书的封面设计——这是一本肯·谷家的诗集《无线电》（Radio）。封面上有一排醒目的黑色图形，其上分布着标题字母，并在其下面显示出各种复杂的线性图案。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch31",
+  "title": "第31章 英联邦国家：加拿大、澳大利亚和新西兰",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch31.md",
+  "source_sha256": "cc004a758015d7f39386007601a23384e8e5bf68a8c7a52a79b438909bd3f0d4",
+  "lines": 896,
+  "non_empty": 458,
+  "blocks": 41,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 27,
+    "blocks_no_candidate": 14,
+    "blocks_pending": 41,
+    "semantic_units": 41,
+    "candidates": 778,
+    "new_cards": 710,
+    "admit": 710,
+    "reject": 68,
+    "applied": 710
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch31.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch31.md",
+      "sha256": "sha256:cc004a758015d7f39386007601a23384e8e5bf68a8c7a52a79b438909bd3f0d4"
+    }
+  ],
+  "input_fingerprint": "sha256:8ccdf9a2fd17b21415c989326029abc6fe964a3dcad0cdb05982b0cddfaaae57",
+  "coverage": {
+    "source_blocks_total": 41,
+    "source_blocks_reviewed": 41,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 896,
+    "scope_lines_reviewed": 896
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:94222ce64ae8f1ebc79e3c424fde26ed4b1b6dc67a5b95f4390c9e6c4b07c5e0",
+    "semantic-units.jsonl": "sha256:0b805b36c693bb0c56f61746402c84b5aac037441faf413e4247e04b36d971e4",
+    "candidate-ledger.jsonl": "sha256:0bab8b82e0a654bd7253666dcf0ae7661b8d1b807279c96fbdf729ac249e9357",
+    "summary.md": "sha256:75f3eeafc210f7d3d49b4b66df601a012a9c0595a23039dc0131d54c8b107626"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:8ccdf9a2fd17b21415c989326029abc6fe964a3dcad0cdb05982b0cddfaaae57",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

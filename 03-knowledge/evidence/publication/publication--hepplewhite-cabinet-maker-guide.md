@@ -1,0 +1,5 @@
+# 证据：赫波怀特《木匠与家具商指南》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--hepplewhite-cabinet-maker-guide-001 | units/publications/publication--hepplewhite-cabinet-maker-guide | 描述与知识主体 | 2015-margolin-world-design-history | full-ch08.md L69 | 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。托马斯·齐本德尔（1718—1779年）原先的风格与18世纪中期在英国非常流行的法国洛可可式风格密切相关。1754年，他发表了著名的宣传册《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director），向公众介绍了数百件风格各异的本土家具。18世纪60年代以来，齐本德尔与乔治·赫波怀特（George Hepplewhite）以及其他家具制造商所做的相同，他们都将采用罗伯特·亚当的新古典风格作为特色。一期《指导》在法国出版后，欧洲大陆形成了一股时尚潮流，并使齐本德尔的出口业务稳步成长。与其他大型家具工坊主一样，齐本德尔的角色更偏向经理人而非制造者，而且其本人也并不负责所有设计工作。18世纪家具制造商的另一广为使用的产品册是赫波怀特（约1727—1786年）1788年出版的《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide），以及托马斯·谢拉顿（1751—1806年）1793年至1794年间出版的四卷《木匠与家具商绘图册》（Cabinet-Maker and Upholsterer's Drawing Book），这两本书都推广了新古典主义风格。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

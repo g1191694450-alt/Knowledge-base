@@ -1,0 +1,85 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch06",
+  "title": "第6章 欧洲文艺复兴与奥斯曼帝国（1200—1750）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch06.md",
+  "source_sha256": "a31883e31f9a1f22758529e777a09fe513b6c5200a20c0a661adc5b638c611c2",
+  "lines": 737,
+  "non_empty": 446,
+  "blocks": 26,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第二批重跑：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 19,
+    "blocks_no_candidate": 7,
+    "blocks_pending": 0,
+    "semantic_units": 19,
+    "candidates": 173,
+    "admit": 171,
+    "pending": 0,
+    "reject": 2,
+    "applied": 171,
+    "new_cards": 18,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch06.md",
+      "sha256": "sha256:a31883e31f9a1f22758529e777a09fe513b6c5200a20c0a661adc5b638c611c2"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch06.md"
+    ]
+  },
+  "input_fingerprint": "sha256:eb3756c0def4f43d4a83846dc146f687c23a1339edf5c0ae9b8896790325526f",
+  "coverage": {
+    "source_blocks_total": 26,
+    "source_blocks_reviewed": 26,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 737,
+    "scope_lines_reviewed": 737
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:6131fcf1a9e70e183b8f8431d29a243e64ebca2f5356a1ae5072eea1c5a6f414",
+    "semantic-units.jsonl": "sha256:d8e0afeb907f63a1cf4c3748c87e3871a1c2d1a7edce244f96c4cf7a83a74e0e",
+    "candidate-ledger.jsonl": "sha256:afc58e507c82a1fb2f6090381e6af1b701df73ca9443ef7f5fb9a7bce178f1a0",
+    "summary.md": "sha256:c38849e6c56b50d7e619a424a874d8c80d5eeed5a6f1a47360e4f0fbd0e0c7b6"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:eb3756c0def4f43d4a83846dc146f687c23a1339edf5c0ae9b8896790325526f",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "batch_followup": {
+    "new_cards": 0,
+    "current_cards": 115,
+    "without_ku": 8,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 57,
+    "current_cards": 172,
+    "without_ku": 7,
+    "date": "2026-12-08",
+    "reference_interval": [
+      166,
+      200
+    ],
+    "active_chapter_cards_with_cross_references": 172,
+    "new_evidence_verified": 57
+  }
+}

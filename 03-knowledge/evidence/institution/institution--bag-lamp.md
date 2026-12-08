@@ -1,0 +1,5 @@
+# 证据：BAG灯具制造商
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--bag-lamp-001 | units/institutions/institution--bag-lamp | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L402 | 在两个伙伴——建筑师维尔纳·莫泽（Werner Moser, 1896—1970）和实业家鲁道夫·格雷伯（Rudolf Graber，生卒不详）的帮助下，吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司，这家公司在苏黎世和巴塞尔都有零售店，出售现代家居产品。1931年，当这家公司成立时，瑞士的家具市场仍被当时的风格所主导，鲜有公司倡导现代设计。公司主要的供应商是生产大量钢管家具的“十二月工厂”（Embru-Werke）和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus），它主要供应木质桌椅。这两家公司制造的家具大部分由瑞士的建筑师设计，比如麦克斯·恩斯特·艾弗里（Max Ernst Haefeli, 1901—1976）以及“住宅需求”的创立者之一维尔纳·莫泽。莫泽设计了一款钢管折叠桌，由“十二月工厂”负责制造，这款桌子也可以搭配由实心材料或者玻璃制成的圆板一起出售。凭借广泛的国际关系，吉迪翁也会向国外的建筑师和设计师委任一些设计项目，比如芬兰的阿尔瓦·阿尔托（Alvar Aalto）和德国的马谢·布鲁尔。这家公司颇具特色的设计是“内置闪光灯”，一种便宜的可以发出间接灯光的落地灯。这款灯由吉迪翁和来自包豪斯的亨·布雷登迪克（Hin Bredendieck, 1904—1995）设计，并由位于图尔吉（Turgi）的灯饰制造商BAG进行生产。也许瑞士最强大的工业产业就是享誉全球的手表和其他精密仪器的生产制造。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

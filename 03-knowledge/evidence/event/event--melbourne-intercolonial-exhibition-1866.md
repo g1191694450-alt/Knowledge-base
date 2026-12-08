@@ -1,0 +1,5 @@
+# 证据：1866年墨尔本跨殖民地展会
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-event--melbourne-intercolonial-exhibition-1866-001 | units/events/event--melbourne-intercolonial-exhibition-1866 | 描述与知识主体 | 2015-margolin-world-design-history | full-ch14.md L197 | 正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样，机器展览在澳大利亚各殖民地是非常流行的，这包括北美洲机械的展示，尤其是需求量很大的农用机械。1872年悉尼大都会展览的参观者们将机器视为工业化了的耕种手段，然而加拿大人却在数年之后展出了他们自己的农业设备。首届墨尔本跨殖民地展会举办于1866年，它的一个特殊产物是筹建工业和技术博物馆的计划，意在教育公众和未来的机械师和工匠。这个博物馆会有工业材料的样品和机器的模型，用以向参观者普及知识。博物馆于1870年开放，它效法欧洲类似的场馆，这证明维多利亚殖民地对于工业化的态度是严肃的。最终，墨尔本和悉尼一道成为澳大利亚最为重要的制造中心。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

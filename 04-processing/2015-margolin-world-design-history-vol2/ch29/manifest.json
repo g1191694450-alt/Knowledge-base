@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch29",
+  "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch29.md",
+  "source_sha256": "fe8330957b1d4bb3a057b8237be5a429e23f2e31d5e9d6a1d0ae992988662374",
+  "lines": 885,
+  "non_empty": 453,
+  "blocks": 43,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 27,
+    "blocks_no_candidate": 16,
+    "blocks_pending": 43,
+    "semantic_units": 43,
+    "candidates": 663,
+    "new_cards": 600,
+    "admit": 600,
+    "reject": 63,
+    "applied": 600
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch29.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch29.md",
+      "sha256": "sha256:fe8330957b1d4bb3a057b8237be5a429e23f2e31d5e9d6a1d0ae992988662374"
+    }
+  ],
+  "input_fingerprint": "sha256:aa5f8df9febabcf052a5e20fe930f8aeaf7679f1e1f137e1d62a96b98f6e9f34",
+  "coverage": {
+    "source_blocks_total": 43,
+    "source_blocks_reviewed": 43,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 885,
+    "scope_lines_reviewed": 885
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:7ca5ca3776ee34af6a00179dca603ac77bfb15d717a29f5477a6892193c181b4",
+    "semantic-units.jsonl": "sha256:112da40c89e056d33b39fe1b34d4557e7c39debb97af664004f570433b658317",
+    "candidate-ledger.jsonl": "sha256:bae8e7a5a4a3d706b6ac7f12e02331d05b820bf981664e88c32daf58780ca16e",
+    "summary.md": "sha256:00ee7d2d777452431b469cdf30a2500988a778d82b40e3a26f72addfb1f4c93d"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:aa5f8df9febabcf052a5e20fe930f8aeaf7679f1e1f137e1d62a96b98f6e9f34",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

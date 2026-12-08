@@ -1,0 +1,5 @@
+# 证据：艺术部（人民教育委员会）
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--izo-001 | units/institutions/institution--izo | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L82, L99 | 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家。他不欣赏先锋派艺术，相反偏爱19世纪欧洲传统的现实主义艺术与文学。然而，先锋派艺术家们活跃在政府部门、艺术院校和文化组织中，他们在那里寻求推行一种新的视觉语言来表达政治理想。内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。<br>人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了近2000场扫盲活动。奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）领导艺术与生产分部（Art and Production Subsection），她之前与俄国未来主义关系密切。后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）曾协助她的工作。他们的成就之一就是重建了某些在内战期间停止运转的工艺车间并开设了一些新车间。另一个成就是组织召开了1919年的第一届全俄艺术与生产会议（First All-Russian Conference on Art and Production）。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

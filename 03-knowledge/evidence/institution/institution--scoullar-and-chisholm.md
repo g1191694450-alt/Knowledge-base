@@ -1,0 +1,5 @@
+# 证据：斯库拉和奇瑟姆公司
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--scoullar-and-chisholm-001 | units/institutions/institution--scoullar-and-chisholm | 描述与知识主体 | 2015-margolin-world-design-history | full-ch14.md L299,L301 | 尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具。其中有奥克兰的汤森·加利克公司（Tonson Garlick Company），建于1876年。公司出版了细致的产品目录，不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具。一家更老牌的批量生产家具的公司是斯库拉和奇瑟姆公司（Scoullar and Chisholm），1863年建于达尼丁，当时用的是另一个名字。他们生产的东西和汤森·加利克公司生产的没有太大区别。格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾经指出，这些公司对历史家具原型的一知半解，他们利用这些造型来吸引大量的消费者。<br>诸如斯库拉和奇瑟姆之类的公司参加了在1865年达尼丁博览会之后的一些展览。第二次达尼丁博览会于1881年举办，与第一次相似。而第三次则力求超越前两次的范围。这次展览举办于1889年至1890年之间，名为新西兰和南部海域博览会（图14.16）。加拿大对第三次达尼丁博览会做出了重大贡献，英国也一样，它在所有其他新西兰会展上也有很重的分量。这些展览包括在惠灵顿举办的1881年博览会以及1885年新西兰工业展览会；十年后的克莱斯特彻奇博览会；以及1897年奥克兰博览会。克里斯托弗·汤姆普森指出，以英国企业为首的外企在新西兰大有雄踞所有展会之势。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

@@ -1,0 +1,1920 @@
+[
+ {
+  "id": "building--great-pyramid-of-giza",
+  "type": "building",
+  "title": "吉萨大金字塔（Great Pyramid of Giza）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/buildings/building--great-pyramid-of-giza.md"
+ },
+ {
+  "id": "building--palace-of-knossos",
+  "type": "building",
+  "title": "克诺索斯宫殿（Palace of Knossos）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/buildings/building--palace-of-knossos.md"
+ },
+ {
+  "id": "building--palace-of-phaistos",
+  "type": "building",
+  "title": "斐斯托斯宫殿（Palace of Phaistos）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/buildings/building--palace-of-phaistos.md"
+ },
+ {
+  "id": "building--tomb-of-tutankhamen",
+  "type": "building",
+  "title": "图坦卡蒙陵墓（Tomb of Tutankhamen）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/buildings/building--tomb-of-tutankhamen.md"
+ },
+ {
+  "id": "civilization--aegean",
+  "type": "civilization",
+  "title": "爱琴海文明（Aegean Civilization）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--aegean.md"
+ },
+ {
+  "id": "civilization--egypt",
+  "type": "civilization",
+  "title": "埃及文明（Egypt）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--egypt.md"
+ },
+ {
+  "id": "civilization--indus-valley",
+  "type": "civilization",
+  "title": "印度河流域文明（Indus Valley Civilization）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--indus-valley.md"
+ },
+ {
+  "id": "civilization--minoan",
+  "type": "civilization",
+  "title": "米诺斯文明（Minoan）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--minoan.md"
+ },
+ {
+  "id": "civilization--mycenaean",
+  "type": "civilization",
+  "title": "迈锡尼文明（Mycenaean）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--mycenaean.md"
+ },
+ {
+  "id": "civilization--sumer",
+  "type": "civilization",
+  "title": "苏美尔文明（Sumer）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/civilizations/civilization--sumer.md"
+ },
+ {
+  "id": "concept--afterlife",
+  "type": "concept",
+  "title": "来世（Afterlife）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--afterlife.md"
+ },
+ {
+  "id": "concept--confucianism",
+  "type": "concept",
+  "title": "儒家思想（Confucianism）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--confucianism.md"
+ },
+ {
+  "id": "concept--daoism",
+  "type": "concept",
+  "title": "道家（Daoism）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--daoism.md"
+ },
+ {
+  "id": "concept--legalism",
+  "type": "concept",
+  "title": "法家（Legalism）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--legalism.md"
+ },
+ {
+  "id": "concept--market-economy",
+  "type": "concept",
+  "title": "市场经济（Market Economy）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--market-economy.md"
+ },
+ {
+  "id": "concept--multiregional-hypothesis",
+  "type": "concept",
+  "title": "多地区起源说（Multiregional Hypothesis）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--multiregional-hypothesis.md"
+ },
+ {
+  "id": "concept--out-of-africa",
+  "type": "concept",
+  "title": "走出非洲理论（Out of Africa）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--out-of-africa.md"
+ },
+ {
+  "id": "concept--three-age-system",
+  "type": "concept",
+  "title": "三时代体系（Three-Age System）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/concepts/concept--three-age-system.md"
+ },
+ {
+  "id": "culture--acheulean",
+  "type": "culture",
+  "title": "阿舍利文化（Acheulean）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--acheulean.md"
+ },
+ {
+  "id": "culture--aurignacian",
+  "type": "culture",
+  "title": "奥瑞纳文化（Aurignacian）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--aurignacian.md"
+ },
+ {
+  "id": "culture--banpo",
+  "type": "culture",
+  "title": "半坡文化（Banpo）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--banpo.md"
+ },
+ {
+  "id": "culture--cave-painting",
+  "type": "culture",
+  "title": "洞穴壁画（Cave Painting）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--cave-painting.md"
+ },
+ {
+  "id": "culture--cishan",
+  "type": "culture",
+  "title": "磁山文化（Cishan）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--cishan.md"
+ },
+ {
+  "id": "culture--cycladic",
+  "type": "culture",
+  "title": "基克拉迪文化（Cycladic）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--cycladic.md"
+ },
+ {
+  "id": "culture--dawenkou",
+  "type": "culture",
+  "title": "大汶口文化（Dawenkou）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--dawenkou.md"
+ },
+ {
+  "id": "culture--erligang",
+  "type": "culture",
+  "title": "二里岗文化（Erligang）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--erligang.md"
+ },
+ {
+  "id": "culture--erlitou",
+  "type": "culture",
+  "title": "二里头文化（Erlitou）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--erlitou.md"
+ },
+ {
+  "id": "culture--harappan",
+  "type": "culture",
+  "title": "哈拉帕文化（Harappan）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--harappan.md"
+ },
+ {
+  "id": "culture--jomon-culture",
+  "type": "culture",
+  "title": "绳文文化（Jōmon Culture）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--jomon-culture.md"
+ },
+ {
+  "id": "culture--longshan",
+  "type": "culture",
+  "title": "龙山文化（Longshan）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--longshan.md"
+ },
+ {
+  "id": "culture--mousterian",
+  "type": "culture",
+  "title": "莫斯特文化（Mousterian）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--mousterian.md"
+ },
+ {
+  "id": "culture--oldowan",
+  "type": "culture",
+  "title": "奥杜韦文化（Oldowan）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--oldowan.md"
+ },
+ {
+  "id": "culture--olmec",
+  "type": "culture",
+  "title": "奥尔梅克文化（Olmec）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--olmec.md"
+ },
+ {
+  "id": "culture--peiligang",
+  "type": "culture",
+  "title": "裴李岗文化（Peiligang）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--peiligang.md"
+ },
+ {
+  "id": "culture--phoenicians",
+  "type": "culture",
+  "title": "腓尼基文化（Phoenicians）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--phoenicians.md"
+ },
+ {
+  "id": "culture--rock-art",
+  "type": "culture",
+  "title": "岩石艺术（Rock Art）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--rock-art.md"
+ },
+ {
+  "id": "culture--ubaid",
+  "type": "culture",
+  "title": "奥贝德文化（Ubaid）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--ubaid.md"
+ },
+ {
+  "id": "culture--urnfield",
+  "type": "culture",
+  "title": "瓮棺文化（Urnfield Culture）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--urnfield.md"
+ },
+ {
+  "id": "culture--uruk",
+  "type": "culture",
+  "title": "乌鲁克文化（Uruk）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--uruk.md"
+ },
+ {
+  "id": "culture--yangshao",
+  "type": "culture",
+  "title": "仰韶文化（Yangshao）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/cultures/culture--yangshao.md"
+ },
+ {
+  "id": "event--bantu-migration",
+  "type": "event",
+  "title": "班图迁徙（Bantu Migration）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--bantu-migration.md"
+ },
+ {
+  "id": "event--battle-of-kadesh",
+  "type": "event",
+  "title": "卡迭石之战（Battle of Kadesh）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--battle-of-kadesh.md"
+ },
+ {
+  "id": "event--olduvai-tool-discovery",
+  "type": "event",
+  "title": "奥杜韦工具发现（Olduvai Tool Discovery）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--olduvai-tool-discovery.md"
+ },
+ {
+  "id": "event--out-of-africa-migration",
+  "type": "event",
+  "title": "走出非洲迁徙（Out of Africa Migration）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--out-of-africa-migration.md"
+ },
+ {
+  "id": "event--qin-script-unification",
+  "type": "event",
+  "title": "秦始皇统一文字（Qin Script Unification）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--qin-script-unification.md"
+ },
+ {
+  "id": "event--saint-acheul-discovery",
+  "type": "event",
+  "title": "圣阿舍利工具发现（Saint-Acheul Tool Discovery）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/events/event--saint-acheul-discovery.md"
+ },
+ {
+  "id": "institution--british-museum",
+  "type": "institution",
+  "title": "大英博物馆（British Museum）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/institutions/institution--british-museum.md"
+ },
+ {
+  "id": "institution--national-museum-denmark",
+  "type": "institution",
+  "title": "丹麦国家博物馆（National Museum of Denmark）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/institutions/institution--national-museum-denmark.md"
+ },
+ {
+  "id": "institution--portable-antiquities-scheme",
+  "type": "institution",
+  "title": "可移动文物计划（Portable Antiquities Scheme）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/institutions/institution--portable-antiquities-scheme.md"
+ },
+ {
+  "id": "institution--wikimedia-commons",
+  "type": "institution",
+  "title": "维基共享资源（Wikimedia Commons）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/institutions/institution--wikimedia-commons.md"
+ },
+ {
+  "id": "person--ahiram",
+  "type": "person",
+  "title": "阿希雷姆（Ahiram）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--ahiram.md"
+ },
+ {
+  "id": "person--cheops",
+  "type": "person",
+  "title": "基奥普斯/胡夫（Cheops）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--cheops.md"
+ },
+ {
+  "id": "person--christian-jurgensen-thomsen",
+  "type": "person",
+  "title": "克里斯蒂安·于尔根森·托姆森（Christian Jürgensen Thomsen）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--christian-jurgensen-thomsen.md"
+ },
+ {
+  "id": "person--christopher-stringer",
+  "type": "person",
+  "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--christopher-stringer.md"
+ },
+ {
+  "id": "person--clive-ponting",
+  "type": "person",
+  "title": "克莱夫·庞廷（Clive Ponting）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--clive-ponting.md"
+ },
+ {
+  "id": "person--croesus",
+  "type": "person",
+  "title": "克利萨斯王（Croesus）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--croesus.md"
+ },
+ {
+  "id": "person--cyrus-the-great",
+  "type": "person",
+  "title": "居鲁士大帝（Cyrus the Great）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--cyrus-the-great.md"
+ },
+ {
+  "id": "person--daniel-wilson",
+  "type": "person",
+  "title": "丹尼尔·威尔逊（Daniel Wilson）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--daniel-wilson.md"
+ },
+ {
+  "id": "person--darius-i",
+  "type": "person",
+  "title": "大流士一世（Darius I）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--darius-i.md"
+ },
+ {
+  "id": "person--hetepheres",
+  "type": "person",
+  "title": "赫特弗瑞丝（Hetepheres）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--hetepheres.md"
+ },
+ {
+  "id": "person--hugh-honour",
+  "type": "person",
+  "title": "胡·昂纳尔（Hugh Honour）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--hugh-honour.md"
+ },
+ {
+  "id": "person--jm-roberts",
+  "type": "person",
+  "title": "J. M. 罗伯茨（J. M. Roberts）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--jm-roberts.md"
+ },
+ {
+  "id": "person--john-fleming",
+  "type": "person",
+  "title": "约翰·弗莱明（John Fleming）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--john-fleming.md"
+ },
+ {
+  "id": "person--lewis-mumford",
+  "type": "person",
+  "title": "刘易斯·芒福德（Lewis Mumford）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--lewis-mumford.md"
+ },
+ {
+  "id": "person--louis-leakey",
+  "type": "person",
+  "title": "路易斯·利基（Louis Leakey）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--louis-leakey.md"
+ },
+ {
+  "id": "person--marek-kohn",
+  "type": "person",
+  "title": "马雷克·科恩（Marek Kohn）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--marek-kohn.md"
+ },
+ {
+  "id": "person--marilyn-stokstad",
+  "type": "person",
+  "title": "玛丽琳·斯托克斯塔德（Marilyn Stokstad）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--marilyn-stokstad.md"
+ },
+ {
+  "id": "person--milford-wolpoff",
+  "type": "person",
+  "title": "米尔福德·沃尔波夫（Milford Wolpoff）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--milford-wolpoff.md"
+ },
+ {
+  "id": "person--minos",
+  "type": "person",
+  "title": "弥诺斯王（King Minos）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--minos.md"
+ },
+ {
+  "id": "person--sarah-allan",
+  "type": "person",
+  "title": "莎拉·艾兰（Sarah Allan）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--sarah-allan.md"
+ },
+ {
+  "id": "person--steven-mithen",
+  "type": "person",
+  "title": "史蒂芬·米森（Steven Mithen）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--steven-mithen.md"
+ },
+ {
+  "id": "person--tutankhamen",
+  "type": "person",
+  "title": "图坦卡蒙（Tutankhamen）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/persons/person--tutankhamen.md"
+ },
+ {
+  "id": "place--aegean",
+  "type": "place",
+  "title": "爱琴海（Aegean）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--aegean.md"
+ },
+ {
+  "id": "place--altamira",
+  "type": "place",
+  "title": "阿尔塔米拉（Altamira）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--altamira.md"
+ },
+ {
+  "id": "place--arnhem-land",
+  "type": "place",
+  "title": "阿纳姆地（Arnhem Land）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--arnhem-land.md"
+ },
+ {
+  "id": "place--auditorium-cave",
+  "type": "place",
+  "title": "礼堂洞穴（Auditorium Cave）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--auditorium-cave.md"
+ },
+ {
+  "id": "place--aurignac",
+  "type": "place",
+  "title": "奥瑞纳克（Aurignac）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--aurignac.md"
+ },
+ {
+  "id": "place--britain",
+  "type": "place",
+  "title": "英国（Britain）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--britain.md"
+ },
+ {
+  "id": "place--byblos",
+  "type": "place",
+  "title": "比布鲁斯（Byblos）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--byblos.md"
+ },
+ {
+  "id": "place--chanhu-daro",
+  "type": "place",
+  "title": "昌胡达罗（Chanhu-Daro）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--chanhu-daro.md"
+ },
+ {
+  "id": "place--cornwall",
+  "type": "place",
+  "title": "康沃尔（Cornwall）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--cornwall.md"
+ },
+ {
+  "id": "place--crete",
+  "type": "place",
+  "title": "克里特岛（Crete）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--crete.md"
+ },
+ {
+  "id": "place--cyclades",
+  "type": "place",
+  "title": "基克拉迪群岛（Cyclades）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--cyclades.md"
+ },
+ {
+  "id": "place--denmark",
+  "type": "place",
+  "title": "丹麦（Denmark）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--denmark.md"
+ },
+ {
+  "id": "place--el-castillo",
+  "type": "place",
+  "title": "卡斯蒂约（El Castillo）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--el-castillo.md"
+ },
+ {
+  "id": "place--fertile-crescent",
+  "type": "place",
+  "title": "新月沃地（Fertile Crescent）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--fertile-crescent.md"
+ },
+ {
+  "id": "place--font-de-gaume",
+  "type": "place",
+  "title": "哥姆洞穴（Font-de-Gaume）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--font-de-gaume.md"
+ },
+ {
+  "id": "place--giza",
+  "type": "place",
+  "title": "吉萨（Giza）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--giza.md"
+ },
+ {
+  "id": "place--harappa",
+  "type": "place",
+  "title": "哈拉帕（Harappa）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--harappa.md"
+ },
+ {
+  "id": "place--hunan",
+  "type": "place",
+  "title": "湖南（Hunan）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--hunan.md"
+ },
+ {
+  "id": "place--indus-river",
+  "type": "place",
+  "title": "印度河（Indus River）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--indus-river.md"
+ },
+ {
+  "id": "place--japan",
+  "type": "place",
+  "title": "日本（Japan）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--japan.md"
+ },
+ {
+  "id": "place--jiangzhai",
+  "type": "place",
+  "title": "姜寨（Jiangzhai）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--jiangzhai.md"
+ },
+ {
+  "id": "place--kamares-cave",
+  "type": "place",
+  "title": "卡马瑞斯洞穴（Kamares Cave）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--kamares-cave.md"
+ },
+ {
+  "id": "place--knossos",
+  "type": "place",
+  "title": "克诺索斯（Knossos）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--knossos.md"
+ },
+ {
+  "id": "place--langdale-pike",
+  "type": "place",
+  "title": "兰代尔派克（Langdale Pike）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--langdale-pike.md"
+ },
+ {
+  "id": "place--lascaux",
+  "type": "place",
+  "title": "拉斯科（Lascaux）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--lascaux.md"
+ },
+ {
+  "id": "place--melka-kunture",
+  "type": "place",
+  "title": "玛卡龚杜雷（Melka Kunrure）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--melka-kunture.md"
+ },
+ {
+  "id": "place--mesopotamia",
+  "type": "place",
+  "title": "美索不达米亚（Mesopotamia）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--mesopotamia.md"
+ },
+ {
+  "id": "place--mohenjo-daro",
+  "type": "place",
+  "title": "摩亨佐达罗（Mohenjo-Daro）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--mohenjo-daro.md"
+ },
+ {
+  "id": "place--niger",
+  "type": "place",
+  "title": "尼日尔（Niger）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--niger.md"
+ },
+ {
+  "id": "place--nile",
+  "type": "place",
+  "title": "尼罗河（Nile）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--nile.md"
+ },
+ {
+  "id": "place--north-wales",
+  "type": "place",
+  "title": "北威尔士（North Wales）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--north-wales.md"
+ },
+ {
+  "id": "place--olary",
+  "type": "place",
+  "title": "欧莱里（Olary）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--olary.md"
+ },
+ {
+  "id": "place--olduvai-gorge",
+  "type": "place",
+  "title": "奥杜韦峡谷（Olduvai Gorge）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--olduvai-gorge.md"
+ },
+ {
+  "id": "place--pech-merle",
+  "type": "place",
+  "title": "佩什摩尔（Pech Merle）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--pech-merle.md"
+ },
+ {
+  "id": "place--phaistos",
+  "type": "place",
+  "title": "斐斯托斯（Phaistos）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--phaistos.md"
+ },
+ {
+  "id": "place--sahara",
+  "type": "place",
+  "title": "撒哈拉（Sahara）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--sahara.md"
+ },
+ {
+  "id": "place--saint-acheul",
+  "type": "place",
+  "title": "圣阿舍利（Saint-Acheul）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--saint-acheul.md"
+ },
+ {
+  "id": "place--scandinavia",
+  "type": "place",
+  "title": "斯堪的纳维亚（Scandinavia）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--scandinavia.md"
+ },
+ {
+  "id": "place--sidon",
+  "type": "place",
+  "title": "西顿（Sidon）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--sidon.md"
+ },
+ {
+  "id": "place--tassili-najjer",
+  "type": "place",
+  "title": "阿杰尔高原（Tassili n'Ajjer）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--tassili-najjer.md"
+ },
+ {
+  "id": "place--tyre",
+  "type": "place",
+  "title": "泰尔（Tyre）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--tyre.md"
+ },
+ {
+  "id": "place--vallon-pont-darc",
+  "type": "place",
+  "title": "瓦隆蓬达尔克（Vallon-Pont-d'Arc）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--vallon-pont-darc.md"
+ },
+ {
+  "id": "place--xian",
+  "type": "place",
+  "title": "西安（Xi'an）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--xian.md"
+ },
+ {
+  "id": "place--yellow-river",
+  "type": "place",
+  "title": "黄河（Yellow River）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/places/place--yellow-river.md"
+ },
+ {
+  "id": "political-entity--assyria",
+  "type": "political-entity",
+  "title": "亚述（Assyria）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--assyria.md"
+ },
+ {
+  "id": "political-entity--carthage",
+  "type": "political-entity",
+  "title": "迦太基（Carthage）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--carthage.md"
+ },
+ {
+  "id": "political-entity--hittites",
+  "type": "political-entity",
+  "title": "赫梯人（Hittites）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--hittites.md"
+ },
+ {
+  "id": "political-entity--lydia",
+  "type": "political-entity",
+  "title": "吕底亚（Lydia）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--lydia.md"
+ },
+ {
+  "id": "political-entity--persia",
+  "type": "political-entity",
+  "title": "波斯（Persia）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--persia.md"
+ },
+ {
+  "id": "political-entity--qin",
+  "type": "political-entity",
+  "title": "秦朝（Qin）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--qin.md"
+ },
+ {
+  "id": "political-entity--shang",
+  "type": "political-entity",
+  "title": "商朝（Shang）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--shang.md"
+ },
+ {
+  "id": "political-entity--xia",
+  "type": "political-entity",
+  "title": "夏朝（Xia）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--xia.md"
+ },
+ {
+  "id": "political-entity--zhou",
+  "type": "political-entity",
+  "title": "周朝（Zhou）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/political-entities/political-entity--zhou.md"
+ },
+ {
+  "id": "procedure--acheulean-bifacial-shaping",
+  "type": "procedure",
+  "title": "阿舍利两面加工（Acheulean Bifacial Shaping）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--acheulean-bifacial-shaping.md"
+ },
+ {
+  "id": "procedure--bow-making",
+  "type": "procedure",
+  "title": "制弓（Bow Making）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--bow-making.md"
+ },
+ {
+  "id": "procedure--cave-painting-technique",
+  "type": "procedure",
+  "title": "洞穴壁画制作方法（Cave Painting Technique）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--cave-painting-technique.md"
+ },
+ {
+  "id": "procedure--coil-building",
+  "type": "procedure",
+  "title": "泥条盘筑法（Coil Building）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--coil-building.md"
+ },
+ {
+  "id": "procedure--ground-stone-technology",
+  "type": "procedure",
+  "title": "磨制石器技术（Ground Stone Technology）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--ground-stone-technology.md"
+ },
+ {
+  "id": "procedure--hafting",
+  "type": "procedure",
+  "title": "装柄（Hafting）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--hafting.md"
+ },
+ {
+  "id": "procedure--iron-smithing",
+  "type": "procedure",
+  "title": "铁器加工（Iron Smithing）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--iron-smithing.md"
+ },
+ {
+  "id": "procedure--levallois-technique",
+  "type": "procedure",
+  "title": "勒瓦卢瓦技术（Levallois Technique）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--levallois-technique.md"
+ },
+ {
+  "id": "procedure--oldowan-flaking",
+  "type": "procedure",
+  "title": "奥杜韦打制（Oldowan Flaking）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--oldowan-flaking.md"
+ },
+ {
+  "id": "procedure--oracle-bone-divination",
+  "type": "procedure",
+  "title": "甲骨占卜（Oracle Bone Divination）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--oracle-bone-divination.md"
+ },
+ {
+  "id": "procedure--piece-mold-casting",
+  "type": "procedure",
+  "title": "范铸法（Piece-Mold Casting）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--piece-mold-casting.md"
+ },
+ {
+  "id": "procedure--pottery-making",
+  "type": "procedure",
+  "title": "制陶工艺（Pottery Making）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--pottery-making.md"
+ },
+ {
+  "id": "procedure--sericulture",
+  "type": "procedure",
+  "title": "养蚕制丝（Sericulture）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--sericulture.md"
+ },
+ {
+  "id": "procedure--shipbuilding",
+  "type": "procedure",
+  "title": "造船（Shipbuilding）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/procedures/procedure--shipbuilding.md"
+ },
+ {
+  "id": "publication--a-short-history-of-africa",
+  "type": "publication",
+  "title": "《非洲简史》（A Short History of Africa）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--a-short-history-of-africa.md"
+ },
+ {
+  "id": "publication--allan-erlitou",
+  "type": "publication",
+  "title": "《二里头和中国文明的形成》（Erlitou and the Formation of Chinese Civilization）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--allan-erlitou.md"
+ },
+ {
+  "id": "publication--alpern-iron-in-sub-saharan-africa",
+  "type": "publication",
+  "title": "《他们是否发明了它？撒哈拉以南非洲的铁》（Did They or Didn't They Invent It?）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--alpern-iron-in-sub-saharan-africa.md"
+ },
+ {
+  "id": "publication--art-history",
+  "type": "publication",
+  "title": "《艺术史》（Art History）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--art-history.md"
+ },
+ {
+  "id": "publication--barbieri-low-wheeled-vehicles",
+  "type": "publication",
+  "title": "《中国青铜时代的轮动车辆》（Wheeled Vehicles in the Chinese Bronze Age）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--barbieri-low-wheeled-vehicles.md"
+ },
+ {
+  "id": "publication--beale-bevelled-rim-bowls",
+  "type": "publication",
+  "title": "《斜边碗及其对公元前四千纪晚期变化与经济组织的意义》（Bevelled Rim Bowls）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--beale-bevelled-rim-bowls.md"
+ },
+ {
+  "id": "publication--chinese-arts-and-crafts",
+  "type": "publication",
+  "title": "《中国传统工艺》（Chinese Arts & Crafts）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--chinese-arts-and-crafts.md"
+ },
+ {
+  "id": "publication--furniture-a-concise-history",
+  "type": "publication",
+  "title": "'《家具简史》（Furniture: A Concise History）'",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--furniture-a-concise-history.md"
+ },
+ {
+  "id": "publication--history-of-the-world",
+  "type": "publication",
+  "title": "《世界历史》（History of the World）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--history-of-the-world.md"
+ },
+ {
+  "id": "publication--kaogong-ji",
+  "type": "publication",
+  "title": "《考工记》（Kaogong Ji）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--kaogong-ji.md"
+ },
+ {
+  "id": "publication--stig-sorensen-scandinavia-bronze",
+  "type": "publication",
+  "title": "《青铜时代的斯堪的纳维亚》（Scandinavia in the Bronze Age）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--stig-sorensen-scandinavia-bronze.md"
+ },
+ {
+  "id": "publication--technology-in-the-ancient-world",
+  "type": "publication",
+  "title": "《古代世界的科技》（Technology in the Ancient World）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--technology-in-the-ancient-world.md"
+ },
+ {
+  "id": "publication--transformations-of-man",
+  "type": "publication",
+  "title": "《人类进化过程》（The Transformations of Man）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--transformations-of-man.md"
+ },
+ {
+  "id": "publication--visual-arts-a-history",
+  "type": "publication",
+  "title": "'《视觉艺术：历史》第四版（The Visual Arts: A History, 4th ed.）'",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--visual-arts-a-history.md"
+ },
+ {
+  "id": "publication--world-history-new-perspective",
+  "type": "publication",
+  "title": "'《世界历史：新观点》（World History: A New Perspective）'",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--world-history-new-perspective.md"
+ },
+ {
+  "id": "publication--world-history-of-design-vol1",
+  "type": "publication",
+  "title": "《世界设计史》第一卷（World History of Design, Vol. 1）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/publications/publication--world-history-of-design-vol1.md"
+ },
+ {
+  "id": "term--adze",
+  "type": "term",
+  "title": "扁斧（Adze）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--adze.md"
+ },
+ {
+  "id": "term--artisan",
+  "type": "term",
+  "title": "工匠（Artisan）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--artisan.md"
+ },
+ {
+  "id": "term--bamboo-slip",
+  "type": "term",
+  "title": "竹简（Bamboo Slip）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bamboo-slip.md"
+ },
+ {
+  "id": "term--biface",
+  "type": "term",
+  "title": "两面器（Biface）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--biface.md"
+ },
+ {
+  "id": "term--bireme",
+  "type": "term",
+  "title": "双排桨快艇（Bireme）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bireme.md"
+ },
+ {
+  "id": "term--black-pottery",
+  "type": "term",
+  "title": "黑陶（Black Pottery）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--black-pottery.md"
+ },
+ {
+  "id": "term--bronze-age",
+  "type": "term",
+  "title": "青铜时代（Bronze Age）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bronze-age.md"
+ },
+ {
+  "id": "term--bronze-inscription",
+  "type": "term",
+  "title": "金文（Bronze Inscription）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bronze-inscription.md"
+ },
+ {
+  "id": "term--bronze",
+  "type": "term",
+  "title": "青铜（Bronze）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bronze.md"
+ },
+ {
+  "id": "term--brush",
+  "type": "term",
+  "title": "毛笔（Brush）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--brush.md"
+ },
+ {
+  "id": "term--bullock-cart",
+  "type": "term",
+  "title": "牛车（Bullock Cart）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bullock-cart.md"
+ },
+ {
+  "id": "term--bureaucracy",
+  "type": "term",
+  "title": "官僚机构（Bureaucracy）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--bureaucracy.md"
+ },
+ {
+  "id": "term--chariot",
+  "type": "term",
+  "title": "战车（Chariot）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--chariot.md"
+ },
+ {
+  "id": "term--chopper",
+  "type": "term",
+  "title": "砍斫器（Chopper）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--chopper.md"
+ },
+ {
+  "id": "term--chopsticks",
+  "type": "term",
+  "title": "筷子（Chopsticks）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--chopsticks.md"
+ },
+ {
+  "id": "term--city-state",
+  "type": "term",
+  "title": "城邦（City-State）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--city-state.md"
+ },
+ {
+  "id": "term--civilization",
+  "type": "term",
+  "title": "文明（Civilization）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--civilization.md"
+ },
+ {
+  "id": "term--clay-tablet",
+  "type": "term",
+  "title": "泥板文书（Clay Tablet）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--clay-tablet.md"
+ },
+ {
+  "id": "term--coin",
+  "type": "term",
+  "title": "硬币（Coin）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--coin.md"
+ },
+ {
+  "id": "term--composite-tool",
+  "type": "term",
+  "title": "复合工具（Composite Tool）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--composite-tool.md"
+ },
+ {
+  "id": "term--cretan-script",
+  "type": "term",
+  "title": "克里特线形文字（Cretan Script）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--cretan-script.md"
+ },
+ {
+  "id": "term--culture",
+  "type": "term",
+  "title": "文化（Culture，芒福德用法）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--culture.md"
+ },
+ {
+  "id": "term--cuneiform",
+  "type": "term",
+  "title": "楔形文字（Cuneiform）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--cuneiform.md"
+ },
+ {
+  "id": "term--cylinder-seal",
+  "type": "term",
+  "title": "圆柱印章（Cylinder Seal）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--cylinder-seal.md"
+ },
+ {
+  "id": "term--demotic",
+  "type": "term",
+  "title": "世俗体（Demotic）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--demotic.md"
+ },
+ {
+  "id": "term--design",
+  "type": "term",
+  "title": "设计（Design）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--design.md"
+ },
+ {
+  "id": "term--ding",
+  "type": "term",
+  "title": "鼎（Ding）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--ding.md"
+ },
+ {
+  "id": "term--dugout-canoe",
+  "type": "term",
+  "title": "独木舟（Dugout Canoe）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--dugout-canoe.md"
+ },
+ {
+  "id": "term--early-dynastic-period",
+  "type": "term",
+  "title": "早期王朝（Early Dynastic Period）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--early-dynastic-period.md"
+ },
+ {
+  "id": "term--flake",
+  "type": "term",
+  "title": "鳞片石（Flake）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--flake.md"
+ },
+ {
+  "id": "term--folding-chair",
+  "type": "term",
+  "title": "折叠椅（Folding Chair）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--folding-chair.md"
+ },
+ {
+  "id": "term--furniture",
+  "type": "term",
+  "title": "家具（Furniture）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--furniture.md"
+ },
+ {
+  "id": "term--glazed-pottery",
+  "type": "term",
+  "title": "硬质带釉陶器（Glazed Pottery）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--glazed-pottery.md"
+ },
+ {
+  "id": "term--gui",
+  "type": "term",
+  "title": "簋（Gui）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--gui.md"
+ },
+ {
+  "id": "term--hammerstone",
+  "type": "term",
+  "title": "石锤（Hammerstone）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--hammerstone.md"
+ },
+ {
+  "id": "term--handaxe",
+  "type": "term",
+  "title": "手斧（Handaxe）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--handaxe.md"
+ },
+ {
+  "id": "term--headrest",
+  "type": "term",
+  "title": "头靠（Headrest）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--headrest.md"
+ },
+ {
+  "id": "term--hieratic",
+  "type": "term",
+  "title": "祭祀体（Hieratic）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--hieratic.md"
+ },
+ {
+  "id": "term--hieroglyphs",
+  "type": "term",
+  "title": "象形文字（Hieroglyphs）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--hieroglyphs.md"
+ },
+ {
+  "id": "term--history",
+  "type": "term",
+  "title": "历史（History）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--history.md"
+ },
+ {
+  "id": "term--homo-erectus",
+  "type": "term",
+  "title": "直立人（Homo erectus）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--homo-erectus.md"
+ },
+ {
+  "id": "term--homo-habilis",
+  "type": "term",
+  "title": "能人（Homo habilis）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--homo-habilis.md"
+ },
+ {
+  "id": "term--homo-sapiens",
+  "type": "term",
+  "title": "智人（Homo sapiens）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--homo-sapiens.md"
+ },
+ {
+  "id": "term--indus-script",
+  "type": "term",
+  "title": "印度河流域文字（Indus Script）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--indus-script.md"
+ },
+ {
+  "id": "term--iron-age",
+  "type": "term",
+  "title": "铁器时代（Iron Age）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--iron-age.md"
+ },
+ {
+  "id": "term--iron",
+  "type": "term",
+  "title": "铁（Iron）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--iron.md"
+ },
+ {
+  "id": "term--kamares-ware",
+  "type": "term",
+  "title": "卡马瑞斯陶罐（Kamares Ware）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--kamares-ware.md"
+ },
+ {
+  "id": "term--lacquerware",
+  "type": "term",
+  "title": "漆器（Lacquerware）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--lacquerware.md"
+ },
+ {
+  "id": "term--language",
+  "type": "term",
+  "title": "语言（Language）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--language.md"
+ },
+ {
+  "id": "term--large-seal-script",
+  "type": "term",
+  "title": "大篆（Large Seal Script）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--large-seal-script.md"
+ },
+ {
+  "id": "term--linear-a",
+  "type": "term",
+  "title": "线形文字A（Linear A）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--linear-a.md"
+ },
+ {
+  "id": "term--linear-b",
+  "type": "term",
+  "title": "线形文字B（Linear B）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--linear-b.md"
+ },
+ {
+  "id": "term--logographic-script",
+  "type": "term",
+  "title": "语标文字（Logographic Script）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--logographic-script.md"
+ },
+ {
+  "id": "term--long-count",
+  "type": "term",
+  "title": "长历法（Long Count）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--long-count.md"
+ },
+ {
+  "id": "term--mesolithic",
+  "type": "term",
+  "title": "中石器时代（Mesolithic）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--mesolithic.md"
+ },
+ {
+  "id": "term--microlith",
+  "type": "term",
+  "title": "细石器（Microlith）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--microlith.md"
+ },
+ {
+  "id": "term--middle-kingdom",
+  "type": "term",
+  "title": "中王朝（Middle Kingdom）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--middle-kingdom.md"
+ },
+ {
+  "id": "term--neanderthal",
+  "type": "term",
+  "title": "穴居人（Neanderthal）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--neanderthal.md"
+ },
+ {
+  "id": "term--neolithic",
+  "type": "term",
+  "title": "新石器时代（Neolithic）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--neolithic.md"
+ },
+ {
+  "id": "term--new-kingdom",
+  "type": "term",
+  "title": "新王朝（New Kingdom）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--new-kingdom.md"
+ },
+ {
+  "id": "term--obelisk",
+  "type": "term",
+  "title": "方尖碑（Obelisk）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--obelisk.md"
+ },
+ {
+  "id": "term--old-kingdom",
+  "type": "term",
+  "title": "古王朝（Old Kingdom）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--old-kingdom.md"
+ },
+ {
+  "id": "term--oracle-bone-script",
+  "type": "term",
+  "title": "甲骨文（Oracle Bone Script）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--oracle-bone-script.md"
+ },
+ {
+  "id": "term--painted-pottery",
+  "type": "term",
+  "title": "彩陶（Painted Pottery）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--painted-pottery.md"
+ },
+ {
+  "id": "term--paleolithic",
+  "type": "term",
+  "title": "旧石器时代（Paleolithic）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--paleolithic.md"
+ },
+ {
+  "id": "term--papyrus",
+  "type": "term",
+  "title": "纸莎草纸（Papyrus）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--papyrus.md"
+ },
+ {
+  "id": "term--personal-ornament",
+  "type": "term",
+  "title": "个人装饰品（Personal Ornament）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--personal-ornament.md"
+ },
+ {
+  "id": "term--pharaoh",
+  "type": "term",
+  "title": "法老（Pharaoh）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--pharaoh.md"
+ },
+ {
+  "id": "term--phoenician-alphabet",
+  "type": "term",
+  "title": "腓尼基字母（Phoenician Alphabet）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--phoenician-alphabet.md"
+ },
+ {
+  "id": "term--plow",
+  "type": "term",
+  "title": "犁（Plow）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--plow.md"
+ },
+ {
+  "id": "term--potter-wheel",
+  "type": "term",
+  "title": "陶轮（Potter's Wheel）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--potter-wheel.md"
+ },
+ {
+  "id": "term--pottery",
+  "type": "term",
+  "title": "陶器（Pottery）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--pottery.md"
+ },
+ {
+  "id": "term--prehistoric",
+  "type": "term",
+  "title": "史前的（Prehistoric）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--prehistoric.md"
+ },
+ {
+  "id": "term--prehistory",
+  "type": "term",
+  "title": "史前史（Prehistory）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--prehistory.md"
+ },
+ {
+  "id": "term--proto-bantu",
+  "type": "term",
+  "title": "原始班图语（Proto-Bantu）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--proto-bantu.md"
+ },
+ {
+  "id": "term--pyramid",
+  "type": "term",
+  "title": "金字塔（Pyramid）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--pyramid.md"
+ },
+ {
+  "id": "term--red-pottery",
+  "type": "term",
+  "title": "红陶（Red Pottery）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--red-pottery.md"
+ },
+ {
+  "id": "term--regular-script",
+  "type": "term",
+  "title": "楷书（Regular Script）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--regular-script.md"
+ },
+ {
+  "id": "term--scroll",
+  "type": "term",
+  "title": "卷轴（Scroll）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--scroll.md"
+ },
+ {
+  "id": "term--shipwright",
+  "type": "term",
+  "title": "造船师（Shipwright）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--shipwright.md"
+ },
+ {
+  "id": "term--sickle",
+  "type": "term",
+  "title": "镰刀（Sickle）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--sickle.md"
+ },
+ {
+  "id": "term--silk",
+  "type": "term",
+  "title": "丝绸（Silk）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--silk.md"
+ },
+ {
+  "id": "term--small-seal-script",
+  "type": "term",
+  "title": "小篆（Small Seal Script）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--small-seal-script.md"
+ },
+ {
+  "id": "term--stamp-seal",
+  "type": "term",
+  "title": "印模（Stamp Seal）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--stamp-seal.md"
+ },
+ {
+  "id": "term--stone-age",
+  "type": "term",
+  "title": "石器时代（Stone Age）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--stone-age.md"
+ },
+ {
+  "id": "term--tool",
+  "type": "term",
+  "title": "工具（Tool）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--tool.md"
+ },
+ {
+  "id": "term--trireme",
+  "type": "term",
+  "title": "三排桨座战船（Trireme）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--trireme.md"
+ },
+ {
+  "id": "term--tyrian-purple",
+  "type": "term",
+  "title": "叙利亚紫（Tyrian Purple）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--tyrian-purple.md"
+ },
+ {
+  "id": "term--visual-representation",
+  "type": "term",
+  "title": "视觉再现（Visual Representation）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--visual-representation.md"
+ },
+ {
+  "id": "term--warring-states-period",
+  "type": "term",
+  "title": "战国时代（Warring States Period）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--warring-states-period.md"
+ },
+ {
+  "id": "term--wheel",
+  "type": "term",
+  "title": "轮子（Wheel）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--wheel.md"
+ },
+ {
+  "id": "term--white-pottery",
+  "type": "term",
+  "title": "白陶（White Pottery）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--white-pottery.md"
+ },
+ {
+  "id": "term--writing-system",
+  "type": "term",
+  "title": "书写系统（Writing System）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/terms/term--writing-system.md"
+ },
+ {
+  "id": "work--acheulean-handaxe",
+  "type": "work",
+  "title": "阿舍利手斧（Acheulean Handaxe）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--acheulean-handaxe.md"
+ },
+ {
+  "id": "work--ahiram-sarcophagus",
+  "type": "work",
+  "title": "阿希雷姆石棺（Ahiram Sarcophagus）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--ahiram-sarcophagus.md"
+ },
+ {
+  "id": "work--altamira-cave-paintings",
+  "type": "work",
+  "title": "阿尔塔米拉洞穴壁画（Altamira Cave Paintings）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--altamira-cave-paintings.md"
+ },
+ {
+  "id": "work--athenian-trireme-relief",
+  "type": "work",
+  "title": "雅典三排桨座战船浮雕（Athenian Trireme Relief）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--athenian-trireme-relief.md"
+ },
+ {
+  "id": "work--aurignacian-mode4-tool",
+  "type": "work",
+  "title": "奥瑞纳 Mode 4 工具（Aurignacian Mode 4 Tool）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--aurignacian-mode4-tool.md"
+ },
+ {
+  "id": "work--book-of-the-dead",
+  "type": "work",
+  "title": "《死亡之书》（Book of the Dead）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--book-of-the-dead.md"
+ },
+ {
+  "id": "work--bronze-square-ding",
+  "type": "work",
+  "title": "青铜方鼎（Bronze Square Ding）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--bronze-square-ding.md"
+ },
+ {
+  "id": "work--clay-cart-model",
+  "type": "work",
+  "title": "黏土牛车模型（Clay Cart Model）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--clay-cart-model.md"
+ },
+ {
+  "id": "work--harvester-vase",
+  "type": "work",
+  "title": "丰收者陶罐（Harvester Vase）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--harvester-vase.md"
+ },
+ {
+  "id": "work--hetepheres-furniture",
+  "type": "work",
+  "title": "赫特弗瑞丝家具（Hetepheres Furniture）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--hetepheres-furniture.md"
+ },
+ {
+  "id": "work--holmgaard-bow",
+  "type": "work",
+  "title": "候姆皋弓（Holmgaard Bow）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--holmgaard-bow.md"
+ },
+ {
+  "id": "work--indus-seal",
+  "type": "work",
+  "title": "印度河流域印模（Indus Seal）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--indus-seal.md"
+ },
+ {
+  "id": "work--isleham-hoard",
+  "type": "work",
+  "title": "埃斯勒姆宝库（Isleham Hoard）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--isleham-hoard.md"
+ },
+ {
+  "id": "work--jomon-pottery-vessel",
+  "type": "work",
+  "title": "绳文陶制炊具（Jōmon Pottery Cooking Vessel）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--jomon-pottery-vessel.md"
+ },
+ {
+  "id": "work--langdale-greenstone-axe",
+  "type": "work",
+  "title": "兰代尔绿岩斧（Langdale Greenstone Axe）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--langdale-greenstone-axe.md"
+ },
+ {
+  "id": "work--lascaux-cave-paintings",
+  "type": "work",
+  "title": "拉斯科洞穴壁画（Lascaux Cave Paintings）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--lascaux-cave-paintings.md"
+ },
+ {
+  "id": "work--lydian-coin",
+  "type": "work",
+  "title": "吕底亚金币（Lydian Coin）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--lydian-coin.md"
+ },
+ {
+  "id": "work--melka-kunture-chopper",
+  "type": "work",
+  "title": "玛卡龚杜雷砍斫器（Melka Kunrure Chopper）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--melka-kunture-chopper.md"
+ },
+ {
+  "id": "work--mycenae-dagger",
+  "type": "work",
+  "title": "迈锡尼匕首（Mycenaean Dagger）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--mycenae-dagger.md"
+ },
+ {
+  "id": "work--oracle-bone",
+  "type": "work",
+  "title": "甲骨（Oracle Bone）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--oracle-bone.md"
+ },
+ {
+  "id": "work--sumerian-akkadian-inscription",
+  "type": "work",
+  "title": "苏美尔-阿卡德双语楔形铭文（Sumerian-Akkadian Inscription）",
+  "thin": true,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--sumerian-akkadian-inscription.md"
+ },
+ {
+  "id": "work--sumerian-cylinder-seal",
+  "type": "work",
+  "title": "苏美尔圆柱印章（Sumerian Cylinder Seal）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--sumerian-cylinder-seal.md"
+ },
+ {
+  "id": "work--tassili-rock-art",
+  "type": "work",
+  "title": "阿杰尔高原岩画（Tassili n'Ajjer Rock Art）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--tassili-rock-art.md"
+ },
+ {
+  "id": "work--tutankhamen-folding-chair",
+  "type": "work",
+  "title": "图坦卡蒙折叠椅（Tutankhamen's Folding Chair）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--tutankhamen-folding-chair.md"
+ },
+ {
+  "id": "work--tutankhamen-throne",
+  "type": "work",
+  "title": "图坦卡蒙王座（Tutankhamen's Throne）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--tutankhamen-throne.md"
+ },
+ {
+  "id": "work--ubaid-bowl",
+  "type": "work",
+  "title": "奥贝德碗（Ubaid Bowl）",
+  "thin": false,
+  "path": "D:/知识库/My-Agent/03-knowledge/units/works/work--ubaid-bowl.md"
+ }
+]

@@ -1,0 +1,5 @@
+# 证据：哈塞尔出版社
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--hassell-press-001 | units/institutions/institution--hassell-press | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L503 | 与杂志出版商对封面艺术的重视相比，图书出版业并不那么引人注目。出版商们如悉尼的安格斯和罗伯逊（Angus and Robertson）、墨尔本的霍索恩出版社（Hawthorn Press）、阿德莱德的哈塞尔出版社（Hassell Press）都委托艺术家们进行书籍封面设计，却没有哪个是鹤立鸡群的。澳大利亚在两次世纪大战期间还出现了一次小型的私人出版社运动。格林出版社由皮尔斯·格林（Perce Green）于1920年左右创办，当时他正在史密斯和朱利叶斯工作室的排印部门工作。格林出版社的所有权归工作室，悉尼·乌尔·史密斯用它来印刷自己的版画目录和澳大利亚限量版发行协会（Australian Limited Editions Society）的书，他也是协会中的活跃成员。其他的私人出版社包括由悉尼艺术家、艺术商人和画廊总监约翰·布拉肯（John Brackenreg, 1905—1986）成立的传奇出版社（Legend Press）以及艺术家诺曼·林赛和其他一些人在1923年左右创办的范芙洛利克出版社（Fanfrolico Press）。范芙洛利克出版社出版了许多美观的限量版书籍，大部分由林赛绘制插图，他还参与了扉页、首字母和封面的设计。厄休拉·普朗斯特（Ursula Prunster）将这些书比作《黄皮书》（The Yellow Book）、《萨沃伊》（The Savoy）以及其他的由奥布里·比尔兹利（Aubrey Beardsley）绘制插图的世纪末英国出版物。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

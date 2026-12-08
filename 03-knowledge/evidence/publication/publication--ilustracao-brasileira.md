@@ -1,0 +1,5 @@
+# 证据：《巴西画刊》（Ilustracão Brasileira，1876—1878）
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--ilustracao-brasileira-001 | units/publications/publication--ilustracao-brasileira | 描述与知识主体 | 2015-margolin-world-design-history | full-ch15.md L232 | 继《图画周刊》之后，弗洛伊斯又启动了其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracão Brasileira），以及他在1881年创办的《新图画周刊》（Nova Semana Ilustrada）。这些刊物的主要竞争者是漫画家、记者和编辑安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的《图画评论》（Revista Ilustrada）。阿格斯蒂尼生于意大利，孩提时来到巴西。他早期在圣保罗的各种杂志上发表过漫画，如Diabo Coxo和Cabrião。移居里约热内卢后，他与一些刊物有过合作，如《丑角》（Arlequim）、O Figaro、O Mosquito以及《里约生活》（Vida Fluminense）。在最后这份刊物上，他发表了一则带有系列形象的故事——As Aventuras de Nhô Quim，这是同名连环画的早期版本。这个故事表现了城乡文化的差别，带有政治评论，由于采取图说的形式，许多不识字的人也能看得懂。《图画评论》一共发行了20年，而阿格斯蒂尼一直是它的编辑。在这本杂志中，他不仅发表了讽刺画，还发表过成系列的绘画作品，尤其是As Aventuras de Zê Caipora。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

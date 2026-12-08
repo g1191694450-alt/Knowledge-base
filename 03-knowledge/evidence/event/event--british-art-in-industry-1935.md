@@ -1,0 +1,5 @@
+# 证据：1935年“工业中的英国艺术”展
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-event--british-art-in-industry-1935-001 | units/events/event--british-art-in-industry-1935 | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L85 | 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。这次展览的焦点是室内艺术，展览也划分成好几个优秀设计对象的区域，以及一个由不同领域的建筑师和设计师的设计集合。这些成果创作者，包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者的作品，奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具。科茨的“最低限度平面”设计原则是为了迎合高层次消费者的一个版本——20世纪20年代他在新法兰克福（Neue Frankfurt）和德国其他房屋项目中所提倡的简单平面形式。大量的展览彰显着工业设计协会关于优秀现代设计的哲学理念，至少在一定意义上是如此。不过，尽管伴随着现代设计的支持者的胜利呼声，但是也没有给予英国消费者最在意的传统与价格这两点以足够的重视，在随后的展览中，这两点也没有得到充分的强调。1935年，“工业中的英国艺术”展览在伦敦举行，这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的。批评家认为该展览展出的作品很独特，只是有的作品构思比较差。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

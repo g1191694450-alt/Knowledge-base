@@ -1,0 +1,5 @@
+# 证据：哈格夫斯制椅厂
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--hagafors-chair-factory-001 | units/institutions/institution--hagafors-chair-factory | 描述与知识主体 | 2015-margolin-world-design-history | full-ch11.md L259, L267 | 复兴风格的家具主要是从国外进口，在斯堪的纳维亚以机器制造为基础的家具大约从<br>1863 年开始首次在瑞典生产出来。被一些人认为是瑞典此类工厂中最古老的哈格夫斯制椅厂（Hagafors Chair Factory），开始以在英格兰和美国受欢迎的温莎椅为基础生产伯奇伍德纺锤背椅（birchwood spindle-back chair），但它实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂（Nässjö Chair Factory）生产的。这些椅子首先出口到挪威和丹麦，在 20 世纪中叶，奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

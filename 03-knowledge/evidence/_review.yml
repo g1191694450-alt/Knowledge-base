@@ -1,0 +1,2755 @@
+version: 1
+doc_id: 2015-margolin-world-design-history
+scope: 第 1 章 102 张卡 + 第 2 章 172 张卡
+reviewed: '2026-12-06'
+review_level: evidence-locator review (not claim-truth review)
+evidence:
+- evidence_id: evd-concept--multiregional-hypothesis-001
+  ku_id: units/concepts/concept--multiregional-hypothesis
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-concept--out-of-africa-001
+  ku_id: units/concepts/concept--out-of-africa
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-concept--three-age-system-001
+  ku_id: units/concepts/concept--three-age-system
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--acheulean-001
+  ku_id: units/cultures/culture--acheulean
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--aurignacian-001
+  ku_id: units/cultures/culture--aurignacian
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--cave-painting-001
+  ku_id: units/cultures/culture--cave-painting
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--jomon-culture-001
+  ku_id: units/cultures/culture--jomon-culture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--mousterian-001
+  ku_id: units/cultures/culture--mousterian
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--oldowan-001
+  ku_id: units/cultures/culture--oldowan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-culture--rock-art-001
+  ku_id: units/cultures/culture--rock-art
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C2
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-event--olduvai-tool-discovery-001
+  ku_id: units/events/event--olduvai-tool-discovery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-event--out-of-africa-migration-001
+  ku_id: units/events/event--out-of-africa-migration
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-event--saint-acheul-discovery-001
+  ku_id: units/events/event--saint-acheul-discovery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-institution--british-museum-001
+  ku_id: units/institutions/institution--british-museum
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-institution--national-museum-denmark-001
+  ku_id: units/institutions/institution--national-museum-denmark
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-institution--portable-antiquities-scheme-001
+  ku_id: units/institutions/institution--portable-antiquities-scheme
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-institution--wikimedia-commons-001
+  ku_id: units/institutions/institution--wikimedia-commons
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--christian-jurgensen-thomsen-001
+  ku_id: units/persons/person--christian-jurgensen-thomsen
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--christopher-stringer-001
+  ku_id: units/persons/person--christopher-stringer
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--clive-ponting-001
+  ku_id: units/persons/person--clive-ponting
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--daniel-wilson-001
+  ku_id: units/persons/person--daniel-wilson
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--hugh-honour-001
+  ku_id: units/persons/person--hugh-honour
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--jm-roberts-001
+  ku_id: units/persons/person--jm-roberts
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--john-fleming-001
+  ku_id: units/persons/person--john-fleming
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--lewis-mumford-001
+  ku_id: units/persons/person--lewis-mumford
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--louis-leakey-001
+  ku_id: units/persons/person--louis-leakey
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--marek-kohn-001
+  ku_id: units/persons/person--marek-kohn
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C4
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--marilyn-stokstad-001
+  ku_id: units/persons/person--marilyn-stokstad
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--milford-wolpoff-001
+  ku_id: units/persons/person--milford-wolpoff
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-person--steven-mithen-001
+  ku_id: units/persons/person--steven-mithen
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C4
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--altamira-001
+  ku_id: units/places/place--altamira
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--arnhem-land-001
+  ku_id: units/places/place--arnhem-land
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--auditorium-cave-001
+  ku_id: units/places/place--auditorium-cave
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--aurignac-001
+  ku_id: units/places/place--aurignac
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--denmark-001
+  ku_id: units/places/place--denmark
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--el-castillo-001
+  ku_id: units/places/place--el-castillo
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--font-de-gaume-001
+  ku_id: units/places/place--font-de-gaume
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--hunan-001
+  ku_id: units/places/place--hunan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--japan-001
+  ku_id: units/places/place--japan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--langdale-pike-001
+  ku_id: units/places/place--langdale-pike
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--lascaux-001
+  ku_id: units/places/place--lascaux
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--melka-kunture-001
+  ku_id: units/places/place--melka-kunture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--olary-001
+  ku_id: units/places/place--olary
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--olduvai-gorge-001
+  ku_id: units/places/place--olduvai-gorge
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--pech-merle-001
+  ku_id: units/places/place--pech-merle
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--sahara-001
+  ku_id: units/places/place--sahara
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--saint-acheul-001
+  ku_id: units/places/place--saint-acheul
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--tassili-najjer-001
+  ku_id: units/places/place--tassili-najjer
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-place--vallon-pont-darc-001
+  ku_id: units/places/place--vallon-pont-darc
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--acheulean-bifacial-shaping-001
+  ku_id: units/procedures/procedure--acheulean-bifacial-shaping
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--bow-making-001
+  ku_id: units/procedures/procedure--bow-making
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--cave-painting-technique-001
+  ku_id: units/procedures/procedure--cave-painting-technique
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--ground-stone-technology-001
+  ku_id: units/procedures/procedure--ground-stone-technology
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--hafting-001
+  ku_id: units/procedures/procedure--hafting
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--levallois-technique-001
+  ku_id: units/procedures/procedure--levallois-technique
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--oldowan-flaking-001
+  ku_id: units/procedures/procedure--oldowan-flaking
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-procedure--pottery-making-001
+  ku_id: units/procedures/procedure--pottery-making
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--art-history-001
+  ku_id: units/publications/publication--art-history
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--history-of-the-world-001
+  ku_id: units/publications/publication--history-of-the-world
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--transformations-of-man-001
+  ku_id: units/publications/publication--transformations-of-man
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--visual-arts-a-history-001
+  ku_id: units/publications/publication--visual-arts-a-history
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--world-history-new-perspective-001
+  ku_id: units/publications/publication--world-history-new-perspective
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-publication--world-history-of-design-vol1-001
+  ku_id: units/publications/publication--world-history-of-design-vol1
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C3
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--adze-001
+  ku_id: units/terms/term--adze
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--biface-001
+  ku_id: units/terms/term--biface
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--chopper-001
+  ku_id: units/terms/term--chopper
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--civilization-001
+  ku_id: units/terms/term--civilization
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--composite-tool-001
+  ku_id: units/terms/term--composite-tool
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--culture-001
+  ku_id: units/terms/term--culture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--design-001
+  ku_id: units/terms/term--design
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C3
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--dugout-canoe-001
+  ku_id: units/terms/term--dugout-canoe
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--flake-001
+  ku_id: units/terms/term--flake
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--hammerstone-001
+  ku_id: units/terms/term--hammerstone
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--handaxe-001
+  ku_id: units/terms/term--handaxe
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C4
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--history-001
+  ku_id: units/terms/term--history
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--homo-erectus-001
+  ku_id: units/terms/term--homo-erectus
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--homo-habilis-001
+  ku_id: units/terms/term--homo-habilis
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--homo-sapiens-001
+  ku_id: units/terms/term--homo-sapiens
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--language-001
+  ku_id: units/terms/term--language
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--mesolithic-001
+  ku_id: units/terms/term--mesolithic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--microlith-001
+  ku_id: units/terms/term--microlith
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--neanderthal-001
+  ku_id: units/terms/term--neanderthal
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--neolithic-001
+  ku_id: units/terms/term--neolithic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--paleolithic-001
+  ku_id: units/terms/term--paleolithic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--personal-ornament-001
+  ku_id: units/terms/term--personal-ornament
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--pottery-001
+  ku_id: units/terms/term--pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--prehistoric-001
+  ku_id: units/terms/term--prehistoric
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--prehistory-001
+  ku_id: units/terms/term--prehistory
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--sickle-001
+  ku_id: units/terms/term--sickle
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--stone-age-001
+  ku_id: units/terms/term--stone-age
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--tool-001
+  ku_id: units/terms/term--tool
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--visual-representation-001
+  ku_id: units/terms/term--visual-representation
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C2
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-term--writing-system-001
+  ku_id: units/terms/term--writing-system
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C2
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--acheulean-handaxe-001
+  ku_id: units/works/work--acheulean-handaxe
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids:
+  - claim-C4
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--altamira-cave-paintings-001
+  ku_id: units/works/work--altamira-cave-paintings
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--aurignacian-mode4-tool-001
+  ku_id: units/works/work--aurignacian-mode4-tool
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--holmgaard-bow-001
+  ku_id: units/works/work--holmgaard-bow
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--jomon-pottery-vessel-001
+  ku_id: units/works/work--jomon-pottery-vessel
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--langdale-greenstone-axe-001
+  ku_id: units/works/work--langdale-greenstone-axe
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--lascaux-cave-paintings-001
+  ku_id: units/works/work--lascaux-cave-paintings
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--melka-kunture-chopper-001
+  ku_id: units/works/work--melka-kunture-chopper
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-work--tassili-rock-art-001
+  ku_id: units/works/work--tassili-rock-art
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 引文与 source_span 已由 validate_evidence.py 逐字核对；本轮不判定陈述真伪。
+- evidence_id: evd-building--great-pyramid-of-giza-001
+  ku_id: units/buildings/building--great-pyramid-of-giza
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-building--palace-of-knossos-001
+  ku_id: units/buildings/building--palace-of-knossos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-building--palace-of-phaistos-001
+  ku_id: units/buildings/building--palace-of-phaistos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-building--tomb-of-tutankhamen-001
+  ku_id: units/buildings/building--tomb-of-tutankhamen
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--aegean-001
+  ku_id: units/civilizations/civilization--aegean
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--egypt-001
+  ku_id: units/civilizations/civilization--egypt
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--indus-valley-001
+  ku_id: units/civilizations/civilization--indus-valley
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--minoan-001
+  ku_id: units/civilizations/civilization--minoan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--mycenaean-001
+  ku_id: units/civilizations/civilization--mycenaean
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-civilization--sumer-001
+  ku_id: units/civilizations/civilization--sumer
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-concept--afterlife-001
+  ku_id: units/concepts/concept--afterlife
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-concept--confucianism-001
+  ku_id: units/concepts/concept--confucianism
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-concept--daoism-001
+  ku_id: units/concepts/concept--daoism
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-concept--legalism-001
+  ku_id: units/concepts/concept--legalism
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-concept--market-economy-001
+  ku_id: units/concepts/concept--market-economy
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--banpo-001
+  ku_id: units/cultures/culture--banpo
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--cishan-001
+  ku_id: units/cultures/culture--cishan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--cycladic-001
+  ku_id: units/cultures/culture--cycladic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--dawenkou-001
+  ku_id: units/cultures/culture--dawenkou
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--erligang-001
+  ku_id: units/cultures/culture--erligang
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--erlitou-001
+  ku_id: units/cultures/culture--erlitou
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--harappan-001
+  ku_id: units/cultures/culture--harappan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--longshan-001
+  ku_id: units/cultures/culture--longshan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--olmec-001
+  ku_id: units/cultures/culture--olmec
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--peiligang-001
+  ku_id: units/cultures/culture--peiligang
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--phoenicians-001
+  ku_id: units/cultures/culture--phoenicians
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--ubaid-001
+  ku_id: units/cultures/culture--ubaid
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--urnfield-001
+  ku_id: units/cultures/culture--urnfield
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--uruk-001
+  ku_id: units/cultures/culture--uruk
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-culture--yangshao-001
+  ku_id: units/cultures/culture--yangshao
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-event--bantu-migration-001
+  ku_id: units/events/event--bantu-migration
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-event--battle-of-kadesh-001
+  ku_id: units/events/event--battle-of-kadesh
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-event--qin-script-unification-001
+  ku_id: units/events/event--qin-script-unification
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--ahiram-001
+  ku_id: units/persons/person--ahiram
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--cheops-001
+  ku_id: units/persons/person--cheops
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--croesus-001
+  ku_id: units/persons/person--croesus
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--cyrus-the-great-001
+  ku_id: units/persons/person--cyrus-the-great
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--darius-i-001
+  ku_id: units/persons/person--darius-i
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--hetepheres-001
+  ku_id: units/persons/person--hetepheres
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--minos-001
+  ku_id: units/persons/person--minos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--sarah-allan-001
+  ku_id: units/persons/person--sarah-allan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-person--tutankhamen-001
+  ku_id: units/persons/person--tutankhamen
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--aegean-001
+  ku_id: units/places/place--aegean
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--britain-001
+  ku_id: units/places/place--britain
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--byblos-001
+  ku_id: units/places/place--byblos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--chanhu-daro-001
+  ku_id: units/places/place--chanhu-daro
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--cornwall-001
+  ku_id: units/places/place--cornwall
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--crete-001
+  ku_id: units/places/place--crete
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--cyclades-001
+  ku_id: units/places/place--cyclades
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--fertile-crescent-001
+  ku_id: units/places/place--fertile-crescent
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--giza-001
+  ku_id: units/places/place--giza
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--harappa-001
+  ku_id: units/places/place--harappa
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--indus-river-001
+  ku_id: units/places/place--indus-river
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--jiangzhai-001
+  ku_id: units/places/place--jiangzhai
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--kamares-cave-001
+  ku_id: units/places/place--kamares-cave
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--knossos-001
+  ku_id: units/places/place--knossos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--mesopotamia-001
+  ku_id: units/places/place--mesopotamia
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--mohenjo-daro-001
+  ku_id: units/places/place--mohenjo-daro
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--niger-001
+  ku_id: units/places/place--niger
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--nile-001
+  ku_id: units/places/place--nile
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--north-wales-001
+  ku_id: units/places/place--north-wales
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--phaistos-001
+  ku_id: units/places/place--phaistos
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--scandinavia-001
+  ku_id: units/places/place--scandinavia
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--sidon-001
+  ku_id: units/places/place--sidon
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--tyre-001
+  ku_id: units/places/place--tyre
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--xian-001
+  ku_id: units/places/place--xian
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-place--yellow-river-001
+  ku_id: units/places/place--yellow-river
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--assyria-001
+  ku_id: units/political-entities/political-entity--assyria
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--carthage-001
+  ku_id: units/political-entities/political-entity--carthage
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--hittites-001
+  ku_id: units/political-entities/political-entity--hittites
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--lydia-001
+  ku_id: units/political-entities/political-entity--lydia
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--persia-001
+  ku_id: units/political-entities/political-entity--persia
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--qin-001
+  ku_id: units/political-entities/political-entity--qin
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--shang-001
+  ku_id: units/political-entities/political-entity--shang
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--xia-001
+  ku_id: units/political-entities/political-entity--xia
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-political-entity--zhou-001
+  ku_id: units/political-entities/political-entity--zhou
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--coil-building-001
+  ku_id: units/procedures/procedure--coil-building
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--iron-smithing-001
+  ku_id: units/procedures/procedure--iron-smithing
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--oracle-bone-divination-001
+  ku_id: units/procedures/procedure--oracle-bone-divination
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--piece-mold-casting-001
+  ku_id: units/procedures/procedure--piece-mold-casting
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--sericulture-001
+  ku_id: units/procedures/procedure--sericulture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-procedure--shipbuilding-001
+  ku_id: units/procedures/procedure--shipbuilding
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--a-short-history-of-africa-001
+  ku_id: units/publications/publication--a-short-history-of-africa
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--allan-erlitou-001
+  ku_id: units/publications/publication--allan-erlitou
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--alpern-iron-in-sub-saharan-africa-001
+  ku_id: units/publications/publication--alpern-iron-in-sub-saharan-africa
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--barbieri-low-wheeled-vehicles-001
+  ku_id: units/publications/publication--barbieri-low-wheeled-vehicles
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--beale-bevelled-rim-bowls-001
+  ku_id: units/publications/publication--beale-bevelled-rim-bowls
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--chinese-arts-and-crafts-001
+  ku_id: units/publications/publication--chinese-arts-and-crafts
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--furniture-a-concise-history-001
+  ku_id: units/publications/publication--furniture-a-concise-history
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--kaogong-ji-001
+  ku_id: units/publications/publication--kaogong-ji
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--stig-sorensen-scandinavia-bronze-001
+  ku_id: units/publications/publication--stig-sorensen-scandinavia-bronze
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-publication--technology-in-the-ancient-world-001
+  ku_id: units/publications/publication--technology-in-the-ancient-world
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--artisan-001
+  ku_id: units/terms/term--artisan
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bamboo-slip-001
+  ku_id: units/terms/term--bamboo-slip
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bireme-001
+  ku_id: units/terms/term--bireme
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--black-pottery-001
+  ku_id: units/terms/term--black-pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bronze-age-001
+  ku_id: units/terms/term--bronze-age
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bronze-inscription-001
+  ku_id: units/terms/term--bronze-inscription
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bronze-001
+  ku_id: units/terms/term--bronze
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--brush-001
+  ku_id: units/terms/term--brush
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bullock-cart-001
+  ku_id: units/terms/term--bullock-cart
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--bureaucracy-001
+  ku_id: units/terms/term--bureaucracy
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--chariot-001
+  ku_id: units/terms/term--chariot
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--chopsticks-001
+  ku_id: units/terms/term--chopsticks
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--city-state-001
+  ku_id: units/terms/term--city-state
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--clay-tablet-001
+  ku_id: units/terms/term--clay-tablet
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--coin-001
+  ku_id: units/terms/term--coin
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--cretan-script-001
+  ku_id: units/terms/term--cretan-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--cuneiform-001
+  ku_id: units/terms/term--cuneiform
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--cylinder-seal-001
+  ku_id: units/terms/term--cylinder-seal
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--demotic-001
+  ku_id: units/terms/term--demotic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--ding-001
+  ku_id: units/terms/term--ding
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--early-dynastic-period-001
+  ku_id: units/terms/term--early-dynastic-period
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--folding-chair-001
+  ku_id: units/terms/term--folding-chair
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--furniture-001
+  ku_id: units/terms/term--furniture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--glazed-pottery-001
+  ku_id: units/terms/term--glazed-pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--gui-001
+  ku_id: units/terms/term--gui
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--headrest-001
+  ku_id: units/terms/term--headrest
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--hieratic-001
+  ku_id: units/terms/term--hieratic
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--hieroglyphs-001
+  ku_id: units/terms/term--hieroglyphs
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--indus-script-001
+  ku_id: units/terms/term--indus-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--iron-age-001
+  ku_id: units/terms/term--iron-age
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--iron-001
+  ku_id: units/terms/term--iron
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--kamares-ware-001
+  ku_id: units/terms/term--kamares-ware
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--lacquerware-001
+  ku_id: units/terms/term--lacquerware
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--large-seal-script-001
+  ku_id: units/terms/term--large-seal-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--linear-a-001
+  ku_id: units/terms/term--linear-a
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--linear-b-001
+  ku_id: units/terms/term--linear-b
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--logographic-script-001
+  ku_id: units/terms/term--logographic-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--long-count-001
+  ku_id: units/terms/term--long-count
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--middle-kingdom-001
+  ku_id: units/terms/term--middle-kingdom
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--new-kingdom-001
+  ku_id: units/terms/term--new-kingdom
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--obelisk-001
+  ku_id: units/terms/term--obelisk
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--old-kingdom-001
+  ku_id: units/terms/term--old-kingdom
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--oracle-bone-script-001
+  ku_id: units/terms/term--oracle-bone-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--painted-pottery-001
+  ku_id: units/terms/term--painted-pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--papyrus-001
+  ku_id: units/terms/term--papyrus
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--pharaoh-001
+  ku_id: units/terms/term--pharaoh
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--phoenician-alphabet-001
+  ku_id: units/terms/term--phoenician-alphabet
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--plow-001
+  ku_id: units/terms/term--plow
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--potter-wheel-001
+  ku_id: units/terms/term--potter-wheel
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--proto-bantu-001
+  ku_id: units/terms/term--proto-bantu
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--pyramid-001
+  ku_id: units/terms/term--pyramid
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--red-pottery-001
+  ku_id: units/terms/term--red-pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--regular-script-001
+  ku_id: units/terms/term--regular-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--scroll-001
+  ku_id: units/terms/term--scroll
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--shipwright-001
+  ku_id: units/terms/term--shipwright
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--silk-001
+  ku_id: units/terms/term--silk
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--small-seal-script-001
+  ku_id: units/terms/term--small-seal-script
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--stamp-seal-001
+  ku_id: units/terms/term--stamp-seal
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--trireme-001
+  ku_id: units/terms/term--trireme
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--tyrian-purple-001
+  ku_id: units/terms/term--tyrian-purple
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--warring-states-period-001
+  ku_id: units/terms/term--warring-states-period
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--wheel-001
+  ku_id: units/terms/term--wheel
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-term--white-pottery-001
+  ku_id: units/terms/term--white-pottery
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--ahiram-sarcophagus-001
+  ku_id: units/works/work--ahiram-sarcophagus
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--athenian-trireme-relief-001
+  ku_id: units/works/work--athenian-trireme-relief
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--book-of-the-dead-001
+  ku_id: units/works/work--book-of-the-dead
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--bronze-square-ding-001
+  ku_id: units/works/work--bronze-square-ding
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--clay-cart-model-001
+  ku_id: units/works/work--clay-cart-model
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--harvester-vase-001
+  ku_id: units/works/work--harvester-vase
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--hetepheres-furniture-001
+  ku_id: units/works/work--hetepheres-furniture
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--indus-seal-001
+  ku_id: units/works/work--indus-seal
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--isleham-hoard-001
+  ku_id: units/works/work--isleham-hoard
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--lydian-coin-001
+  ku_id: units/works/work--lydian-coin
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--mycenae-dagger-001
+  ku_id: units/works/work--mycenae-dagger
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--oracle-bone-001
+  ku_id: units/works/work--oracle-bone
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--sumerian-akkadian-inscription-001
+  ku_id: units/works/work--sumerian-akkadian-inscription
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--sumerian-cylinder-seal-001
+  ku_id: units/works/work--sumerian-cylinder-seal
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--tutankhamen-folding-chair-001
+  ku_id: units/works/work--tutankhamen-folding-chair
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--tutankhamen-throne-001
+  ku_id: units/works/work--tutankhamen-throne
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。
+- evidence_id: evd-work--ubaid-bowl-001
+  ku_id: units/works/work--ubaid-bowl
+  fields:
+  - 描述
+  - 知识主体
+  - 来源语境
+  claim_ids: []
+  stance: records
+  support_review: source_span_verified
+  note: 第 2 章第一遍写回；引文与 source_span 已核对，语义待 enrich。

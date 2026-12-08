@@ -1,0 +1,5 @@
+# 证据：何塞普·斯布特
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--jose-spert-001 | units/persons/person--jose-spert | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L310 | 虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

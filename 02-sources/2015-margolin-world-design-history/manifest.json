@@ -1,0 +1,497 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "title": "World History of Design, Vol. 1 (Chinese translation)",
+  "citation": "Victor Margolin, World History of Design, Vol. 1, 2015 (Chinese translation).",
+  "language": [
+    "zh",
+    "en"
+  ],
+  "source_type": "book",
+  "version": "2015",
+  "registered": "2026-12-06",
+  "status": "registered",
+  "original_location": "D:/文献仓库/世界设计史/MinerU解析结果/",
+  "normalization": "MinerU full.md copied verbatim; no rewrite",
+  "chapters": [
+    {
+      "chapter_id": "ch01",
+      "title": "第1章 史前时代",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, 2015, ch. 1 'Prehistoric Times' (Chinese translation).",
+      "full_md": "full.md",
+      "original": "original/2015-margolin-world-design-history_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch02",
+      "title": "第2章 早期文明",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).",
+      "full_md": "full-ch02.md",
+      "original": "original/2015-margolin-world-design-history_ch02_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch03",
+      "title": "第3章 古典时期和早期拜占庭",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 3 (Chinese translation).",
+      "full_md": "full-ch03.md",
+      "original": "original/2015-margolin-world-design-history_ch03_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch04",
+      "title": "第4章 中世纪欧洲和伊斯兰世界",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 4 (Chinese translation).",
+      "full_md": "full-ch04.md",
+      "original": "original/2015-margolin-world-design-history_ch04_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch05",
+      "title": "第5章亚洲、非洲和美洲",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 5 (Chinese translation).",
+      "full_md": "full-ch05.md",
+      "original": "original/2015-margolin-world-design-history_ch05_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch06",
+      "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 6 (Chinese translation).",
+      "full_md": "full-ch06.md",
+      "original": "original/2015-margolin-world-design-history_ch06_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch07",
+      "title": "第7章文化的交汇",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 7 (Chinese translation).",
+      "full_md": "full-ch07.md",
+      "original": "original/2015-margolin-world-design-history_ch07_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch08",
+      "title": "第8章 欧洲与美国的工业革命",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 8 (Chinese translation).",
+      "full_md": "full-ch08.md",
+      "original": "original/2015-margolin-world-design-history_ch08_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch09",
+      "title": "第9章 博览会时代：英国（1830—1900）",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, 2015, ch. 9 'The Age of Exhibitions: Great Britain' (Chinese translation).",
+      "full_md": "full-ch09.md",
+      "original": "original/2015-margolin-world-design-history_ch09_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch10",
+      "title": "第10章 手工艺理想与艺术运动：英国及其他地区（1861—1915）",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, 2015, ch. 10 'The Craft Ideal and the Art Movements: Britain and Elsewhere' (Chinese translation).",
+      "full_md": "full-ch10.md",
+      "original": "original/2015-margolin-world-design-history_ch10_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch11",
+      "title": "第11章 博览会时代：英国之外的欧洲",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 11 (Chinese translation).",
+      "full_md": "full-ch11.md",
+      "original": "original/2015-margolin-world-design-history_ch11_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch12",
+      "title": "第12章 新艺术和装饰的冲动（1890—1914）",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, 2015, ch. 12 'Art Nouveau and the Decorative Impulse' (Chinese translation).",
+      "full_md": "full-ch12.md",
+      "original": "original/2015-margolin-world-design-history_ch12_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch13",
+      "title": "第13章美国",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 13 (Chinese translation).",
+      "full_md": "full-ch13.md",
+      "original": "original/2015-margolin-world-design-history_ch13_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch14",
+      "title": "第14章 加拿大、澳大利亚和新西兰",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 14 (Chinese translation).",
+      "full_md": "full-ch14.md",
+      "original": "original/2015-margolin-world-design-history_ch14_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch15",
+      "title": "第15章其他各个地区的初步工业化",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 15 (Chinese translation).",
+      "full_md": "full-ch15.md",
+      "original": "original/2015-margolin-world-design-history_ch15_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch16",
+      "title": "第16章亚非地区及前工业化国家",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 16 (Chinese translation).",
+      "full_md": "full-ch16.md",
+      "original": "original/2015-margolin-world-design-history_ch16_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch17",
+      "title": "第17章 欧美现代设计",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 17 (Chinese translation).",
+      "full_md": "full-ch17.md",
+      "original": "original/2015-margolin-world-design-history_ch17_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch18",
+      "title": "第18章 先锋派的艺术与文学",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 18 (Chinese translation).",
+      "full_md": "full-ch18.md",
+      "original": "original/2015-margolin-world-design-history_ch18_origin.pdf",
+      "status": "registered"
+    },
+    {
+      "chapter_id": "ch19",
+      "title": "第19章第一次世界大战",
+      "citation": "Victor Margolin, World History of Design, Vol. 1, ch. 19 (Chinese translation).",
+      "full_md": "full-ch19.md",
+      "original": "original/2015-margolin-world-design-history_ch19_origin.pdf",
+      "status": "registered"
+    }
+  ],
+  "assets": [
+    {
+      "path": "extracted/ch01/807ada76-0bba-4ef3-ba0d-ef9b3f9d4213_content_list.json",
+      "bytes": 41309,
+      "sha256": "b10603794902f745554e2888dabbcae9582392c58bc63eef0eb18a369cb8f8df"
+    },
+    {
+      "path": "extracted/ch01/807ada76-0bba-4ef3-ba0d-ef9b3f9d4213_content_list_v2.json",
+      "bytes": 59609,
+      "sha256": "85a69be3e6de5abd0e1e3d2f2b63ede9b44f4362d99a050923dff3b6fea36751"
+    },
+    {
+      "path": "extracted/ch01/807ada76-0bba-4ef3-ba0d-ef9b3f9d4213_model.json",
+      "bytes": 139399,
+      "sha256": "5cc6a497b7d4d56e46a940df3320f8eee12d2ef3c77895659692d0e1fa75979a"
+    },
+    {
+      "path": "extracted/ch01/layout.json",
+      "bytes": 252884,
+      "sha256": "b97db0459145d9f3db144d50e9b0f00e79d5e5c7a57019adbc2614a77156877d"
+    },
+    {
+      "path": "extracted/ch02/53e96a71-8d7c-42dd-bf6e-ac2900135888_content_list.json",
+      "bytes": 92790,
+      "sha256": "fde9c19133d8550d03b07352e8da417726406c211afef23ac77167c4a001b87f"
+    },
+    {
+      "path": "extracted/ch02/53e96a71-8d7c-42dd-bf6e-ac2900135888_content_list_v2.json",
+      "bytes": 136390,
+      "sha256": "1cb66e08b49a3f9b84e253ed0e347cb5d197cd6b011b918d31f4a85bcffde57a"
+    },
+    {
+      "path": "extracted/ch02/53e96a71-8d7c-42dd-bf6e-ac2900135888_model.json",
+      "bytes": 311869,
+      "sha256": "103950cf7c64392fa8d7f021fe403bc4c51bbbb1eda1f921b0efe874384509b3"
+    },
+    {
+      "path": "extracted/ch02/layout.json",
+      "bytes": 581011,
+      "sha256": "d10c0ccb80c6bd1b79f87426021f37895ded73a2866ddbeaeaf12c81132f9e3f"
+    },
+    {
+      "path": "full-ch02.md",
+      "bytes": 54589,
+      "sha256": "c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22"
+    },
+    {
+      "path": "full.md",
+      "bytes": 24528,
+      "sha256": "ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923"
+    },
+    {
+      "path": "images/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "bytes": 169052,
+      "sha256": "13b391b64c770a66ab5b0c47a8603ae6061d949231f9513ae17c5e895a2037fd"
+    },
+    {
+      "path": "images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "bytes": 154472,
+      "sha256": "87600899926dabfc024bb115e41183937d024a05d0e4f6e4437676de18279202"
+    },
+    {
+      "path": "images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "bytes": 61350,
+      "sha256": "2e8c8bf86605558d8ada992d60a761ac5e3229473c9f46000f78022fa329b5d8"
+    },
+    {
+      "path": "images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "bytes": 259423,
+      "sha256": "081b5a5fb39259e3a0c1b0de04d32735feecadd60d7325e83cdd1332294dccd7"
+    },
+    {
+      "path": "images/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "bytes": 44350,
+      "sha256": "0acb36b887761fd37ef07de376d4c2292107857f94340504cc2b49ce3e7dcafe"
+    },
+    {
+      "path": "images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "bytes": 148598,
+      "sha256": "6065452812893c8bcaf7976c53fa6daa7667e62476333ddb737428a74bfaf6e8"
+    },
+    {
+      "path": "images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "bytes": 50715,
+      "sha256": "ae3a60a0fe2cecb6defa0cc7651f26d9915099a4754f57dd66c44a69dfbd4818"
+    },
+    {
+      "path": "images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "bytes": 30035,
+      "sha256": "1f5ce8c8318d714d2ba5dd54bd52d0d704afeab19457268dadbaa35e4dde8419"
+    },
+    {
+      "path": "images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "bytes": 129524,
+      "sha256": "a51cfe6bacba515892dd115185e089290bde58640274b25ae8c27f7f5fba1808"
+    },
+    {
+      "path": "images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "bytes": 99999,
+      "sha256": "45f9c912d139fa3988d3910ec0e62fc88b082a3b31043a7137e63228e7d92031"
+    },
+    {
+      "path": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "bytes": 115621,
+      "sha256": "91320f1fdf8765a5c2efdab849ddcf5e510eece694708670ff16d9605e1cd802"
+    },
+    {
+      "path": "images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "bytes": 65607,
+      "sha256": "f7974932fea188e0502edbb5f0a0340c706ebc52f99e83fc8f14883b4b4148c2"
+    },
+    {
+      "path": "images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "bytes": 334178,
+      "sha256": "93d207565b22ca13bd7ed873ffdcdf2cc087ef9c14380642adad8ff4f236f4e7"
+    },
+    {
+      "path": "images/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "bytes": 68920,
+      "sha256": "f63cad0f4f7ddf1889b5d3215559fb7c0a08227faf321bddd71d003d3da327df"
+    },
+    {
+      "path": "images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "bytes": 59057,
+      "sha256": "5aab878b1a6e57e024afa3104616d50597c7b66478d62ab0f52d0b57443b2755"
+    },
+    {
+      "path": "images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "bytes": 62909,
+      "sha256": "92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201"
+    },
+    {
+      "path": "images/eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg",
+      "bytes": 38846,
+      "sha256": "66a5b2d732806a4573e81e9b3904d1806fdc188c4515aeec90e838548ca13bae"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch02_origin.pdf",
+      "bytes": 4681297,
+      "sha256": "0b99b56874dcef8130197951d081f14c289e47a045ca778bc6670b019c0c5016"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_origin.pdf",
+      "bytes": 1480610,
+      "sha256": "02b53b7ded0b59f4cc9e88dc982ccde0d01269f20cc95cd863be68049d58efe0"
+    },
+    {
+      "path": "full-ch09.md",
+      "bytes": 72776,
+      "sha256": "0ae55097eb883a970721d19ec6e00a88e1fda3cc005d278019bf936f4c5f9b5e"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch09_origin.pdf",
+      "bytes": 4197116,
+      "sha256": "2fa60700cffaf3c66b813d4e3f02561b46821916ceaa8b87534c8dbf3cbc10a6"
+    },
+    {
+      "path": "full-ch10.md",
+      "bytes": 100874,
+      "sha256": "61b914fbc47ded4ea076c1dcd84cc4e36e6c9eac454d4c03f7d6e892f3262ad0"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch10_origin.pdf",
+      "bytes": 5473063,
+      "sha256": "3ce7f160676aa56b42aab4a6752673f1ebcf4265d2cc6adabe62a8891c00c05f"
+    },
+    {
+      "path": "full-ch12.md",
+      "bytes": 156807,
+      "sha256": "d04764e961536fdb81f593f1e82fbb412f185442cd059c684210be80faef88e6"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch12_origin.pdf",
+      "bytes": 11629527,
+      "sha256": "48643d08b9bf65e724dfd8fe8a5f9c563c74cccd02bae23da56e0ddf0ecfe3ed"
+    },
+    {
+      "path": "full-ch17.md",
+      "bytes": 176996,
+      "sha256": "3480e2b8935627e5b9daab29735beafb6fd44c5b9ca0949ea611ed124e0231f1"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch17_origin.pdf",
+      "bytes": 10266573,
+      "sha256": "c9595172e95318af5f21d574aad42df8795dd62e5f203045e7a0033bd906b84b"
+    },
+    {
+      "path": "full-ch11.md",
+      "bytes": 96243,
+      "sha256": "7c3cab9910f8ad2bd6416172aafabfd1d944ef91b178de84c264d9ea958f086f"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch11_origin.pdf",
+      "bytes": 6779930,
+      "sha256": "2d396225b57521029f549002076e873683bcb6638286df164ff4ff35bcbb2450"
+    },
+    {
+      "path": "full-ch03.md",
+      "bytes": 34249,
+      "sha256": "cfa5c86df79fbfdd5733e458f63e993a7bffccde1513228eeb2671e0409916f2"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch03_origin.pdf",
+      "bytes": 3266171,
+      "sha256": "707aaec8e90110b5a0fa70c6304250ed7b753cbc9ca89f63defc2ee529c97b2a"
+    },
+    {
+      "path": "full-ch04.md",
+      "bytes": 53606,
+      "sha256": "8ef28db0c031ee1e1e53e7936fd5dd2f0e4db8ee2812e4209f63b534c3458292"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch04_origin.pdf",
+      "bytes": 4550193,
+      "sha256": "1c9c36fb5260c2bf87504cfacbabb6dff0a9f74735a776e79356dfaecfe91abe"
+    },
+    {
+      "path": "full-ch05.md",
+      "bytes": 47309,
+      "sha256": "54b0bf8830069ba5e57bbf1969081111cb39971e3f2c7d0b32eb6860bad7ff54"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch05_origin.pdf",
+      "bytes": 5082791,
+      "sha256": "d78f5c748ada3fa5cc1bb72a22149f79f5b5501d408baa321fa7514c9cd33677"
+    },
+    {
+      "path": "full-ch06.md",
+      "bytes": 131605,
+      "sha256": "a31883e31f9a1f22758529e777a09fe513b6c5200a20c0a661adc5b638c611c2"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch06_origin.pdf",
+      "bytes": 9637869,
+      "sha256": "9791f635993efc7641a42ce0be2d0d468234f6b9ec98db81542a00eb5e8197db"
+    },
+    {
+      "path": "full-ch07.md",
+      "bytes": 82589,
+      "sha256": "15caea2a351cf9532a4e96f6839295c64aec5d554d581436ea50e11ebed4309f"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch07_origin.pdf",
+      "bytes": 5497308,
+      "sha256": "4bbeece5f71664ef182525281cda3e368af9617f2d4ac94a642b1584e427b88d"
+    },
+    {
+      "path": "full-ch08.md",
+      "bytes": 120047,
+      "sha256": "b32155bba82e4cc9adeee7a88fbe42c821fb753bc84abbf022e03e22b2cec465"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch08_origin.pdf",
+      "bytes": 7973645,
+      "sha256": "4a1339faf16bd227d75ce60e13a609e1c63a38bba4a0779bb7f9b295f202bcf7"
+    },
+    {
+      "path": "full-ch13.md",
+      "bytes": 201713,
+      "sha256": "2a534f8bb1d2ea2306f8094a7225efef43c30d898052e5a52e0f104e66e7f986"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch13_origin.pdf",
+      "bytes": 13130436,
+      "sha256": "23f9c4c8a85dfb4e03536d6220d0b95bcc507653562a78d6bfc750cdfe04778e"
+    },
+    {
+      "path": "full-ch14.md",
+      "bytes": 103749,
+      "sha256": "0daa2e3e3a2aabe0e9b9fade244d1b669a40ea757b52f6f90e5ce8d74d57fb4f"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch14_origin.pdf",
+      "bytes": 7691590,
+      "sha256": "0f3203d50e3c4da3714e506ab1198aea009d52857be39ee2732279bb38b384b2"
+    },
+    {
+      "path": "full-ch15.md",
+      "bytes": 92582,
+      "sha256": "72be847ea24f424664fbd130d462b5977ec447dd58e77f10a908d156dd7669e7"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch15_origin.pdf",
+      "bytes": 7198984,
+      "sha256": "d03bc53670cca09d2529e94cf68e6e3bf2f1627a21d83fb1de7e1bf06a767dbf"
+    },
+    {
+      "path": "full-ch16.md",
+      "bytes": 67082,
+      "sha256": "a4f55b6f67c1cbab59d2b4417fb70a49f6ad43f0b40d21f4594addcad05efde4"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch16_origin.pdf",
+      "bytes": 6201056,
+      "sha256": "7620cd492931b8d8fcc39bac57e12d6ddca28c70f4b8a8d0134cfdf06f72b724"
+    },
+    {
+      "path": "full-ch18.md",
+      "bytes": 93957,
+      "sha256": "ba18e08446474f14ddd7c7ac33dc1367f0a58c5a241693c561b079ab42aaa286"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch18_origin.pdf",
+      "bytes": 5889798,
+      "sha256": "2d29c8fc1572e5ebc90016f969f3c467054f0a23f4c3df0074a18be6a4ea44cb"
+    },
+    {
+      "path": "full-ch19.md",
+      "bytes": 25662,
+      "sha256": "3064decca23f2723dea986ef4b8d11e1c7fe1608abec6f92e91e529ed7897a4b"
+    },
+    {
+      "path": "original/2015-margolin-world-design-history_ch19_origin.pdf",
+      "bytes": 2605501,
+      "sha256": "001ce8177b869a2e9d61063374ac15523ada481660185a571a57d2dbba00ce27"
+    }
+  ],
+  "notes": [
+    "同一本书按 doc-id 登记一次；章节是不同定位记录，不构成独立第二来源。",
+    "第 1 章 102 张 KU 与 102 条证据均来自 full.md。",
+    "第 2 章使用 full-ch02.md；行号按该文件独立计。",
+    "卡片 evidence_ref.source_file 使用仓库内相对路径。",
+    "images/ 为两章合并的 MinerU 图片，供 full.md 的图片链接解析。",
+    "extracted/ch01、extracted/ch02 保存 MinerU 提取 JSON。",
+    "第 9、10、12 章使用 pypdf 从章节切分 PDF 提取文本，未做 MinerU 解析；OCR 噪声保留原样，行号按各 full-chNN.md 独立计。",
+    "第 9、10、12 章与第 1、2 章同属一本书，只新增章节定位记录，不构成独立第二来源。"
+  ],
+  "asset_count": 63
+}

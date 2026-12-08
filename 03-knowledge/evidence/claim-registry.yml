@@ -1,0 +1,148 @@
+version: 1
+updated: '2026-12-06'
+source_package: 2015-margolin-world-design-history / chapter-1
+notes: 'claim 属于断言层，不是知识元。status 不因来源数量自动升级。
+
+  tentative 表示本章提出或转述、尚未独立核验。
+
+  '
+claims:
+- id: claim-C1
+  statement: 文化发展不能按线性演化叙事；语言、艺术和技术在不同地区进展速度不同，并与交易系统和权力主张伴生。
+  type: argument
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 1 (Chinese translation).
+    source_span: full.md L31
+  scope_note: 本章的论证性主张，不是某一对象的属性。
+  verified_part: '本章明确主张文化发展不能按线性演化叙事，语言、艺术、技术在不同地区进展速度不同。'
+  missing_part: '缺跨区域考古年代学比较；库内无第二来源，未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 跨区域比较研究或考古年代学证据
+- id: claim-C2
+  statement: 洞穴壁画/岩石艺术与最早文字系统都源于群体经验的可视化，但两者之间的过渡并非必然。
+  type: hypothesis
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 1 (Chinese translation).
+    source_span: full.md L101
+  scope_note: 本章明说没有理论能确定性地建立两者联系；只能作为关联假说。
+  verified_part: '本章把洞穴壁画/岩石艺术与最早文字系统都归为群体经验的可视化。'
+  missing_part: '缺符号学或考古学证据证明两者存在过渡关系；本章亦明说无理论能确定，未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 独立的符号学或考古学证据
+- id: claim-C3
+  statement: 工具制造与设计共享目的性，因此可把工具制造视为设计的载体形式/发端。
+  type: argument
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 1 (Chinese translation).
+    source_span: full.md L7-L11, L17
+  scope_note: 本章的核心论证，不是“设计”一词的词典定义。
+  verified_part: '本章以工具制造与设计共享目的性为论据，提出工具制造是设计的载体形式。'
+  missing_part: '缺作者完整论证的核对或学界共识；库内仅本章单源，未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 作者论证被完整核对，或学界对该用法形成共识
+- id: claim-C4
+  statement: 许多手斧显示出超越使用需求的技巧、设计与对称性，可能具有象征目的，包括作为择偶展示品。
+  type: hypothesis
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 1 (Chinese translation).
+    source_span: full.md L45
+    attribution: Marek Kohn; Steven Mithen
+  scope_note: 本章转述的假说，未引科恩/米森原文。
+  verified_part: '本章转述科恩与米森关于手斧可能具有象征目的（含择偶展示）的假说。'
+  missing_part: '缺科恩、米森原文与独立考古检验；库内无原文，未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 科恩与米森原文，或独立的考古学检验
+- id: claim-C5
+  statement: 中国出现铁器的时间大约比欧洲早 2000 年。
+  type: chronological_claim
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L200
+  scope_note: 本章的 comparative 年代判断；未引独立年代学证据。
+  verified_part: '本章提出中国出现铁器约比欧洲早 2000 年。'
+  missing_part: '缺跨区域铁器年代序列的独立核对；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 跨区域铁器年代序列的独立核对
+- id: claim-C6
+  statement: 非洲冶铁是独立发展还是外部传入，学界尚无一致意见。
+  type: dispute
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L228
+  scope_note: 本章并列独立发展说与外部传入说，未裁决。
+  verified_part: '本章并列非洲冶铁独立发展说与外部传入说，未作裁决。'
+  missing_part: '缺非洲冶铁遗址年代学与工艺比较；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 非洲冶铁遗址的年代学与工艺比较
+- id: claim-C7
+  statement: 夏朝是否存在有争议；商朝是考古发现能证实存在的第一个中国朝代。
+  type: historical_claim
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L178
+  scope_note: 本章转述莎拉·艾兰等学者的立场，不是定论。
+  verified_part: '本章转述莎拉·艾兰等学者关于夏朝存疑、商朝为考古证实第一个朝代的立场。'
+  missing_part: '缺二里头与早期国家性质的独立考古论证；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 二里头与早期国家性质的独立考古论证
+- id: claim-C8
+  statement: 二里头青铜器可能使用商朝最先应用的范铸法生产。
+  type: attribution
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L182
+  scope_note: 本章用“极有可能”，是归属性判断。
+  verified_part: '本章判断二里头青铜器可能使用商朝最先应用的范铸法。'
+  missing_part: '本章用“极有可能”，属归属性判断，缺独立工艺比对；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 二里头铸范遗存的工艺分析
+- id: claim-C9
+  statement: 奥尔梅克人可能是西半球最早发明文字系统的人。
+  type: hypothesis
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L222
+  scope_note: 本章用“可能”，并以前 500 年的萨巴特克文字作对比。
+  verified_part: '本章提出奥尔梅克可能创制长历法，并以前 500 年萨巴特克文字作对比。'
+  missing_part: '本章用“可能”，缺奥尔梅克历法年代学证据；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 奥尔梅克符号系统的独立释读与年代
+- id: claim-C10
+  statement: 腓尼基人可能在公元前 50 年左右发明吹制玻璃技术。
+  type: hypothesis
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L76
+  scope_note: 本章用“一些学者认为”，归属存疑。
+  verified_part: '本章转述“一些学者认为”腓尼基人约前 50 年发明吹制玻璃。'
+  missing_part: '归属存疑，缺玻璃工艺起源的独立研究；未核。'
+  verification: 未核（库内单源）
+  do_not_promote_without: 玻璃吹制技术的早期实物与年代证据
+- id: claim-C11
+  statement: 印章图像在公众眼中与真实权力等同，形成视觉类比。
+  type: interpretation
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L52
+  scope_note: 本章的解释性判断，不是器物属性。
+  do_not_promote_without: 古代印章与权力表征的独立研究
+- id: claim-C12
+  statement: 印度河流域文明衰落可能与环境变化有关。
+  type: explanation
+  status: tentative
+  evidence:
+    citation: Victor Margolin, World History of Design, Vol. 1, 2015, ch. 2 'Early Civilizations' (Chinese translation).
+    source_span: full-ch02.md L168
+  scope_note: 本章说“普遍认为环境变化是一个因素”，未给具体机制。
+  do_not_promote_without: 印度河气候与水文考古证据

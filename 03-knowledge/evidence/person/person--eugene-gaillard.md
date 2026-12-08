@@ -1,0 +1,7 @@
+# 证据：欧仁·盖拉德（Eugène Gaillard）
+
+- ku_id：`units/persons/person--eugene-gaillard`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--eugene-gaillard-001 | units/persons/person--eugene-gaillard | 转向；著作；位置 | 2015-margolin-world-design-history | full-ch17.md L289, L311 | 法国文化中实用艺术随着自身更加的现代化，也扮演着越来越重要的角色，而这也加速了实用艺术家们成立一个独立性组织的趋势。首先，艺术家们通过艺术游行第一次阐述了一些新的名词，而这些名词也迅速地被图形设计家们所接受。其中，修拉的点描绘法，塞尚的平面图画，毕加索和布拉克的抽象派画风对传统立体几何学的冲击。马蒂斯和德兰的野兽派画风，罗伯特和索尼亚·德洛内（Sonia Delaunay）的纯抽象派画风等等都是初期迅速涌现出的杰出人物的新派画风。第二次冲击来自俄罗斯演出主办人塞尔日·代阿戈利夫（Serge Diaghilev）带来的俄罗斯芭蕾舞。1909年，他从圣彼得堡移居巴黎。俄罗斯芭蕾舞团尼斯拉夫·尼金斯基（Vaslav Nijinsky）火热的舞步，莱昂·尼古拉斯维奇（Leon Bakst）豪华的东方主义风格的布景和服饰，以及伊戈尔·斯特拉文斯基（Igor Stravinsky）不协调的曲调，这些都给法国文化与传统带来了极大的冲击。（见第12章）而第三次冲击则是由三位家具设计师弗朗西斯·乔代恩（Francis Jourdain, 1876—1958年）、欧仁·盖拉德（Eugène Gaillard）和托尼·塞勒斯海姆（Tony Selmersheim）引进的与法国传统毫无关联的现代家居风格。<br>尤金·盖拉德(Eugène Gaillard)是萨穆尔·宾(Samuel Bing)的新艺术风格工作室的一员，但后来逐渐将唯理主义应用到家具设计当中。从某种程度上来说，他是乔代恩追寻极简主义的先驱和引路人。1906年，盖拉德出版了一本名为《关于家具》（A propos du mobilier）的书，书中写道：“单一家具的价值会因为设计的特殊意义和目的而升值”，并且强调家具要“美观且实用”。然而在1903年，家具设计师皮埃尔(Pierre, 1869—1941年)和托尼·塞勒斯海姆(Tony Selmersheim)，都曾在新艺术风格工作室工作过，并且和建筑师查尔斯·普伦米特(Charles Plumet, 1861—1928年)合作推出了一个折叠床的设计理念，这种折叠床在不用的时候就可以放在衣柜里。虽然，弗朗茨·乔代恩拥护这个设计理念，然而这款被称为“囚犯的家具”却遭到市民和百货公司的拒绝。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

@@ -1,0 +1,5 @@
+# 证据：《鼓动与广告》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--agitation-and-advertising-001 | units/publications/publication--agitation-and-advertising | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L236 | 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。罗德琴科和马雅科夫斯基在此过程中扮演了重要的角色。马雅科夫斯基深知广告对于苏维埃企业来说是另一种鼓吹宣传政治的方式。在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中，他写道：“广告是对工业商业性的鼓吹。没有一种行业，特别是那些发展不够稳固的行业，可以不靠广告存活下去。广告是赢得竞争的武器。”1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构来为国营销售部门和国营企业效力。他们自称“广告的建造者”。马雅科夫斯基像他过去为罗斯塔海报工作那样继续负责文案撰写，而罗德琴科则在他几名学生的协助下负责设计和描绘海报及其他图表材料。制作出来的海报中很多都作为独特的象征摆放在商店橱窗中，其他的海报则会使用平版印刷批量生产。广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）。马雅科夫斯基和罗德琴科负责促销的商品包括香烟、糖果、饼干、橡胶、婴儿奶嘴、电灯泡、通心粉、书籍和黄油等等。此外，罗德琴科也为吉加·维尔托夫（Dziga Vertov）和塞奇·艾森斯坦（Sergei Eisenstein）的电影制作海报，还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet） | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

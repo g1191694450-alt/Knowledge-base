@@ -1,0 +1,837 @@
+# 第31章 英联邦国家：加拿大、澳大利亚和新西兰
+
+来源注册阶段（2026-12-08）：转录、图片与 PDF 原件已入库；共 41 个逐行块，覆盖 896 行，尚未进行候选决策。
+
+## 逐块核查与建卡（2026-12-08）
+
+按原文标题与 41 个历史区块逐块复核，新增 **710** 张卡、证据 710 份，新增关系 0 条。
+
+### 新增卡
+
+- 英联邦（L5），concept--commonwealth-of-nations。
+- 威斯敏斯特法令（L5），work--statute-of-westminster-1931。
+- 威尔弗里德·劳雷尔（L9），person--wilfrid-laurier。
+- 布尔战争（L11），event--anglo-boer-war-canada。
+- 亨利·布拉萨（L13），person--henri-bourassa。
+- 民族联盟（L13），institution--ligue-nationaliste。
+- 《责任》（L13），publication--le-devoir。
+- 泛加拿大精神（L13），concept--broad-canadian-spirit。
+- 义务兵役制危机（L15），concept--conscription-crisis-1917。
+- 安德鲁·马尔科姆家具公司（L23），institution--andrew-malcolm-furniture。
+- 亚当斯家具公司（L23），institution--adams-furniture-company。
+- 克内希特尔家具公司（L23），institution--knechtel-furniture-company。
+- 基尔古尔公司（L23），institution--j-w-kilgour。
+- 环球家居公司（L25），institution--globe-furniture-company。
+- 帝国藤公司（L25），institution--imperial-rattan-company。
+- 多伦多藤制公司（L25），institution--toronto-rattan-company。
+- 艺术里德家具（L25），work--art-reed-furniture。
+- 弗吉尼亚·怀特（L25），person--virginia-wright。
+- 多伦多金属工艺公司（L25），institution--metal-craft-company。
+- 辛普森百货公司（L25），institution--simpsons-department-store。
+- 标准管公司（L27），institution--standard-tube-company。
+- 加拿大悬臂椅（L27），work--canadian-cantilever-chair。
+- MR20管状钢扶手椅（L27），work--mr20-chair。
+- 麦克拉贡家具公司（L27），institution--mclagan-furniture。
+- 斯奈德家具公司（L27），institution--snyder-furniture。
+- 罗素·赖特（L27），person--russel-wright。
+- 现代枫木家具系列（L27），work--modern-maple-furniture。
+- 金工有限公司（L29），institution--metalsmiths-co。
+- 肯尼思·诺克森（L29），person--kenneth-noxon。
+- 伊顿公司（L31），institution--t-eaton-company。
+- 1925年巴黎艺术装饰博览会（L31），event--exposition-des-arts-decoratifs-1925。
+- 法国现代艺术风格（L31），concept--art-moderne。
+- 勒内·塞拉（L31），person--rene-cera。
+- 珍妮特·梅尼耶（L31），person--jeannette-meunier。
+- 巴黎艺术学院（L31），institution--ecole-des-beaux-arts。
+- 现代风格部门（L31），work--interieur-moderne。
+- 瑞典现代风格（L31），concept--swedish-modern。
+- 泰德·罗杰斯（L33），person--ted-rogers。
+- 罗杰斯无电池收音机（L33），work--rogers-batteryless-radio。
+- 罗杰斯落地收音机（L33），work--rogers-floor-radio。
+- 加拿大皇家艺术学院（L37），institution--royal-canadian-academy-of-arts。
+- 加拿大工业艺术展（L37），event--canadian-industrial-arts-exhibition。
+- 新加拿大艺术家联合会（L37），institution--federation-of-canadian-artists。
+- 《未来室内》（L43），work--nos-interieurs-de-demain。
+- 让·马利·高夫雷（L43），person--jean-marie-gauvreau。
+- 蒙特利尔技术学校（L43），institution--montreal-ecole-technique。
+- 布勒学校（L45），institution--ecole-boulle。
+- 路易斯·索诺特（L45），person--louis-sognot。
+- 莱昂·凯勒（L45），person--leon-caillet。
+- 路易斯·基歇尔·大卫（L49），person--louis-athanase-davi。
+- 家具学院（L49），institution--ecole-du-meuble。
+- 加拿大艺术和制造理事会学院（L49），institution--ecole-du-conseil-des-arts-et-manufactures。
+- 艺术与制造理事会（L49），institution--council-of-arts-and-manufactures。
+- 马塞尔·帕利苏（L51），person--marcel-parizeau。
+- 马特·史蒂文生（L51），person--mallet-stevens。
+- 阿方斯·圣雅克（L53），person--alphonse-saint-jacques。
+- 埃尔扎·苏西（L53），person--elzear-soucy。
+- 保罗-埃米尔·博尔多斯（L53），person--paul-emile-borduas。
+- 保罗·博（L57），person--paul-beau。
+- 魁北克省家居艺术学院（L61），institution--ecole-provinciale-des-arts-domestiques。
+- 家庭科学学校（L61），institution--ecoles-menageres-regionales。
+- 艾伦·麦克劳德（L61），person--ellen-mcleod。
+- 《风景》（L61），publication--paysana。
+- 弗朗索瓦·德特-迪斯（L61），person--francoise-gaudet-smet。
+- 乔治·爱德华·特伦布莱（L65），person--georges-edouard-tremblay。
+- 《魁北克工匠》（L67），work--artisans-du-quebec。
+- 省贸易部（L67），institution--ministry-of-trade-and-commerce。
+- 省工商行政管理局（L67），institution--office-provincial-de-lartisanat。
+- 约瑟夫-阿曼德·庞巴迪（L71），person--joseph-armand-bombardier。
+- 埃顿·史密斯（L75），person--eden-smith。
+- 乔治·里德（L75），person--george-a-reid。
+- 安大略省艺术学院（L75），institution--ontario-college-of-art。
+- 加拿大工艺美术协会（L75），institution--arts-and-crafts-society-of-canada。
+- 加拿大应用艺术协会（L75），institution--canadian-society-of-applied-art。
+- 赫伯特·斯宾塞·克拉克（L77），person--herbert-spencer-clark。
+- 罗斯·克拉克（L77），person--rose-clark。
+- 全艺术行会（L77），institution--guild-of-all-arts。
+- 查尔斯·罗伯特·阿什比（L77），person--charles-robert-ashbee。
+- 手工艺行会（L77），institution--guild-of-handicraft。
+- 亚瑟·纳什（L77），person--arthur-nash。
+- 威廉·哈普古德（L77），person--william-hapgood。
+- 加拿大手工艺品行会（L81），institution--canadian-handicrafts-guild。
+- 爱丽丝·佩克（L81），person--alice-peck。
+- 玛丽菲·利普斯（L81），person--mary-phillips。
+- 蒙特利尔维多利亚艺术学院（L81），institution--victoria-school-of-art。
+- 应用艺术与设计学院（L81），institution--school-of-applied-art-and-design。
+- 加拿大妇女艺术协会（L83），institution--womens-art-association-of-canada。
+- 我们的工艺品店（L83），institution--our-handicraft-shop。
+- 但丁·加布里埃尔·罗塞蒂（L83），person--dante-gabriel-rosetti。
+- 加拿大制造运动（L89），event--made-in-canada-campaign。
+- 格伦费尔使命组织（L91），institution--grenfell-mission。
+- 威廉·格伦费尔医生（L91），person--william-grenfell。
+- 纽芬兰出境护理和工业协会（L91），institution--nonia。
+- 新斯科舍省贸易和工业部（L93），institution--nova-scotia-department-of-trade-and-industry。
+- 《手工艺品》（L93），publication--handicrafts。
+- 汉弗莱玻璃公司（L95），institution--humphrey-glass-company。
+- 新不伦瑞克青年培训项目（L97），institution--new-brunswick-youth-training-program。
+- 哈康·鲁道夫·瑞恩祖斯（L101），person--hakon-rudolph-renzius。
+- 皮克林学院（L101），institution--pickering-college。
+- 安德鲁·福塞尔（L101），person--andrew-fussell。
+- 道格拉斯·博伊德（L101），person--douglas-boyd。
+- 哈罗德·斯泰西（L101），person--harold-stacey。
+- 凯尔德·德希曼（L103），person--kjeld-deichmann。
+- 埃里卡·德希曼（L103），person--erica-deichmann。
+- 戴克兰德陶器（L103），institution--dykelands-pottery。
+- 卡伦·布洛（L105），person--karen-bulow。
+- 加拿大家庭纺织工作室（L105），institution--canada-homespuns。
+- 特克舒特犁公司（L109），institution--cockshutt-plow-company。
+- 克兰桑货车厂（L109），institution--clatham-wagon-plant。
+- 维里蒂犁公司（L111），institution--verity-plow-company。
+- 组合耕耘机（L111），work--tiller-combine。
+- 福斯顿拖拉机（L113），work--fordson-tractor。
+- 第1号收割机（L115），work--massey-harris-number-1。
+- 第5号收割机（L115），work--massey-harris-number-5。
+- 马西-哈里斯工程部（L115），institution--massey-harris-engineering-department。
+- 汤姆·卡罗尔（L117），person--tom-carroll。
+- 第20号自走式联合收割机（L117），work--massey-harris-number-20。
+- 第21号收割机（L117），work--massey-harris-number-21。
+- 加拿大国家铁路公司（L123），institution--canadian-national-railroad。
+- 6100系列机车（L125），work--cnr-6100-series。
+- 9000系内燃机车（L125），work--cnr-9000-series。
+- 9001系内燃机车（L125），work--cnr-9001-series。
+- 加拿大机车公司（L127），institution--canadian-locomotive-company。
+- 英联邦钢铁公司（L127），institution--commonwealth-steel-company。
+- 加拿大西屋（L127），institution--canadian-westinghouse。
+- 美国鲍德温机车厂（L127），institution--american-baldwin-locomotive-works。
+- 多米宁-豪粮食卸货机（L131），work--dominion-howe-grain-unloader。
+- C.D.豪（L131），person--cd-howe。
+- 弗雷德·纽维尔（L131），person--fred-newell。
+- C.D.豪公司（L131），institution--cd-howe-company。
+- 汤姆·蒙哥马利（L133），person--tom-montgomery。
+- 乔治·福德·福斯（L133），person--george-foote-foss。
+- 福斯汽车（L135），work--fossmobile。
+- 尼尔森·古德（L135），person--nelson-good。
+- 莱罗伊汽车（L135），work--leroy-car。
+- 罗素汽车（L135），work--russel-car。
+- 灰色多特汽车（L135），work--gray-dort-car。
+- 雷奥汽车（L135），work--reo-car。
+- 布鲁克斯蒸汽机（L135），work--brooks-steamer。
+- 加拿大福特公司（L137），institution--ford-motor-company-of-canada。
+- 福特C型车（L137），work--ford-model-c-canada。
+- 至尊豪华轿车（L137），work--ford-special-deluxe。
+- 麦克劳克林-别克公司（L139），institution--mclaughlin-buick。
+- 麦克劳克林运输公司（L139），institution--mclaughlin-carriage-company。
+- 美国别克公司（L139），institution--american-buick-company。
+- 加拿大通用汽车公司（L139），institution--general-motors-of-canada。
+- 加拿大雪佛兰（L139），work--chevrolet-canada。
+- 加拿大史蒂倍克公司（L139），institution--studebaker-canada。
+- 加拿大克莱斯勒（L139），institution--chrysler-canada。
+- 麦克斯韦-查尔默斯汽车公司（L139），institution--maxwell-chalmers。
+- B-7雪地车（L141），work--b7-snowmobile。
+- B12雪地车（L141），work--b12-snowmobile。
+- 庞巴迪雪地车公司（L141），institution--bombardier-snowmobile-company。
+- 华莱士·鲁珀特·特恩布尔（L146），person--wallace-rupert-turnbull。
+- 空中实验协会（L146），institution--aerial-experiment-association。
+- 变距螺旋桨（L148），work--variable-pitch-propeller。
+- 银箭（L150），work--silver-dart。
+- 加拿大机场公司（L152），institution--canadian-aerodrome-company。
+- 巴德克1号（L152），work--baddeck-1。
+- 巴德克2号（L152），work--baddeck-2。
+- 加拿大柯蒂斯（L154），institution--curtiss-canada。
+- 柯蒂斯H-4（L154），work--curtiss-h4。
+- 柯蒂斯H型飞船（L154），work--curtiss-model-h。
+- 柯蒂斯C-1（L154），work--curtiss-c1。
+- 加拿大飞机有限公司（L156），institution--canadian-aeroplanes。
+- 克纳克训练机（L156），work--canuck。
+- 加拿大维克斯公司（L158），institution--canadian-vickers。
+- 维克斯（L158），institution--vickers。
+- 维克斯维京飞船（L158），work--vickers-viking。
+- 维克斯之星（L158），work--vickers-vedette。
+- 加拿大汽车铸造厂（L160），institution--canada-car-and-foundry。
+- 埃尔西·麦吉尔（L160），person--elsie-mcgill。
+- 枫叶II（L160），work--maple-leaf-ii。
+- 环加拿大航空（L162），institution--trans-canada-airlines。
+- 威廉·麦肯齐·金（L162），person--william-mackenzie-king。
+- 加拿大国家展览（L166），institution--canadian-national-exhibition。
+- 1924年温布利大英帝国展（L168），event--british-empire-exhibition-1924。
+- 1937年巴黎世界博览会（L168），event--paris-worlds-fair-1937。
+- 加拿大政府展览委员会（L168），institution--canadian-government-exhibition-commission。
+- 1937年巴黎世博会加拿大馆（L168），work--canadian-pavilion-1937。
+- 威廉姆斯（L170），person--wf-williams。
+- 詹姆斯·克罗卡特（L170），person--james-crockart。
+- 安·麦基姆（L176），person--anson-mckim。
+- 弗朗索瓦-埃米尔·丰丹（L176），person--francois-emile-fontaine。
+- 加拿大广告有限公司（L176），institution--canadian-advertising-agency。
+- 电铸版印刷（L178），concept--electrotype。
+- 铅版（L178），concept--stereotype-plate。
+- 战争海报服务部门（L180），institution--war-poster-service。
+- E.诺布斯（L182），person--e-nobbs。
+- 亚瑟·黑德（L182），person--arthur-hider。
+- 亚瑟·基龙（L182），person--arthur-keelor。
+- 马尔科姆·吉布森（L182），person--malcom-gibson。
+- 黑马啤酒广告牌（L184），work--black-horse-ale-billboard。
+- 詹姆斯·C.莱恩德克（L184），person--james-c-leyendecker。
+- 箭领人（L184），work--arrow-collar-men。
+- 拉乌尔·博宁（L184），person--raoul-bonin。
+- 七人画派（L188），institution--group-of-seven。
+- 格瑞普有限公司（L188），institution--grip-ltd。
+- A.H.罗伯森（L188），person--ah-robson。
+- J.E.H.麦克唐纳（L190），person--jeh-macdonald。
+- 中央安大略省艺术学院（L190），institution--central-ontario-school-of-art。
+- 卡尔顿工作室（L190），institution--carlton-studio。
+- 弗朗茨·约翰斯顿（L192），person--franz-johnston。
+- 富兰克林·卡迈克尔（L192），person--franklin-carmichael。
+- 弗雷德里克·瓦利（L192），person--frederick-varley。
+- 亚瑟·李斯默（L192），person--arthur-lismer。
+- 汤姆·汤普森（L192），person--tom-thompson。
+- 汤姆·麦克莱恩（L192），person--tom-mclean。
+- 布里格登有限公司（L192），institution--brigdens-ltd。
+- 威廉·布罗德（L192），person--william-broadhead。
+- 尼尔·麦克科尼（L192），person--neil-mckechnie。
+- 罗斯曼恩公司（L194），institution--rous-and-mann。
+- 阿尔弗雷德·卡森（L196），person--alfred-casson。
+- 桑普森·马修斯公司（L196），institution--sampson-matthews。
+- 丝网印刷（L196），concept--serigraphy。
+- 查理斯·康福特（L198），person--charles-comfort。
+- 菲利普·萨里（L198），person--philip-surrey。
+- 威廉·温特（L198），person--william-winter。
+- 弗里茨·布兰特纳（L198），person--fritz-brandtner。
+- 埃里克·伯格曼（L198），person--eric-bergman。
+- 奥吉尔维（L198），person--will-ogilvie。
+- 维多利亚艺术设计学院（L200），institution--victoria-school-of-art-and-design。
+- 温尼伯艺术与美术学院（L200），institution--winnipeg-school-of-art。
+- 温哥华装饰与应用艺术学院（L200），institution--vancouver-school-of-decorative-and-applied-arts。
+- 多伦多肖函授学校（L202），institution--shaw-correspondence-school。
+- 麦克莱伦斯图尔（L206），institution--mcclelland-and-stewart。
+- 瑞尔森出版社（L206），institution--ryerson-press。
+- 《加拿大杂志》（L206），publication--canadian-magazine。
+- 《加拿大论坛》（L206），publication--canadian-forum。
+- 《加拿大速递》（L206），publication--canadian-courier。
+- 梭罗·麦克唐纳（L208），person--toreau-macdonald。
+- 弗雷德·古迪（L208），person--fred-goudy。
+- 洛恩皮尔斯（L210），person--lorne-pearce。
+- 路易·赫蒙（L210），person--louis-hemon。
+- 《玛丽亚·查德尔莱恩》（L210），work--maria-chapdelaine。
+- 伍德摩克出版社（L212），institution--woodchuck-press。
+- 加拿大私立出版社运动（L212），concept--canadian-private-press-movement。
+- 威廉·范·霍恩（L214），person--william-van-horne。
+- 托马斯·沙恩西（L214），person--tomas-shaughnessy。
+- 乔治·哈姆（L216），person--george-ham。
+- 约翰·默里·吉本（L216），person--john-murray-gibbon。
+- 伦敦白城展（L216），event--londons-white-city-exhibition。
+- 弗朗西斯·斯瓦尔斯（L216），person--frances-swales。
+- 旧金山泛太平洋展会（L216），event--san-franciscos-pan-pacific-exhibition。
+- 高地聚会（L218），event--highland-gathering。
+- 班夫印度日（L220），event--banff-indian-days。
+- 大西部加拿大节（L220），event--great-west-canadian-festivals。
+- 克莱克·礼顿（L222），person--crocker-leighton。
+- 阿尔伯塔艺术学院（L222），institution--alberta-college-of-art。
+- 班夫美术学院（L222），institution--banff-school-of-fine-arts。
+- 加拿大太平洋服务公司（L224），institution--canadian-pacific-ocean-services。
+- 加拿大太平洋轮船公司（L224），institution--canadian-pacific-steamships。
+- C.W.托克斯（L226），person--c-w-stokes。
+- 伯纳德·格里布（L226），person--bernard-gribble。
+- 奥丁·罗森维（L226），person--odin-rosenvinge。
+- 伦纳德·里士满（L226），person--leonard-richmond。
+- 哈里·哈德孙·罗德梅尔（L226），person--harry-hudson-rodmell。
+- 诺曼·威尔金森（L226），person--norman-wilkinson。
+- 伦敦东北铁路（L228），institution--london-and-north-eastern-railway。
+- 奥斯汀·里德（L228），institution--austin-reed。
+- 戈登·弗雷泽·吉莱斯皮（L232），person--gordon-fraser-gillespie。
+- 哈尔·罗斯·佩里加尔（L232），person--hal-ross-perrigard。
+- 查理斯·J.格林伍德（L232），person--charles-j-greenwood。
+- 莱茵霍尔德帕兰斯基（L232），person--reinhold-palenske。
+- CPR丝网印刷店（L236），institution--cpr-silkscreen-shop。
+- 欧内斯特·斯克拉格尔（L236），person--ernest-scraggier。
+- 诺曼·弗雷泽（L236），person--norman-fraser。
+- 彼得·艾瓦特（L238），person--peter-ewart。
+- 罗杰·库勒德（L238），person--roger-couillard。
+- 库特里工作室（L242），institution--studio-coutrey。
+- 《看见下一个欧洲》海报（L242），work--see-europe-next。
+- 约翰维克里（L242），person--john-vickery。
+- J.E.桑普森（L244），person--je-sampson。
+- 加拿大食品委员会（L246），institution--canadian-food-board。
+- 胜利债券（L246），concept--victory-bonds。
+- 澳大利亚联邦（L250），institution--commonwealth-of-australia。
+- 埃德蒙·巴顿（L250），person--edmund-barton。
+- 阿尔弗雷德·迪金（L250），person--alfred-deakin。
+- 白澳政策（L250），concept--white-australia-policy。
+- 1901年移民控制法（L250），work--immigration-restriction-act-1901。
+- 安扎克（L252），concept--anzac。
+- 澳大利亚原住民联盟（L256），institution--australian-aborigines-league。
+- 原住民进步协会（L256），institution--aborigines-progressive-association。
+- 澳大利亚制造商联合商会（L260），institution--associated-chambers-of-manufacturers-of-australia。
+- 《制造商杂志》（L260），publication--manufacturers-journal。
+- 威廉·休斯（L262），person--william-hughes。
+- 工商局（L262），institution--bureau-of-commerce-and-industry。
+- 澳大利亚制造优先联盟（L262），institution--australian-made-preference-league。
+- 白色大火车（L262），work--great-white-train。
+- 《澳大利亚制造商》（L262），publication--australasian-manufacturer。
+- S.M.布鲁斯（L264），person--sm-bruce。
+- 厄尔·佩奇（L264），person--earle-page。
+- 科学和工业研究理事会（L264），institution--council-of-scientific-and-industrial-research。
+- 科林·福斯特（L266），person--colin-forster。
+- 电力仪表制造公司（L266），institution--electricity-meter-manufacturing-company。
+- 威廉·奎勒（L266），person--william-queale。
+- 开尔文澳大利亚有限公司（L266），institution--kelvinator-australia。
+- 赫克拉电气有限公司（L268），institution--hecla-electric。
+- 马里奥特（L270），person--c-w-marriott。
+- 赫克拉品牌（L272），term--hecla。
+- 亚历克斯库克控股有限公司（L274），institution--alex-n-cooke。
+- 澳洲通用电气公司（L274），institution--australian-general-electric。
+- 热点电熨斗（L274），work--hotpoint-iron。
+- 罗达莱克斯（L274），institution--rotarex。
+- 米顿公司（L274），institution--rh-mytton。
+- 阳光单位厨房设备（L274），work--sunshine-units。
+- 宾公司（L276），institution--lpr-bean。
+- 英国汤姆森-休斯顿公司（L276），institution--thomson-houston。
+- 澳大拉西亚无线电联合公司（L280），institution--amalgamated-wireless-australasia。
+- 瑞第欧拉（L280），work--radiola。
+- 瑞第欧拉R52帝国大厦型（L280），work--radiola-r52。
+- 迈克尔·波格尔（L280），person--michael-boggle。
+- 莱昂内尔·尼特（L280），person--lionel-neate。
+- 哈顿·詹姆斯（L280），person--haughton-james。
+- 艾尔宗公司（L282），institution--airzone。
+- A.G.席林公司（L282），institution--ag-healing。
+- 阿斯托公司（L282），institution--astor。
+- 艾萨内（L282），institution--essanay。
+- 克瑞艾斯勒（L282），institution--kriesler。
+- 臻尼斯（L282），institution--zenith。
+- 百夫长全电唱机（L282），work--centurion-all-electric-phono-radio。
+- H.V.麦克凯公司（L284），institution--hv-mckay。
+- 布雷布设备公司（L284），institution--braybrook-implement-company。
+- 海德利·史派勒·泰勒（L289），person--headlie-shipard-taylor。
+- 麦凯-马西-哈里斯公司（L293），institution--mckay-massey-harris。
+- 弗兰克·博特里尔（L295），person--frank-bottrill。
+- 大利兹拖拉机（L295），work--big-lizzie。
+- 克利夫·霍华德（L297），person--cliff-howard。
+- 旋转锄（L297），work--rotaryhoe。
+- 澳大利亚自动耕耘机有限公司（L297），institution--austral-auto-cultivators。
+- 旋转锄有限公司（L297），institution--rotary-hoes-ltd。
+- 妇女工业艺术协会（L299），institution--womens-industrial-art-society。
+- 悉尼·乌尔·史密斯（L299），person--sydney-ure-smith。
+- 《澳大利亚：国家期刊》（L299），publication--australia-national-journal。
+- 达尔·柯林斯（L299），person--dahl-collings。
+- 设计中心（L299），institution--design-centre。
+- 澳大利亚商业和工业艺术家协会（L304），institution--australian-commercial-and-industrial-artists-association。
+- 澳大利亚广播委员会（L304），institution--australian-broadcasting-commission。
+- 日常用品设计（L304），work--design-in-everyday-things。
+- 皇冠水晶炊具（L304），work--crown-crystal-cookware。
+- 维多利亚州政府铁路公司（L304），institution--victorian-state-railways。
+- 先锋汽车（L308），work--pioneer-car。
+- 霍尔登汽车（L308），work--holden-car。
+- 卡德威尔·维尔房车（L308），work--caldwell-vale。
+- 查尔斯·金斯福德·史密斯爵士（L310），person--charles-kingsford-smith。
+- 吉姆·马克斯（L310），person--jim-marks。
+- 南十字汽车（L310），work--southern-cross-car。
+- 霍尔顿汽身制造公司（L314），institution--holdens-motor-body-builders。
+- 理查兹父子公司（L314），institution--TJ-richards-and-sons。
+- 联合汽车利益公司（L314），institution--allied-motor-interests。
+- 史密斯和瓦丁顿公司（L314），institution--smith-and-waddington。
+- 加勒特有限公司（L314），institution--garretts-ltd。
+- 路易斯·邦特（L316），person--lewis-bandt。
+- 福特库普轻型皮卡（L316），work--ford-coupe-utility。
+- 斯洛珀轿跑车（L316），work--sloper-coupe。
+- 西娅·普罗克托（L321），person--thea-proctor。
+- 乔治·兰伯特（L321），person--george-lambert。
+- 《澳大利亚艺术》（L321），publication--art-in-australia。
+- 《家》（澳大利亚）（L321），publication--the-home。
+- 维多利亚州铁路公司（L323），institution--victorian-railways。
+- 阿尔弗雷德·E.史密斯（L323），person--alfred-e-smith。
+- S级机车（L323），work--s-class-locomotive。
+- 进步之魂列车（L323），work--spirit-of-progress。
+- 维勒威教练机（L325），work--wirraway。
+- 北美NA-16（L325），work--north-american-na-16。
+- 联邦飞机公司（L325），institution--commonwealth-aircraft-corporation。
+- 劳伦斯·沃克特（L327），person--lawrence-wackett。
+- 实验飞机部门（L327），institution--experimental-aircraft-section。
+- 野鸭水上飞机（L327），work--widgeon。
+- 野鸭二号（L327），work--widgeon-ii。
+- 澳洲野马一号（L327），work--warrigal-i。
+- 澳洲野马二号（L327），work--warrigal-ii。
+- 杜冈飞机（L329），institution--tugan-aircraft。
+- LJW7塘鹅（L329），work--ljw7-gannet。
+- 澳大利亚国家航空公司（L329），institution--australian-national-airways。
+- 塔斯马尼亚工艺品协会（L335），institution--tasmanian-arts-and-crafts-society。
+- 新南威尔士州工艺品协会（L335），institution--new-south-wales-arts-and-crafts-society。
+- 维多利亚工艺品协会（L335），institution--victorian-arts-and-crafts-society。
+- 布里斯班工艺品协会（L335），institution--brisbane-arts-and-crafts-society。
+- 恩格斯·科克伦（L335），person--grace-cochrane。
+- J.R.特朗森-福莱尔（L335），person--jr-tranthim-fryer。
+- 澳大利亚妇女作品展览会（L337），event--australian-exhibition-of-womens-work。
+- 艾丽妮·莫特（L345），person--eirene-mort。
+- 诺拉·威斯顿（L345），person--nora-weston。
+- 皇家艺术学院和皇家缝纫专科学校（L345），institution--royal-college-of-art-and-royal-school-of-needlework。
+- 拉斐尔前派（L345），concept--pre-raphaelite。
+- 卢西安·亨利（L345），person--lucian-henry。
+- 梅布尔·扬（L347），person--mabel-young。
+- 罗德尼·霍华德·奥尔索普（L347），person--rodney-howard-alsop。
+- 伊迪丝·奥尔索普（L347），person--edith-alsop。
+- 露丝·奥尔索普（L347），person--ruth-alsop。
+- 罗宾·多德斯（L347），person--robin-dods。
+- 玛丽·多德斯（L347），person--mary-dods。
+- 大卫·琼斯百货公司（L349），institution--david-jones。
+- 约翰·希克斯（L349），person--john-hicks。
+- 彼尔德·沃森公司（L349），institution--beard-watson。
+- 哈里特·埃德奎斯特（L349），person--harriet-edquist。
+- 墨尔本顺势疗法医院（L351），institution--melbourne-homeopathic-hospital。
+- 哈罗德·德布罗恩-安尼尔（L351），person--harold-desbrowe-annear。
+- T方俱乐部（L351），institution--t-square-club。
+- 孟席斯酒店（L351），institution--menzies-hotel。
+- 澳大利亚咖啡厅（L351），work--cafe-australia。
+- 瓦尔特·伯利·格里芬（L351），person--walter-burley-griffin。
+- 马里恩·马洪·格里芬（L351），person--marion-mahony-griffin。
+- 纽曼学院（L351），institution--newman-college。
+- 赫拉·罗伯茨（L355），person--hera-roberts。
+- 迈克尔·奥康奈尔（L355），person--michael-oconnell。
+- 罗伊·德·马斯特雷（L355），person--roy-de-maistre。
+- A. N. 薄文森（L355），person--a-n-baldwinson。
+- 莫利·格雷（L357），person--molly-gray。
+- 格雷斯兄弟公司（L357），institution--grace-bros。
+- 朱利安·阿什顿（L357），person--julian-ashton。
+- 斯图尔特-洛家具工作室（L357），institution--stuart-low-furniture-studio。
+- 伯德金之家（L359），institution--burdekin-house。
+- 伯德金之家家具展（L359），event--burdekin-house-furniture-exhibition。
+- 林赛·桑德勒（L359），person--lindsay-sandler。
+- 阿德里安·费特（L359），person--adrian-feint。
+- 莱昂·盖勒特（L359），person--leon-gellert。
+- 亨利·佩诺（L359），person--henry-peynor。
+- 弗兰克·威茨尔（L359），person--frank-weitzel。
+- 安东尼·霍登父子公司（L359），institution--anthony-horden-and-son。
+- 威廉·格兰特公司（L359），institution--william-grant-and-company。
+- A.J.希林有限公司（L361），institution--aj-healing。
+- 弗雷德里克·沃德（L361），person--frederick-ward。
+- 罗宾·博伊德（L361），person--robin-boyd。
+- 迈尔商场（L361），institution--myer-emporium。
+- 墨尔本座椅公司（L363），institution--melbourne-chair-company。
+- 袋鼠椅（L363），work--kangaroo-chair。
+- 澳大利亚水晶玻璃有限公司（L365），institution--australian-crystal-glass。
+- 皇冠水晶玻璃公司（L365），work--crown-crystal-glass。
+- 嘉年华玻璃（L365），work--carnival-glass。
+- 霍夫曼（L367），institution--hoffmans。
+- 总理波特（L367），institution--premier-potteries。
+- 巴克曼（L367），institution--bakemans。
+- 马什曼兄弟（L367），institution--mashman-bros。
+- 马什曼帝王艺术瓷（L367），work--mashman-regal-artware。
+- 玛格丽特·普雷斯顿（L369），person--margaret-preston。
+- 《澳大利亚的本土艺术》（L369），work--indigenous-art-of-australia。
+- 弗朗西斯·德姆罕（L376），person--frances-derham。
+- 弗朗西斯·伯克（L376），person--frances-burke。
+- 澳大利亚土著艺术及其应用展（L378），event--australian-aboriginal-art-and-its-application-exhibition。
+- 哈利·韦斯顿（L384），person--harry-weston。
+- 韦斯顿公司（L384），institution--weston-and-company。
+- 弗朗茨·约瑟夫·拉格尔（L386），person--franz-josef-lager。
+- 休·帕顿（L388），person--hugh-paton。
+- 帕顿广告服务（L388），institution--paton-advertising-service。
+- 维多利亚广告研究所（L388），institution--victorian-institute-of-advertising。
+- 史密斯与朱利叶斯工作室（L390），institution--smith-and-julius-studios。
+- 哈利·朱利叶斯（L390），person--harry-julius。
+- 巴恩斯亚麻籽油公司（L396），institution--barnes-linseed-oil-company。
+- 劳埃德·里斯（L400），person--lloyd-rees。
+- 罗兰·瓦克林（L400），person--roland-wakelin。
+- 珀西·莱森（L400），person--percy-leason。
+- 马格法斯（L400），work--wiregrass。
+- J. B. 戈德森（L402），person--jb-godson。
+- 乔治·劳伦斯（L402），person--george-lawrence。
+- 雷马·贝克（L402），person--rema-becke。
+- 詹姆斯·穆尔·阿尔德（L402），person--james-muir-auld。
+- 约翰·帕斯莫（L402），person--john-passmore。
+- 阿尔伯特·柯林斯（L402），person--albert-collins。
+- 阿列克·萨斯（L402），person--alek-sass。
+- 珀西·皮克尔斯（L402），person--percy-pickles。
+- W.E. 罗伯茨（L402），person--we-roberts。
+- 卡特·帕特森广告公司（L404），institution--catts-patterson-advertising-agency。
+- 琼斯和贾丁公司（L406），institution--jones-and-jardine。
+- 瓦尔特·贾丁（L406），person--walter-jardine。
+- 《澳大利亚之星》（L406），publication--australian-star。
+- 东方蒸汽航运公司（L406），institution--orient-steam-navigation-company。
+- 耐力服装公司（L406），institution--stamina-clothing-company。
+- 詹姆斯·诺斯菲尔德（L408），person--james-northfield。
+- 诺斯菲尔德工作室（L408），institution--northfield-studios。
+- 澳大利亚国家旅游协会（L408），institution--australian-national-travel-association。
+- 佩拉科·比尔（L412），work--pelaco-bill。
+- 穆尔格·弗雷德（L412），person--mulga-fred。
+- 帕特里夏·塔克韦尔（L414），person--patricia-tuckwell。
+- 斑比·史密斯（L414），work--bambi-smith。
+- 悉尼艺术学校（L416），institution--sydney-art-school。
+- 墨尔本艺术培训学院（L416），institution--art-training-institute。
+- 莱申·怀特商业艺术学校（L421），institution--leyshon-white-commercial-art-school。
+- 莱申·怀特（L421），person--leyshon-white。
+- 吉奥·查班（L421），person--geo-caban。
+- 威廉·拉姆齐（L425），person--william-ramsay。
+- 鹬鸵鞋油（L425），work--kiwi-shoe-polish。
+- 杰科鞋油（L425），work--jacko-shoe-polish。
+- 内陆型商标（L427），concept--outback-type。
+- 土著涂料公司（L429），institution--abo-paint-company。
+- 瓦克有限公司（L429），institution--whacco。
+- 哈罗德·克拉普（L437），person--harold-clapp。
+- 格特·赛尔海姆（L437），person--gert-sellheim。
+- 珀西·特洛姆普（L437），person--percy-trompf。
+- 吉尔斯和理查兹（L437），institution--giles-and-richards。
+- 水牛山国家公园（L439），place--mt-buffalo-national-park。
+- 格兰扁山脉（L439），place--grampian-mountains。
+- 大堡珊瑚礁（L441），place--great-barrier-reef。
+- 蓝山脉（L441），place--blue-mountains。
+- 道格拉斯·安南德（L447），person--douglas-annand。
+- 理查德·贝克（L447），person--richard-beck。
+- 罗伯特·柯蒂斯（L449），person--robert-curtis。
+- 约翰·古德希尔（L449），person--john-goodchild。
+- 弗雷德·格雷（L449），person--fred-grey。
+- 约翰·特雷弗·格雷（L449），person--john-telfer-gray。
+- 哈利·凯利（L449），person--harry-kelly。
+- 查尔斯·梅雷（L449），person--charles-meere。
+- 拉斐尔·鲁塞尔（L449），person--raphael-roussel。
+- 罗纳德·斯卡特（L449），person--ronald-skate。
+- 《徒步旅行》（L451），publication--walkabout。
+- 哈罗德·卡斯奈（L451），person--harold-cazneaux。
+- 马克斯·杜培（L451），person--max-dupain。
+- 查尔斯·福尔摩斯（L453），person--charles-holmes。
+- 罗伊·邓斯坦（L453），person--roy-dunstan。
+- 吉利安·巴恩斯（L464），person--jillian-barnes。
+- 《孤独之手》（L468），publication--the-lone-hand。
+- 《史密斯周报》（L468），publication--smiths-weekly。
+- 公报公司（L468），institution--bulletin-company。
+- 诺曼·林赛（L470），person--norman-lindsay。
+- 莱昂内尔·林赛（L470），person--lionel-lindsay。
+- 鲁比·林德（L470），person--ruby-lind。
+- 路易斯·拉德（L470），person--louis-rhead。
+- 大卫·索特（L472），person--david-souter。
+- 弗兰克·马洪（L472），person--frank-mahony。
+- 弗雷德·雷斯（L472），person--fred-leist。
+- 比利·蓝戈姆（L472），work--billy-bluegum。
+- 鲁比·温克勒（L474），person--ruby-winkler。
+- 梅·吉布斯（L474），person--may-gibbs。
+- 桉树坚果宝宝（L474），work--gumnut-babies。
+- 《围兜和泡泡》（L474），work--bib-and-bub。
+- 《悉尼邮报》（L476），publication--sydney-mail。
+- 多萝西·弗莱伊（L476），person--dorothy-fry。
+- G.H.布朗（L476），person--gh-brown。
+- 塞西尔·哈特（L481），person--cecil-hartt。
+- 采矿工卡通形象（L481），work--diggers-cartoon。
+- 斯坦·克罗斯（L481），person--stan-cross。
+- 《你和我》（L481），work--you-and-me-comic。
+- 《威利和上校》（L481），work--wally-and-the-major。
+- 弗兰克·唐恩（L483），person--frank-dunne。
+- 乔·强森（L483），person--joe-jonsson。
+- 悉德·米勒（L483），person--syd-miller。
+- 乔治·菲内（L483），person--george-finey。
+- 查尔斯·哈利特（L483），person--charles-hallett。
+- 维吉尔·蕾莉（L483），person--virgil-reilly。
+- 维吉尔女孩（L483），work--virgil-girl。
+- 莫莉·霍斯曼（L483），person--mollie-horseman。
+- 琼·莫里森（L483），person--joan-morrison。
+- 《喜剧澳大利亚人》（L485），publication--comic-australian。
+- 《澳洲人》（L485），publication--aussie。
+- 《每月笑料》（L485），publication--cheerful-monthly。
+- 《澳大利亚妇女之镜》（L487），publication--australian-womans-mirror。
+- 《澳大利亚女性周刊》（L491），publication--australian-womens-weekly。
+- 《女性世界》（L491），publication--womans-world。
+- 梅布尔·利斯（L495），person--mabel-leith。
+- 旺达·拉德福（L495），person--wanda-radford。
+- 奥利夫·克兰（L495），person--olive-crane。
+- 哈尔·默萨姆（L499），person--hal-missingham。
+- 伊莱恩·哈克斯顿（L499），person--elaine-haxton。
+- 《男人》（L501），publication--man-magazine。
+- 阿诺德·金格里奇（L501），person--arnold-gingrich。
+- 《朋友》（L501），publication--pals。
+- 《彗星》（L501），publication--the-comet。
+- 《十字路口》（L501），publication--crossroads。
+- 安格斯和罗伯逊（L503），institution--angus-and-robertson。
+- 霍索恩出版社（L503），institution--hawthorn-press。
+- 哈塞尔出版社（L503），institution--hassell-press。
+- 格林出版社（L503），institution--green-press。
+- 皮尔斯·格林（L503），person--perce-green。
+- 澳大利亚限量版发行协会（L503），institution--australian-limited-editions-society。
+- 传奇出版社（L503），institution--legend-press。
+- 约翰·布拉肯（L503），person--john-brackenreg。
+- 范芙洛利克出版社（L503），institution--fanfrolico-press。
+- 厄休拉·普朗斯特（L503），person--ursula-prunster。
+- 《萨沃伊》（L503），publication--the-savoy。
+- 布里斯班中央技术学院（L507），institution--central-technical-college。
+- 杰夫·柯林斯（L507），person--geoff-collings。
+- W.H.史密斯父子出版社（L509），institution--w-h-smith-and-sons。
+- 戈登·安德鲁斯（L513），person--gordon-andrews。
+- AWA收音机设计（L515），work--awa-radio-design。
+- 现代工业艺术和纪实摄影展（L515），event--exhibition-of-modern-industrial-art-and-documentary-photography。
+- 1937年巴黎国际艺术和技术展览（L519），event--paris-1937-international-exhibition。
+- 史蒂芬森（L521），person--stephenson。
+- 特纳（L521），person--turner。
+- 约翰·奥尔德姆（L521），person--john-oldham。
+- 哈罗德·克兰茨（L521），person--harold-krantz。
+- 油毡浮雕海报技术（L521），work--linoleum-relief-poster-technique。
+- 奥尔德姆出版公司（L521），institution--oldham-publishing-company。
+- 共产党工人艺术协会（L521），institution--workers-art-guild。
+- 1928年科隆新闻展览（L525），event--pressa-exhibition-1928。
+- 悉尼海港大桥照片（L525），work--sydney-harbour-bridge-photo。
+- 罗塞尔·罗伯茨（L527），person--russell-roberts。
+- 罗伯特·E.科茨（L532），person--robert-e-coates。
+- Illuvision发明（L529），work--illuvision。
+- 新西兰百年国际展览（L536），event--new-zealand-centenary-international-exhibition。
+- 新西兰自由党（L540），institution--liberal-party-nz。
+- 理查德·约翰·塞登（L540），person--richard-john-seddon。
+- 新西兰改革党（L544），institution--reform-party-nz。
+- W.A.马西（L544），person--wa-massey。
+- 迈尔斯·费尔彭（L544），person--miles-fairburn。
+- 毛利土地法（L548），work--maori-land-acts。
+- 青年毛利党（L548），institution--young-maori-party。
+- 特奥特学院（L548），institution--te-aute-college。
+- 道格拉斯·劳埃德·詹金斯（L556），person--douglas-lloyd-jenkins。
+- 伊迪丝·芬顿（L556），person--edith-fenton。
+- 玛莎·布坎南（L556），person--martha-buchanan。
+- 赛拉·比瑟姆（L558），person--thyra-beetham。
+- 雅各布·赫伯利（L558），person--jacob-heberly。
+- 特·阿提·阿瓦部落（L558），institution--te-ati-awa。
+- 1906年新西兰国际展览（L560），event--new-zealand-international-exhibition-1906。
+- 道尔顿（L560），institution--doulton。
+- 国家电力工程公司（L560），institution--neeco。
+- 特穆卡烟草罐（L562），work--temuka-tobacco-jar。
+- 汤森·加利克（L564），institution--tonson-garlick。
+- 古斯塔夫·斯蒂克利（L564），person--gustav-stickley。
+- 使命风格（L564），work--mission-style。
+- 特恩布尔和琼斯（L564），institution--turnbull-and-jones。
+- 艺术灯饰（L564），work--art-light-fittings。
+- 詹姆斯·沃尔特·查普曼-泰勒（L569），person--james-walter-chapman-taylor。
+- 吕本·瓦茨（L569），person--reuben-watts。
+- 纳皮尔（L571），place--napier。
+- 乔治·沃克（L573），person--george-walker。
+- 伊甸园电镀公司（L573），institution--eden-electroplaters。
+- 麦克斯金父子公司（L575），institution--mcskimming-and-son。
+- 新西兰陶器公司（L575），institution--new-zealand-potteries。
+- 新西兰绝缘子（L575），institution--new-zealand-insulators。
+- 阿波利克公司（L575），institution--ambrico。
+- 皮尔斯飞行器（L577），work--pearse-flying-machine。
+- 罗伯特·J.迪奇（L579），person--robert-j-dickie。
+- 邮票贩卖机（L579），work--stamp-vending-machine。
+- 欧内斯特·戈德沃德（L581），person--ernest-godward。
+- 南国自行车工厂（L581），institution--southland-cycle-works。
+- 雀鹰牌自行车（L581），work--sparrowhawk-cycles。
+- 戈德沃德汽化器公司（L583），institution--godward-carburettor-company。
+- 新西兰和南海国际展览会（L585），event--new-zealand-and-south-seas-international-exhibition。
+- 埃德蒙·安斯科姆（L585），person--edmund-anscombe。
+- 《现代工业的发展》（L585），work--modern-industrial-development。
+- OK干墙系统（L585），work--ok-dry-wall-system。
+- 节日大厅（L587），work--festival-hall。
+- 新西兰工党（L589），institution--labor-party-nz。
+- 1936年工业效率法（L589），work--industrial-efficiency-act-1936。
+- 工业局（L589），institution--industrial-board。
+- 新西兰挤奶机（L591），work--milking-machine。
+- 新西兰铁道部马克杯（L595），work--ambrico-nzr-mug。
+- 科利尔和比尔（L599），institution--collier-and-beale。
+- 领跑者收音机（L599），work--pacemaker-radio。
+- ZC1野外收音机（L599），work--zc1-field-radio。
+- 阿克拉德无线电公司（L601），institution--akrad-radio。
+- 基思·马斯登（L601），person--keith-marsden。
+- 百年纪念塔（L603），work--centenary-tower。
+- 英国法院展馆（L605），institution--united-kingdom-court。
+- 《新西兰画刊》（L611），publication--new-zealand-illustrated-magazine。
+- 特雷弗·劳埃德（L611），person--trevor-lloyd。
+- 《新西兰图形》（L611），publication--new-zealand-graphic。
+- 《新西兰先驱报》（L611），publication--new-zealand-herald。
+- 《奥克兰周报》（L611），publication--auckland-weekly-news。
+- 《每周新闻》（L611），publication--weekly-news。
+- 弗朗西斯·霍奇金斯（L613），person--frances-hodgkins。
+- 安德鲁·肯纳威·亨德森（L613），person--andrew-kennaway-henderson。
+- 《周刊》（L613），publication--the-weekly-press。
+- 《乐趣》（L613），publication--fun-magazine。
+- 《明天》（L613），publication--tomorrow。
+- A.H.里德公司（L615），institution--ah-reed。
+- A.W.里德公司（L615），institution--aw-reed。
+- 罗伯特·罗瑞（L615），person--robert-lowry。
+- 《凤凰》（L615），publication--phoenix。
+- 奥克兰大学（L615），institution--auckland-university。
+- 罗恩·霍洛维（L615），person--ron-holloway。
+- 《鹬鸵》（L617），publication--kiwi-magazine。
+- 独角兽出版社（L619），institution--unicorn-press。
+- R.A.K.梅森（L619），person--rak-mason。
+- 弗兰克·萨格森（L619），person--frank-sargeson。
+- 罗德里克·芬利森（L619），person--roderick-finlayson。
+- 格里芬出版社（L619），institution--griffin-press。
+- 《天空是一个帽贝》（L619），work--the-sky-is-a-limpet。
+- A.R.D.费尔本（L619），person--ard-fairburn。
+- 詹姆斯·乔伊斯（L619），person--james-joyce。
+- 《芬尼根守灵夜》（L619），work--finnegans-wake。
+- 丹尼斯·格洛弗（L621），person--denis-glover。
+- 卡克斯顿俱乐部出版社（L621），institution--caxton-club-press。
+- 卡克斯顿出版社（L621），institution--caxton-press。
+- 坎特伯雷大学（L621），institution--canterbury-university。
+- 利奥·本斯曼（L623），person--leo-bensemann。
+- 手工出版社（L623），institution--handcraft-press。
+- 诺埃尔·霍格（L623），person--noel-hoggard。
+- 卡克斯顿印刷公司（L627），institution--caxton-printing-company。
+- 克拉克和马修森（L627），institution--clarke-and-matheson。
+- 政府印刷厂（L627），institution--government-printer。
+- 铁路工作室（L629），institution--railways-studios。
+- 政府旅游部门（L631），institution--government-tourist-department。
+- 怀托莫溶洞（L631），place--waitomo-caves。
+- 库克山（L631），place--mt-cook。
+- 瓦纳卡湖（L631），place--lake-wanaka。
+- 峡湾（L631），place--fiordland。
+- 伊拉姆艺术学校（L633），institution--elam-school-of-art。
+- 斯坦利·戴维斯（L633），person--stanley-davis。
+- 埃德加·洛维尔-史密斯（L633），person--edgar-lovell-smith。
+- 弗朗茨约瑟夫冰川（L633），place--franz-josef-glacier。
+- 旅游和宣传部（L635），institution--tourist-and-publicity-department。
+- 电影工艺有限公司（L635），institution--filmcraft-ltd。
+- 国家电影部门（L635），institution--national-film-unit。
+- 乔治·布里奇曼（L637），person--george-bridgeman。
+- 伦纳德·米切尔（L637），person--leonard-mitchell。
+- 政府国家宣传工作室（L637），institution--national-publicity-studios。
+- 马库斯·金（L639），person--marcus-king。
+- 爱德华·弗里斯特罗姆（L639），person--edward-fristrom。
+- A.H.麦森吉尔（L639），person--ah-messenger。
+- 约瑟夫·莫兰（L641），person--joseph-moran。
+- 彼得·麦金太尔（L643），person--peter-mcintyre。
+- 箭牌雨衣（L643），work--arrow-brand-raincoat。
+- 虎牌茶叶（L643），work--tiger-teas。
+- E.F.钱德勒公司（L645），institution--ef-chandler-and-co。
+- 戴维·佩恩（L645），person--david-payne。
+- 起亚奥卡姆果酱（L645），work--kia-ora-jams。
+- 提基培根（L645），work--tiki-bacon。
+
+### 逐块核查结果
+
+| 块 | 原文范围 | 具体对象或原文标签 | 决策及理由 |
+|---|---|---|---|
+| ch31-b01 | L1-L2 | 章名与年份 | 未建卡。章名只标记全章范围，不单独构成知识元。 |
+| ch31-b02 | L3-L6 | 英联邦、威斯敏斯特法令 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b03 | L7-L20 | 威尔弗里德·劳雷尔、布尔战争、亨利·布拉萨、民族联盟、《责任》、泛加拿大精神、义务兵役制危机 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b04 | L21-L38 | 安德鲁·马尔科姆家具公司、亚当斯家具公司、克内希特尔家具公司、基尔古尔公司、环球家居公司、帝国藤公司、多伦多藤制公司、艺术里德家具、弗吉尼亚·怀特、多伦多金属工艺公司、辛普森百货公司、标准管公司、加拿大悬臂椅、MR20管状钢扶手椅、麦克拉贡家具公司、斯奈德家具公司、罗素·赖特、现代枫木家具系列、金工有限公司、肯尼思·诺克森、伊顿公司、1925年巴黎艺术装饰博览会、法国现代艺术风格、勒内·塞拉、珍妮特·梅尼耶、巴黎艺术学院、现代风格部门、瑞典现代风格、泰德·罗杰斯、罗杰斯无电池收音机、罗杰斯落地收音机、加拿大皇家艺术学院、加拿大工业艺术展、新加拿大艺术家联合会 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b05 | L39-L40 | 魁北克：家具、装饰艺术和工艺标题 | 未建卡。节标题只切换主题范围，具体内容在家具学院与工艺复兴后续小节。 |
+| ch31-b06 | L41-L58 | 《未来室内》、让·马利·高夫雷、蒙特利尔技术学校、布勒学校、路易斯·索诺特、莱昂·凯勒、路易斯·基歇尔·大卫、家具学院、加拿大艺术和制造理事会学院、艺术与制造理事会、马塞尔·帕利苏、马特·史蒂文生、阿方斯·圣雅克、埃尔扎·苏西、保罗-埃米尔·博尔多斯、保罗·博 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b07 | L59-L72 | 魁北克省家居艺术学院、家庭科学学校、艾伦·麦克劳德、《风景》、弗朗索瓦·德特-迪斯、乔治·爱德华·特伦布莱、《魁北克工匠》、省贸易部、省工商行政管理局、约瑟夫-阿曼德·庞巴迪 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b08 | L73-L106 | 埃顿·史密斯、乔治·里德、安大略省艺术学院、加拿大工艺美术协会、加拿大应用艺术协会、赫伯特·斯宾塞·克拉克、罗斯·克拉克、全艺术行会、查尔斯·罗伯特·阿什比、手工艺行会、亚瑟·纳什、威廉·哈普古德、加拿大手工艺品行会、爱丽丝·佩克、玛丽菲·利普斯、蒙特利尔维多利亚艺术学院、应用艺术与设计学院、加拿大妇女艺术协会、我们的工艺品店、但丁·加布里埃尔·罗塞蒂、加拿大制造运动、格伦费尔使命组织、威廉·格伦费尔医生、纽芬兰出境护理和工业协会、新斯科舍省贸易和工业部、《手工艺品》、汉弗莱玻璃公司、新不伦瑞克青年培训项目、哈康·鲁道夫·瑞恩祖斯、皮克林学院、安德鲁·福塞尔、道格拉斯·博伊德、哈罗德·斯泰西、凯尔德·德希曼、埃里卡·德希曼、戴克兰德陶器、卡伦·布洛、加拿大家庭纺织工作室 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b09 | L107-L118 | 特克舒特犁公司、克兰桑货车厂、维里蒂犁公司、组合耕耘机、福斯顿拖拉机、第1号收割机、第5号收割机、马西-哈里斯工程部、汤姆·卡罗尔、第20号自走式联合收割机、第21号收割机 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b10 | L119-L163 | 加拿大国家铁路公司、6100系列机车、9000系内燃机车、9001系内燃机车、加拿大机车公司、英联邦钢铁公司、加拿大西屋、美国鲍德温机车厂、多米宁-豪粮食卸货机、C.D.豪、弗雷德·纽维尔、C.D.豪公司、汤姆·蒙哥马利、乔治·福德·福斯、福斯汽车、尼尔森·古德、莱罗伊汽车、罗素汽车、灰色多特汽车、雷奥汽车、布鲁克斯蒸汽机、加拿大福特公司、福特C型车、至尊豪华轿车、麦克劳克林-别克公司、麦克劳克林运输公司、美国别克公司、加拿大通用汽车公司、加拿大雪佛兰、加拿大史蒂倍克公司、加拿大克莱斯勒、麦克斯韦-查尔默斯汽车公司、B-7雪地车、B12雪地车、庞巴迪雪地车公司、华莱士·鲁珀特·特恩布尔、空中实验协会、变距螺旋桨、银箭、加拿大机场公司、巴德克1号、巴德克2号、加拿大柯蒂斯、柯蒂斯H-4、柯蒂斯H型飞船、柯蒂斯C-1、加拿大飞机有限公司、克纳克训练机、加拿大维克斯公司、维克斯、维克斯维京飞船、维克斯之星、加拿大汽车铸造厂、埃尔西·麦吉尔、枫叶II、环加拿大航空、威廉·麦肯齐·金 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b11 | L164-L173 | 加拿大国家展览、1924年温布利大英帝国展、1937年巴黎世界博览会、加拿大政府展览委员会、1937年巴黎世博会加拿大馆、威廉姆斯、詹姆斯·克罗卡特 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b12 | L174-L185 | 安·麦基姆、弗朗索瓦-埃米尔·丰丹、加拿大广告有限公司、电铸版印刷、铅版、战争海报服务部门、E.诺布斯、亚瑟·黑德、亚瑟·基龙、马尔科姆·吉布森、黑马啤酒广告牌、詹姆斯·C.莱恩德克、箭领人、拉乌尔·博宁 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b13 | L186-L245 | 七人画派、格瑞普有限公司、A.H.罗伯森、J.E.H.麦克唐纳、中央安大略省艺术学院、卡尔顿工作室、弗朗茨·约翰斯顿、富兰克林·卡迈克尔、弗雷德里克·瓦利、亚瑟·李斯默、汤姆·汤普森、汤姆·麦克莱恩、布里格登有限公司、威廉·布罗德、尼尔·麦克科尼、罗斯曼恩公司、阿尔弗雷德·卡森、桑普森·马修斯公司、丝网印刷、查理斯·康福特、菲利普·萨里、威廉·温特、弗里茨·布兰特纳、埃里克·伯格曼、奥吉尔维、维多利亚艺术设计学院、温尼伯艺术与美术学院、温哥华装饰与应用艺术学院、多伦多肖函授学校、麦克莱伦斯图尔、瑞尔森出版社、《加拿大杂志》、《加拿大论坛》、《加拿大速递》、梭罗·麦克唐纳、弗雷德·古迪、洛恩皮尔斯、路易·赫蒙、《玛丽亚·查德尔莱恩》、伍德摩克出版社、加拿大私立出版社运动、威廉·范·霍恩、托马斯·沙恩西、乔治·哈姆、约翰·默里·吉本、伦敦白城展、弗朗西斯·斯瓦尔斯、旧金山泛太平洋展会、高地聚会、班夫印度日、大西部加拿大节、克莱克·礼顿、阿尔伯塔艺术学院、班夫美术学院、加拿大太平洋服务公司、加拿大太平洋轮船公司、C.W.托克斯、伯纳德·格里布、奥丁·罗森维、伦纳德·里士满、哈里·哈德孙·罗德梅尔、诺曼·威尔金森、伦敦东北铁路、奥斯汀·里德、戈登·弗雷泽·吉莱斯皮、哈尔·罗斯·佩里加尔、查理斯·J.格林伍德、莱茵霍尔德帕兰斯基、CPR丝网印刷店、欧内斯特·斯克拉格尔、诺曼·弗雷泽、彼得·艾瓦特、罗杰·库勒德、库特里工作室、《看见下一个欧洲》海报、约翰维克里、J.E.桑普森 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b14 | L246-L247 | 加拿大食品委员会、胜利债券 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b15 | L248-L257 | 澳大利亚联邦、埃德蒙·巴顿、阿尔弗雷德·迪金、白澳政策、1901年移民控制法、安扎克、澳大利亚原住民联盟、原住民进步协会 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b16 | L258-L305 | 澳大利亚制造商联合商会、《制造商杂志》、威廉·休斯、工商局、澳大利亚制造优先联盟、白色大火车、《澳大利亚制造商》、S.M.布鲁斯、厄尔·佩奇、科学和工业研究理事会、科林·福斯特、电力仪表制造公司、威廉·奎勒、开尔文澳大利亚有限公司、赫克拉电气有限公司、马里奥特、赫克拉品牌、亚历克斯库克控股有限公司、澳洲通用电气公司、热点电熨斗、罗达莱克斯、米顿公司、阳光单位厨房设备、宾公司、英国汤姆森-休斯顿公司、澳大拉西亚无线电联合公司、瑞第欧拉、瑞第欧拉R52帝国大厦型、迈克尔·波格尔、莱昂内尔·尼特、哈顿·詹姆斯、艾尔宗公司、A.G.席林公司、阿斯托公司、艾萨内、克瑞艾斯勒、臻尼斯、百夫长全电唱机、H.V.麦克凯公司、布雷布设备公司、海德利·史派勒·泰勒、麦凯-马西-哈里斯公司、弗兰克·博特里尔、大利兹拖拉机、克利夫·霍华德、旋转锄、澳大利亚自动耕耘机有限公司、旋转锄有限公司、妇女工业艺术协会、悉尼·乌尔·史密斯、《澳大利亚：国家期刊》、达尔·柯林斯、设计中心、澳大利亚商业和工业艺术家协会、澳大利亚广播委员会、日常用品设计、皇冠水晶炊具、维多利亚州政府铁路公司 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b17 | L306-L330 | 先锋汽车、霍尔登汽车、卡德威尔·维尔房车、查尔斯·金斯福德·史密斯爵士、吉姆·马克斯、南十字汽车、霍尔顿汽身制造公司、理查兹父子公司、联合汽车利益公司、史密斯和瓦丁顿公司、加勒特有限公司、路易斯·邦特、福特库普轻型皮卡、斯洛珀轿跑车、西娅·普罗克托、乔治·兰伯特、《澳大利亚艺术》、《家》（澳大利亚）、维多利亚州铁路公司、阿尔弗雷德·E.史密斯、S级机车、进步之魂列车、维勒威教练机、北美NA-16、联邦飞机公司、劳伦斯·沃克特、实验飞机部门、野鸭水上飞机、野鸭二号、澳洲野马一号、澳洲野马二号、杜冈飞机、LJW7塘鹅、澳大利亚国家航空公司 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b18 | L331-L332 | 家居空间设计标题 | 未建卡。节标题只切换主题范围，具体内容在艺术与工艺和家用设计后续小节。 |
+| ch31-b19 | L333-L352 | 塔斯马尼亚工艺品协会、新南威尔士州工艺品协会、维多利亚工艺品协会、布里斯班工艺品协会、恩格斯·科克伦、J.R.特朗森-福莱尔、澳大利亚妇女作品展览会、艾丽妮·莫特、诺拉·威斯顿、皇家艺术学院和皇家缝纫专科学校、拉斐尔前派、卢西安·亨利、梅布尔·扬、罗德尼·霍华德·奥尔索普、伊迪丝·奥尔索普、露丝·奥尔索普、罗宾·多德斯、玛丽·多德斯、大卫·琼斯百货公司、约翰·希克斯、彼尔德·沃森公司、哈里特·埃德奎斯特、墨尔本顺势疗法医院、哈罗德·德布罗恩-安尼尔、T方俱乐部、孟席斯酒店、澳大利亚咖啡厅、瓦尔特·伯利·格里芬、马里恩·马洪·格里芬、纽曼学院 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b20 | L353-L379 | 赫拉·罗伯茨、迈克尔·奥康奈尔、罗伊·德·马斯特雷、A. N. 薄文森、莫利·格雷、格雷斯兄弟公司、朱利安·阿什顿、斯图尔特-洛家具工作室、伯德金之家、伯德金之家家具展、林赛·桑德勒、阿德里安·费特、莱昂·盖勒特、亨利·佩诺、弗兰克·威茨尔、安东尼·霍登父子公司、威廉·格兰特公司、A.J.希林有限公司、弗雷德里克·沃德、罗宾·博伊德、迈尔商场、墨尔本座椅公司、袋鼠椅、澳大利亚水晶玻璃有限公司、皇冠水晶玻璃公司、嘉年华玻璃、霍夫曼、总理波特、巴克曼、马什曼兄弟、马什曼帝王艺术瓷、玛格丽特·普雷斯顿、《澳大利亚的本土艺术》、弗朗西斯·德姆罕、弗朗西斯·伯克、澳大利亚土著艺术及其应用展 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b21 | L380-L422 | 哈利·韦斯顿、韦斯顿公司、弗朗茨·约瑟夫·拉格尔、休·帕顿、帕顿广告服务、维多利亚广告研究所、史密斯与朱利叶斯工作室、哈利·朱利叶斯、巴恩斯亚麻籽油公司、劳埃德·里斯、罗兰·瓦克林、珀西·莱森、马格法斯、J. B. 戈德森、乔治·劳伦斯、雷马·贝克、詹姆斯·穆尔·阿尔德、约翰·帕斯莫、阿尔伯特·柯林斯、阿列克·萨斯、珀西·皮克尔斯、W.E. 罗伯茨、卡特·帕特森广告公司、琼斯和贾丁公司、瓦尔特·贾丁、《澳大利亚之星》、东方蒸汽航运公司、耐力服装公司、詹姆斯·诺斯菲尔德、诺斯菲尔德工作室、澳大利亚国家旅游协会、佩拉科·比尔、穆尔格·弗雷德、帕特里夏·塔克韦尔、斑比·史密斯、悉尼艺术学校、墨尔本艺术培训学院、莱申·怀特商业艺术学校、莱申·怀特、吉奥·查班 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b22 | L423-L434 | 威廉·拉姆齐、鹬鸵鞋油、杰科鞋油、内陆型商标、土著涂料公司、瓦克有限公司 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b23 | L435-L465 | 哈罗德·克拉普、格特·赛尔海姆、珀西·特洛姆普、吉尔斯和理查兹、水牛山国家公园、格兰扁山脉、大堡珊瑚礁、蓝山脉、道格拉斯·安南德、理查德·贝克、罗伯特·柯蒂斯、约翰·古德希尔、弗雷德·格雷、约翰·特雷弗·格雷、哈利·凯利、查尔斯·梅雷、拉斐尔·鲁塞尔、罗纳德·斯卡特、《徒步旅行》、哈罗德·卡斯奈、马克斯·杜培、查尔斯·福尔摩斯、罗伊·邓斯坦、吉利安·巴恩斯 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b24 | L466-L504 | 《孤独之手》、《史密斯周报》、公报公司、诺曼·林赛、莱昂内尔·林赛、鲁比·林德、路易斯·拉德、大卫·索特、弗兰克·马洪、弗雷德·雷斯、比利·蓝戈姆、鲁比·温克勒、梅·吉布斯、桉树坚果宝宝、《围兜和泡泡》、《悉尼邮报》、多萝西·弗莱伊、G.H.布朗、塞西尔·哈特、采矿工卡通形象、斯坦·克罗斯、《你和我》、《威利和上校》、弗兰克·唐恩、乔·强森、悉德·米勒、乔治·菲内、查尔斯·哈利特、维吉尔·蕾莉、维吉尔女孩、莫莉·霍斯曼、琼·莫里森、《喜剧澳大利亚人》、《澳洲人》、《每月笑料》、《澳大利亚妇女之镜》、《澳大利亚女性周刊》、《女性世界》、梅布尔·利斯、旺达·拉德福、奥利夫·克兰、哈尔·默萨姆、伊莱恩·哈克斯顿、《男人》、阿诺德·金格里奇、《朋友》、《彗星》、《十字路口》、安格斯和罗伯逊、霍索恩出版社、哈塞尔出版社、格林出版社、皮尔斯·格林、澳大利亚限量版发行协会、传奇出版社、约翰·布拉肯、范芙洛利克出版社、厄休拉·普朗斯特、《萨沃伊》 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b25 | L505-L516 | 布里斯班中央技术学院、杰夫·柯林斯、W.H.史密斯父子出版社、戈登·安德鲁斯、AWA收音机设计、现代工业艺术和纪实摄影展 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b26 | L517-L537 | 1937年巴黎国际艺术和技术展览、史蒂芬森、特纳、约翰·奥尔德姆、哈罗德·克兰茨、油毡浮雕海报技术、奥尔德姆出版公司、共产党工人艺术协会、1928年科隆新闻展览、悉尼海港大桥照片、罗塞尔·罗伯茨、罗伯特·E.科茨、Illuvision发明、新西兰百年国际展览 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b27 | L538-L549 | 新西兰自由党、理查德·约翰·塞登、新西兰改革党、W.A.马西、迈尔斯·费尔彭、毛利土地法、青年毛利党、特奥特学院 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b28 | L550-L606 | 道格拉斯·劳埃德·詹金斯、伊迪丝·芬顿、玛莎·布坎南、赛拉·比瑟姆、雅各布·赫伯利、特·阿提·阿瓦部落、1906年新西兰国际展览、道尔顿、国家电力工程公司、特穆卡烟草罐、汤森·加利克、古斯塔夫·斯蒂克利、使命风格、特恩布尔和琼斯、艺术灯饰、詹姆斯·沃尔特·查普曼-泰勒、吕本·瓦茨、纳皮尔、乔治·沃克、伊甸园电镀公司、麦克斯金父子公司、新西兰陶器公司、新西兰绝缘子、阿波利克公司、皮尔斯飞行器、罗伯特·J.迪奇、邮票贩卖机、欧内斯特·戈德沃德、南国自行车工厂、雀鹰牌自行车、戈德沃德汽化器公司、新西兰和南海国际展览会、埃德蒙·安斯科姆、《现代工业的发展》、OK干墙系统、节日大厅、新西兰工党、1936年工业效率法、工业局、新西兰挤奶机、新西兰铁道部马克杯、科利尔和比尔、领跑者收音机、ZC1野外收音机、阿克拉德无线电公司、基思·马斯登、百年纪念塔、英国法院展馆 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b29 | L607-L608 | 平面设计标题 | 未建卡。节标题只切换主题范围，具体内容在杂志报纸图书出版和海报广告后续小节。 |
+| ch31-b30 | L609-L624 | 《新西兰画刊》、特雷弗·劳埃德、《新西兰图形》、《新西兰先驱报》、《奥克兰周报》、《每周新闻》、弗朗西斯·霍奇金斯、安德鲁·肯纳威·亨德森、《周刊》、《乐趣》、《明天》、A.H.里德公司、A.W.里德公司、罗伯特·罗瑞、《凤凰》、奥克兰大学、罗恩·霍洛维、《鹬鸵》、独角兽出版社、R.A.K.梅森、弗兰克·萨格森、罗德里克·芬利森、格里芬出版社、《天空是一个帽贝》、A.R.D.费尔本、詹姆斯·乔伊斯、《芬尼根守灵夜》、丹尼斯·格洛弗、卡克斯顿俱乐部出版社、卡克斯顿出版社、坎特伯雷大学、利奥·本斯曼、手工出版社、诺埃尔·霍格 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b31 | L625-L649 | 卡克斯顿印刷公司、克拉克和马修森、政府印刷厂、铁路工作室、政府旅游部门、怀托莫溶洞、库克山、瓦纳卡湖、峡湾、伊拉姆艺术学校、斯坦利·戴维斯、埃德加·洛维尔-史密斯、弗朗茨约瑟夫冰川、旅游和宣传部、电影工艺有限公司、国家电影部门、乔治·布里奇曼、伦纳德·米切尔、政府国家宣传工作室、马库斯·金、爱德华·弗里斯特罗姆、A.H.麦森吉尔、约瑟夫·莫兰、彼得·麦金太尔、箭牌雨衣、虎牌茶叶、E.F.钱德勒公司、戴维·佩恩、起亚奥卡姆果酱、提基培根 | 有准入对象。列明可独立定位的对象。 |
+| ch31-b32 | L650-L651 | 参考文献总标题 | 未建卡。书目区总标题，具体内容在 b33-b41。 |
+| ch31-b33 | L652-L665 | 参考文章 | 未建卡。期刊文章著录只作为研究入口，按手册不建知识元卡。 |
+| ch31-b34 | L666-L667 | 图书总标题 | 未建卡。书目区总标题，具体内容在 b35-b39。 |
+| ch31-b35 | L668-L727 | 加拿大图书 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch31-b36 | L728-L741 | 加拿大图书续 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch31-b37 | L742-L801 | 澳大利亚图书 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch31-b38 | L802-L826 | 澳大利亚图书续 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch31-b39 | L827-L848 | 新西兰图书 | 未建卡。西文书目著录，只给作者、书名、出版项，不建知识元卡。 |
+| ch31-b40 | L849-L887 | 著作章节 | 未建卡。书中章节著录只作为研究入口，按手册不建知识元卡。 |
+| ch31-b41 | L888-L896 | 论文 | 未建卡。论文著录只作为研究入口，按手册不建知识元卡。 |
+
+### 去重保留
+
+- L27 密斯·凡·德·罗。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L27 赫尔曼米勒公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L27 吉尔伯特·罗德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L45 埃米尔·雅克·鲁尔曼。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L77 罗伊克罗夫特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L77 埃尔伯特·哈伯德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L83 爱德华·伯恩-琼斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L83 威廉·莫里斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L83 瓦尔特·克兰。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L109 马西-哈里斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L109 国际收割机。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L113 亨利·福特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L123 加拿大太平洋铁路。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L146 亚历山大·格雷厄姆·贝尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L148 柯蒂斯-莱特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L150 格伦·柯蒂斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L150 柯蒂斯飞机和汽车公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L166 多伦多工业展览会。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L168 1939年纽约世界博览会。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L176 麦肯公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L184 A.M.卡桑德尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L190 多伦多石印公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L208 爱德华·约翰斯顿。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L208 埃里克·吉尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L208 威廉·阿迪森·道维金斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L226 肯尼斯·休史密斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L228 汤姆·普维斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L236 芝加哥世纪进步展会。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L238 汤姆·霍尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L240 约瑟夫·宾德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L240 E.麦克奈特·考夫。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L272 美国通用电气公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L276 荷兰飞利浦公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L284 阳光收割机。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L299 赫伯特·里德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L299 《艺术与工业》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L299 设计工业协会。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L310 克莱斯勒气流车。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L323 尼格尔·格雷斯利。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L335 吕西安·迪钱尼克斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L335 约翰·拉斯金。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L347 布莱迈尔·扬。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L351 弗兰克·劳埃德·赖特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L355 雷蒙德·麦克格拉斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L361 马塞尔·布鲁尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L365 澳大利亚玻璃制造有限公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L365 雷内·拉利克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L386 路德维希·霍尔温。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L437 弗兰克·皮克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L468 《公报》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L468 J.F.阿奇博尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L470 威尔·布拉德利。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L483 悉尼技术学院。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L493 《时尚》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L493 《时尚芭莎》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L495 乔治·勒佩普。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L495 埃尔泰。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L501 《时尚先生》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L501 辛西姆·坎贝尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L503 《黄皮书》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L503 奥布里·比尔兹利。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L513 伦德·汉弗莱斯画廊。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L525 厄尔·李兹斯基。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L525 赫伯特·拜耶。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L525 沃特·格罗皮乌斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L577 理查德·皮尔斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L611 《新西兰平面和女性期刊》。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L615 惠特康姆和汤姆斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。

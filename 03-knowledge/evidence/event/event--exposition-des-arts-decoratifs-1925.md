@@ -1,0 +1,5 @@
+# 证据：1925年巴黎艺术装饰博览会
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-event--exposition-des-arts-decoratifs-1925-001 | units/events/event--exposition-des-arts-decoratifs-1925 | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L31 | 大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

@@ -1,0 +1,5 @@
+# 证据：德兰士瓦陶瓷工作室
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--transvaal-pottery-studio-001 | units/institutions/institution--transvaal-pottery-studio | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L258 | 1925年的巴黎装饰艺术博览会结束后，犹太移民海曼·奥斯波瓦特（Hyman Ospovat，生卒不详）于1903年在开普敦成立了杜洛斯（Duros）公司，开始生产具有装饰的艺术家具。然而，与巴黎不同的是，杜洛斯公司采用批量生产，并以较低的价格提供。其产品覆盖面很广，诸如休闲室全套家具、茶水推车、边桌、餐厅全套家具、餐边柜、卧室全套家具、鸡尾酒柜及照明灯具等。为了迎合南非市场对大体量家具的青睐，尽管杜洛斯公司的设计做出了明显的变化，但其设计资料是衍生或改编自巴黎的。因此，杜洛斯公司的生产线在设计创新方面没有突出的成就，而更多证明了南非在大规模现代化生产方面所做出的努力。1925年由马乔里·约翰斯通（Marjorie Johnstone，生卒不详）和格拉迪斯·肖特（Gladys Short，生卒不详）成立的德兰士瓦陶瓷工作室的作品，更为明显地体现了对装饰艺术风格的原创改造。约翰斯通和肖特都曾在德班与约翰·亚当斯（生卒不详）一起学习，三人都毕业于伦敦皇家艺术学院。陶瓷工作室制作有瓷砖、建筑陶器、纪念性雕塑、花瓶和餐具。深绿色是一种受欢迎的颜色。正如迪波提·巴贾特（Dipti Bhagat）指出的，陶瓷工作室的开办不是件容易的事，因为陶艺家必须与大部分南非富人首选的外国奢侈品竞争。一直活跃至1942年，由于员工流失以及难以获取进口黏土、釉料等方面的问题，工作室被出售。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

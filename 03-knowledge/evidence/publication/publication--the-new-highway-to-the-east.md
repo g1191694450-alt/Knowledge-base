@@ -1,0 +1,5 @@
+# 证据：《新公路向东》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--the-new-highway-to-the-east-001 | units/publications/publication--the-new-highway-to-the-east | 描述与知识主体 | 2015-margolin-world-design-history | full-ch14.md L102,L106 | 加拿大太平洋铁路公司（CPR）在铁路还没有在1885年竣工之前就已开始培植其宣传计划。该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的，这个美国人在1882年成为公司的总经理，而后在1888年成为其总裁。范·霍恩很早就将这条铁路预想为发展加拿大旅游业的庞大计划的核心内容。这是一个系统工程，意在将铁路旅行、海上旅行、饭店以及在该国西部创建国家公园的计划联结在一起。<br>范·霍恩本人领导了铁路公司最初的广告宣传，以招揽乘客。他投资报刊广告、海报以及宣传手册。为了完成这项工作，他雇用了商业艺术家，这些人对于排字、插图和包括平版印刷在内的复制技术都得心应手。他还聘请画家画出火车车窗外的风景。第一批宣传推广资料中有一篇文章，名为《新公路向东：越过加拿大的高山，草原与河流》（The New Highway to the East: Across the Mountains, Prairies and Rivers of Canada），妙笔生花地记述了加拿大风光的绮丽壮美，精雅的黑白插图与之相得益彰。范·霍恩本打算亲自写这篇文章的。早期的招贴提供列车时刻表并遵循传统，以垂直格式将金属和木质字体一行接一行地排好。印刷技术往往是凸版印刷和铜版或钢版的结合。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

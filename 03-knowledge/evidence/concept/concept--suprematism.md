@@ -1,0 +1,5 @@
+# 证据：至上主义
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-concept--suprematism-001 | units/concepts/concept--suprematism | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L84, L88 | 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。典型的至上主义画作就是他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形。对于马列维奇来说，黑方块代表“零度作画”，它是一种纯粹的感觉呈现，而不是自然或是社会的视觉化。对他来说，至上主义是一种用紧凑的形式将抽象的彩色图形组合成图案的艺术语言。<br>利西茨基加入了马列维奇组建的小组“新艺术拥护者”。正如宣言中写的，该小组的目标是创建生活与工程的图形而不仅仅是作画。马列维奇和他的学生应用利西茨基的形式语言设计了《发言人的论坛报》（Speakers' Tribunes）的封面，甚至还有维特伯斯克一列公共电车的侧面图案。在罗斯塔通讯社位于斯摩棱斯克（Smolensk）附近的一个办事处的海报中，一个军队的招募海报应用了马列维奇的至上主义形式语言，附文“你为前线做了什么？”（What have you done for the front?）。利西茨基在1920年的海报《红色的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）中采用了一种更具体的至上主义语言变体。尽管可把海报看作代表红军的楔子穿透象征红军对手白军的白色圆形区域，但这还是不能有效地将含意传达给广大群众，他们往往更习惯基于现实主义的想象。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

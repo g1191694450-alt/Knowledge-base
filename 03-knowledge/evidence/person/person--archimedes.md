@@ -1,0 +1,7 @@
+# 证据：阿基米德
+
+- ku_id：`units/persons/person--archimedes`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--archimedes-001 | units/persons/person--archimedes | 机械研究 | 2015-margolin-world-design-history | full-ch03.md L48 | 尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。他们制造了如齿轮、螺丝及杠杆等基础机械装置，并在随后几个世纪中用于各种机器。拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管。当热水顺着管道流入球体中，蒸汽从喷嘴中喷出，产生助推力并使得球体滚动（图3.03）。许多学者认为希罗的汽转球就是早期蒸汽机。 | source_claim | book_2015-margolin-world-design-history | 2026-12-07 |

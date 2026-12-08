@@ -1,0 +1,73 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch09",
+  "title": "第9章 博览会时代：英国（1830—1900）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch09.md",
+  "source_sha256": "0ae55097eb883a970721d19ec6e00a88e1fda3cc005d278019bf936f4c5f9b5e",
+  "lines": 1320,
+  "non_empty": 1298,
+  "blocks": 23,
+  "status": "completed",
+  "created": "2026-12-06",
+  "stage": "全量精跑补跑：标题块反向核查",
+  "counts": {
+    "blocks_read": 17,
+    "blocks_no_candidate": 6,
+    "blocks_pending": 0,
+    "semantic_units": 36,
+    "candidates": 60,
+    "admit": 50,
+    "pending": 0,
+    "reject": 10,
+    "applied": 50,
+    "new_cards": 0,
+    "merged_into_existing": 2
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch09.md",
+      "sha256": "sha256:0ae55097eb883a970721d19ec6e00a88e1fda3cc005d278019bf936f4c5f9b5e"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch09.md"
+    ]
+  },
+  "input_fingerprint": "sha256:266b0df0ea0b15e994056141a8beceb463571e1c29e09a818176fced88b1e1ee",
+  "coverage": {
+    "source_blocks_total": 23,
+    "source_blocks_reviewed": 23,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1320,
+    "scope_lines_reviewed": 1320
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:01ce848199281d420ec1f82a7fd8e2d1e5c68fb8b76e403faea1cc45bc7e5933",
+    "semantic-units.jsonl": "sha256:fbfaed7df5d7b32194e4d19efd9c022cf05a22bae3f978de5f71cfec60b06bfd",
+    "candidate-ledger.jsonl": "sha256:29a3875ce30121817ae291a9817b434e374d4e576f104d185b24a952624bccf8",
+    "summary.md": "sha256:6da62e167e8d60078c064a562cc092e0d6c8efa442cf7346beb9298dfc902a76"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:266b0df0ea0b15e994056141a8beceb463571e1c29e09a818176fced88b1e1ee",
+    "omission_count": 0,
+    "acceptance_boundary": "沿用既有章覆盖记录。按原文标题逐块反查来源图及候选，复读未准入空块及补登涉及的段落。仅核对本地转写。"
+  },
+  "profile": "compact-v4",
+  "batch_followup": {
+    "new_cards": 0,
+    "current_cards": 107,
+    "without_ku": 6,
+    "date": "2026-12-08"
+  }
+}

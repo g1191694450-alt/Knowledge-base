@@ -1,0 +1,7 @@
+# 证据：河畔印刷所
+
+- ku_id：`units/institutions/institution--riverside-press`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--riverside-press-001 | units/institutions/institution--riverside-press | 隶属；用人 | 2015-margolin-world-design-history | full-ch13.md L770 | 1896年，罗杰斯来到河畔印刷所，它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司，他在那儿开始了书籍设计师的生涯。在印刷公司，他们给予他很大的自由，去发挥他自己的想法。他专攻有限的版次。罗杰斯并没有建立某种重复的特有版式，他每本书的设计都有所不同，他要考虑每一册书哪种字体、尺寸、纸张、装饰风格和装订方式更加适合。他最终涉及字体设计。他的第一种字体是蒙台涅（1901年），是为16世纪法国散文家米歇尔·德·蒙台涅（Michel de Montaigne）的散文集所设计，其依据是15世纪尼古拉斯·詹森（Nicolas Jenson）的一种字体。今天，罗杰斯会被认为是一位传统主义者，由于他信奉视觉外观，溯源法国和威尼斯，但他书籍设计中的平衡、比例和秩序是超乎于历史风格的界限的。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

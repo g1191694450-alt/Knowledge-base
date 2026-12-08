@@ -1,0 +1,79 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch19",
+  "title": "第19章 第一次世界大战（1914—1918）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch19.md",
+  "source_sha256": "3064decca23f2723dea986ef4b8d11e1c7fe1608abec6f92e91e529ed7897a4b",
+  "lines": 125,
+  "non_empty": 66,
+  "blocks": 11,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 5,
+    "blocks_no_candidate": 6,
+    "blocks_pending": 0,
+    "semantic_units": 5,
+    "candidates": 60,
+    "admit": 43,
+    "pending": 0,
+    "reject": 17,
+    "applied": 43,
+    "new_cards": 0,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch19.md",
+      "sha256": "sha256:3064decca23f2723dea986ef4b8d11e1c7fe1608abec6f92e91e529ed7897a4b"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch19.md"
+    ]
+  },
+  "input_fingerprint": "sha256:b8db2b0d733cbc9f0f9a23e949039e10c0df619f71135f68ab48a31dd7ef741a",
+  "coverage": {
+    "source_blocks_total": 11,
+    "source_blocks_reviewed": 11,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 125,
+    "scope_lines_reviewed": 125
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e63c5e3c89bd3e890645e628ddf459789ba33d8baaa6147d7a51fd0005234916",
+    "semantic-units.jsonl": "sha256:92391ef90ddb6f4efad2629e296bdaa9309163127c8200a9a4dff715cf75e997",
+    "candidate-ledger.jsonl": "sha256:d994bf7d7d4929d20def871b85da59d84127dad55799189d80eee83acb7a50f3",
+    "summary.md": "sha256:d34da37a067bf055cd5f928f126d3fe50b4397362366602e5406a8427bb09345"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:b8db2b0d733cbc9f0f9a23e949039e10c0df619f71135f68ab48a31dd7ef741a",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "reverse_audit": {
+    "new_cards": 5,
+    "current_cards": 52,
+    "without_ku": 6,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 0,
+    "current_cards": 52,
+    "without_ku": 6,
+    "date": "2026-12-08"
+  }
+}

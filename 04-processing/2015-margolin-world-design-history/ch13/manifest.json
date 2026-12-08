@@ -1,0 +1,74 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch13",
+  "title": "第13章 美国工艺美术运动（L151–L343 定向重跑）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch13.md",
+  "source_sha256": "2a534f8bb1d2ea2306f8094a7225efef43c30d898052e5a52e0f104e66e7f986",
+  "lines": 1061,
+  "non_empty": 569,
+  "blocks": 31,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 23,
+    "blocks_no_candidate": 8,
+    "blocks_pending": 0,
+    "semantic_units": 26,
+    "candidates": 262,
+    "admit": 262,
+    "pending": 0,
+    "reject": 0,
+    "applied": 262,
+    "deferred": 0,
+    "new_cards": 2,
+    "merged_into_existing": 39
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch13.md",
+      "sha256": "sha256:2a534f8bb1d2ea2306f8094a7225efef43c30d898052e5a52e0f104e66e7f986"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch13.md"
+    ]
+  },
+  "input_fingerprint": "sha256:04e217b69c984d506c8eddad7305a80eb340d2d66147425a00dc1c356e1dc956",
+  "coverage": {
+    "source_blocks_total": 31,
+    "source_blocks_reviewed": 31,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1061,
+    "scope_lines_reviewed": 1061
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:0a88908364bd47e604da59a106d9102c1c57f448e94e10563d0f0e9155a14e91",
+    "semantic-units.jsonl": "sha256:1643c6428e1be5719ad53bb8ac9110c40035e467c2cf50b582569d40cebde037",
+    "candidate-ledger.jsonl": "sha256:a70827b084a76e4702b018c7341444d9cd340ebe4b3a4564efa57a5e57e10653",
+    "summary.md": "sha256:03bcb389983ec43d8f84a0ae61f2abd44ca58843caaf54eb710948c6873a2cc4"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:04e217b69c984d506c8eddad7305a80eb340d2d66147425a00dc1c356e1dc956",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "deep_rerun": {
+    "new_cards": 2,
+    "current_cards": 260,
+    "without_ku": 8,
+    "date": "2026-12-08"
+  }
+}

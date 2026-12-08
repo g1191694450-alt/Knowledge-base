@@ -1,0 +1,7 @@
+# 证据：韦赛德印刷所
+
+- ku_id：`units/institutions/institution--wayside-press`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--wayside-press-001 | units/institutions/institution--wayside-press | 创建；出版物；结局 | 2015-margolin-world-design-history | full-ch13.md L851 | 1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德，在那里，他继续着自由设计师的工作，为自行车、报纸和成药的生产商们创作招贴和其他平面作品。一年以后，他创立了韦赛德印刷所，这或许是受了威廉·莫里斯的凯姆斯科特印刷所的启发。印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)，布拉德利为这本刊物做了一切：编辑、设计、插图，有时甚至会为其撰文。在马萨诸塞时，他为斯特拉斯莫尔纸业有限公司设计了一本样书，在这本书的设计中，他回到了北美殖民地样式。这本书选用了卡斯隆字体以及早期的小册子装饰，他以前在波士顿公立图书馆的殖民地印刷收藏中研习过这种风格。1898年，韦赛德印刷所处于财政困境，于是布拉德利进入了他在纽约的艺术指导和设计师生涯的一个新的、更为商业化的阶段。他仍旧对北美殖民地样式感兴趣，这体现在他为美国字体创建者公司设计的一系列《美国小册子》（American Chap Books）上，这套书正是为了展示他为其设计的字体、装饰以及插图。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

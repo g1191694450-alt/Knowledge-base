@@ -1,0 +1,5 @@
+# 证据：菲亚特力士火柴
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--fiat-lux-001 | units/institutions/institution--fiat-lux | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L569 | 毛里西奥·布哈兹（Mauricio Bünhaeds）是巴西早期的包装设计师之一，他于1889年从维也纳来到巴西，并且在圣保罗工作。在巴西，他和前文提及的卫兹弗罗格印刷公司建立了合作关系。在里约热内卢，由企业家雷蒙多·奥托尼·德·卡斯特罗·玛雅（Raymundo Ottoni de Castro Maya）创办的哥伦布印刷公司（Estamparia Colombo）公司为许多企业设计了平版印刷标签和包装，当然其中也包括为卡斯特罗·玛雅自己的卡里奥卡（Carioca）椰子油所设计的标志性罐头商标。在这一时期，比较独特的包装设计是由苏萨克鲁兹香烟公司（Souza Cruz Cigarette Company）制造的不同品牌的香烟。这家公司不仅考虑到了包装还考虑到了品牌的名称，并且可能还是第一个以女人的名字来命名的香烟品牌。达利拉（Dalila）香烟的平版印刷包装上，是一位身着半透明衣服的女人，懒散地躺在一把躺椅上，手里拿着一支烟。在达利拉香烟品牌获得成功之后，该公司又推出了以其他女人的名字命名的香烟品牌——莎乐美（Salomé）、玛丽（Marly）、奥德特（Odette）、塞尔玛（Selma）、戴安娜（Diana）和约兰达（Yolanda），而达利拉可能是其中最成功的。这个品牌可能是那些品牌中最成功的。其他著名的包装设计，有的也具有一些颇具特色的商标形象，主要是为菲亚特力士（Fiat Lux）火柴、杜晨（Duchen）饼干、明南科拉（Minancora）软膏和牛奶女孩（Leite Moça）炼乳等品牌设计的。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

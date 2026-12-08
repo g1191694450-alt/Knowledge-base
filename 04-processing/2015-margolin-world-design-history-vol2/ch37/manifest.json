@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch37",
+  "title": "第37章 二战时期",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch37.md",
+  "source_sha256": "9630864e5574c29f8e4cda07a3e6255aa1ed38d821b1c6c3a1c05d6bd62dcfdb",
+  "lines": 877,
+  "non_empty": 465,
+  "blocks": 36,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 23,
+    "blocks_no_candidate": 13,
+    "blocks_pending": 36,
+    "semantic_units": 36,
+    "candidates": 562,
+    "new_cards": 458,
+    "admit": 458,
+    "reject": 104,
+    "applied": 458
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch37.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch37.md",
+      "sha256": "sha256:9630864e5574c29f8e4cda07a3e6255aa1ed38d821b1c6c3a1c05d6bd62dcfdb"
+    }
+  ],
+  "input_fingerprint": "sha256:6da7bed2e0754a5de7a001b7f73ef65c2d3146b705039582bbb43907fb470431",
+  "coverage": {
+    "source_blocks_total": 36,
+    "source_blocks_reviewed": 36,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 877,
+    "scope_lines_reviewed": 877
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f6d8d99e03ae8abba5e1d385772b3877b402a92bc23ee00bbb49867f0873e70d",
+    "semantic-units.jsonl": "sha256:3b8742a3e57d26fd93394d01633da6241921169bd8401249faf9ce8a91640ce9",
+    "candidate-ledger.jsonl": "sha256:03d7905be46f382fca2baee6dcdc061958b566f504799a2f1d0837db2bbdf626",
+    "summary.md": "sha256:52f755568129b4daa80e2f8f5c985d56df641cddb23ea72a8de2937e32f42c46"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:6da7bed2e0754a5de7a001b7f73ef65c2d3146b705039582bbb43907fb470431",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

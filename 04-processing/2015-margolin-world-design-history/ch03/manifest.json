@@ -1,0 +1,81 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch03",
+  "title": "第3章 古典时期和早期拜占庭",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch03.md",
+  "source_sha256": "cfa5c86df79fbfdd5733e458f63e993a7bffccde1513228eeb2671e0409916f2",
+  "lines": 182,
+  "non_empty": 98,
+  "blocks": 18,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "全量精跑补跑：标题块反向核查",
+  "counts": {
+    "blocks_read": 18,
+    "blocks_no_candidate": 2,
+    "blocks_pending": 0,
+    "semantic_units": 17,
+    "candidates": 52,
+    "admit": 50,
+    "pending": 0,
+    "reject": 2,
+    "applied": 50,
+    "new_cards": 4,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch03.md",
+      "sha256": "sha256:cfa5c86df79fbfdd5733e458f63e993a7bffccde1513228eeb2671e0409916f2"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch03.md"
+    ]
+  },
+  "input_fingerprint": "sha256:63a21a0ca4244728e5ee54850297b81e245d85df2f5971f0fcdbc795b0e605f8",
+  "coverage": {
+    "source_blocks_total": 18,
+    "source_blocks_reviewed": 18,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 182,
+    "scope_lines_reviewed": 182
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e87520c3d3fd050b4c30b03ec3aca1a24e1f130472c6c8c789e85c2bd9112b5c",
+    "semantic-units.jsonl": "sha256:e5e49bef0f176b2fae6035a9fcd1d0107b8d07b9945bc9e298a62c1df0484c85",
+    "candidate-ledger.jsonl": "sha256:41c10b535e1dee22ed57452a330275ff83f460a49b1b966cc5f0c5b76b867e70",
+    "summary.md": "sha256:296531dcc8ef7c32f1db2a83d5de5021fc07d960ee5aba0747324321037c960c"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:63a21a0ca4244728e5ee54850297b81e245d85df2f5971f0fcdbc795b0e605f8",
+    "omission_count": 0,
+    "acceptance_boundary": "沿用既有章覆盖记录。按原文标题逐块反查来源图及候选，复读未准入空块及补登涉及的段落。仅核对本地转写。"
+  },
+  "profile": "compact-v4",
+  "reverse_audit": {
+    "new_cards": 4,
+    "current_cards": 50,
+    "without_ku": 2,
+    "date": "2026-12-08"
+  },
+  "batch_1_review": {
+    "full_source_han": 9013,
+    "body_han": 8579,
+    "included_blocks": 16,
+    "added_cards": 4,
+    "chapter_cards": 50,
+    "active_cards": 50
+  }
+}

@@ -1,0 +1,5 @@
+# 证据：路易吉·戴尔蒙提·卡索尼
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--luigi-dalmonte-casoni-001 | units/persons/person--luigi-dalmonte-casoni | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L333 | 布卡赛尔和其他有很多客户的海报艺术家常常在米兰为数众多的工作室工作。布卡赛尔最初在阿方斯·毛赞（Alphonse Mauzan）的工作室工作，接着转去ACTA工作室。“印刷车间的回忆”（The Officine Grafiche Ricordi）是这些工作室中最老的之一，创建于20世纪初，擅长海报和乐谱的设计和平版印刷。第一次世界大战之后，马戈工作室成为了最大的广告海报制造商之一。其他工作室还包括：由安吉西亚·格若斯-莫提和海报艺术家马里奥·格若斯（Mario Gros）联合创立的UPI、皮罗凡诺图形艺术（Arti Grafiche Pirovano）和IMA（“理想方法艺术”Idea Method Art）。这些工作室擅长设计，有时也印刷广告招贴和其他商业艺术，但是还有其他一些人想要将更科学的美国广告风格引入意大利。他们以广告代理公司的称呼替代了平面艺术工作室，因为他们进行整体策划而不是单独的平面设计，这些公司包括ACME-戴尔蒙提广告公司（ACME-Dalmonte agency），它是第一所也可能是最重要的一家，1922年由前插图画家、平面艺术家路易吉·戴尔蒙提·卡索尼（Luigi Dalmonte Casoni, 1881—1966）创建，他曾经短暂地在纽约的广告公司工作过。还有巴尔扎-瑞斯（Balza-Ricc），1931年由吉乌里奥·瑞斯阿迪（Giulio Ricciardi，生卒不详）和米兰“文艺复兴”商场广告部的前领导皮埃尔·路易吉·巴尔扎雷蒂（Pier Luigi Balzaretti，生卒不详）创建。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

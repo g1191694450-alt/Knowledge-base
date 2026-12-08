@@ -1,0 +1,616 @@
+# 第37章 二战时期
+
+来源注册阶段（2026-12-08）：转录、图片与 PDF 原件已入库；共 36 个逐行块，覆盖 877 行，尚未进行候选决策。
+
+## 逐块核查与建卡（2026-12-08）
+
+按原文标题与 36 个历史区块逐块复核，新增 **458** 张卡、证据 458 份，新增关系 0 条。
+
+### 新增卡
+
+- 日本帝国陆军（L304），institution--imperial-japanese-army。
+- 日本帝国海军（L304），institution--imperial-japanese-navy。
+- 大阪军火库（L306），institution--osaka-arsenal。
+- 陆军技术局（L306），institution--army-technical-bureau。
+- 阿里萨卡·纳利亚吉拉（L306），person--nariakira-arisaka。
+- 三八式步枪（L306），work--type-38-rifle。
+- 南阜十四式手枪（L312），work--type-14-pistol。
+- 南阜基次郎（L312），person--kijiro-nambu。
+- 南阜武器制造公司（L312），institution--nambu-arms。
+- 哈拉·托米奥（L316），person--tomio-hara。
+- 87式坦克（L318），work--type-87-tank。
+- 89式中型坦克（L318），work--type-89-tank。
+- 95式坦克（L318），work--type-95-tank。
+- 97式坦克（L318），work--type-97-tank。
+- 诺门罕战役（L318），event--battles-of-khalkhin-gol。
+- SP霍罗自行火炮（L320），work--sp-ho-ro。
+- 三菱A6M零式战斗机（L324），work--mitsubishi-a6m-zero。
+- 堀次弘郎（L324），person--jiro-horikoshi。
+- 超硬铝（L324），concept--super-duralumin。
+- 川崎飞机公司（L326），institution--kawasaki-aircraft。
+- 川崎Ki-45屠龙（L326），work--kawasaki-ki-45。
+- 川崎Ki-48（L326），work--kawasaki-ki-48。
+- 横须贺海军航空技术厂（L326），institution--yokosuka-naval-air-technical-arsenal。
+- MXY-7自杀式攻击机（L332），work--mxy-7-ohka。
+- 大田三郎（L332），person--mitsuo-ohta。
+- 神风特攻队（L332），institution--kamikaze。
+- 三木（L336），person--kiyoshi-miki。
+- 大政翼赞会文化部（L336），institution--iraa-cultural-department。
+- 国内统一服装（L338），work--national-uniform-japan。
+- 柳成泽（L344），person--soetsu-yanagi。
+- 民艺运动（L344），concept--mingei。
+- 日本民间工艺美术协会（L344），institution--jingi-kai。
+- 新民艺（L344），concept--shin-mingei。
+- 本地手工艺品促进协会（L344），institution--local-craft-promotion-association。
+- 工艺美术研究所（L346），institution--crafts-research-institute。
+- 简约而健康的物品竞赛（L346），event--simple-and-healthy-objects-competition。
+- 高岛屋（L346），institution--takashimaya。
+- 国内家居用品展览会（L346），event--domestic-household-goods-exhibition。
+- 大岛优子菊池（L346），person--yuko-kikuchi。
+- 卡瓦伊藤次郎（L348），person--kanjiro-kawai。
+- 日本竹床制造有限公司（L348），institution--japan-bamboo-furniture。
+- 皇民化政策（L350），concept--kominka。
+- 竹躺椅（L357），work--bamboo-chaise-perriand。
+- 传统—选择—创造展览（L360），event--tradition-selection-creation-exhibition。
+- 卡苏米·玛萨鲁（L360），person--masaru-katsumi。
+- 肯莫奇·伊萨穆（L360），person--isamu-kenmochi。
+- 人机工程学（L366），concept--ergonomics。
+- 系统理论（L366），concept--systems-theory。
+- 乔治·C.马歇尔（L372），person--george-marshall。
+- 陆军地面部队（L372），institution--army-ground-forces。
+- 陆军航空队（L372），institution--us-army-air-forces。
+- 陆军服务队（L372），institution--army-service-forces。
+- 船舶局（L372），institution--bureau-of-ships。
+- 航空局（L372），institution--bureau-of-aeronautics。
+- 军械局（L372），institution--bureau-of-ordnance。
+- 海军飞机工厂（L372），institution--naval-aircraft-factory。
+- 军械部（L374），institution--ordnance-department。
+- 布里恩·萨默维尔（L376），person--brehon-somervell。
+- 军队供应计划处（L376），institution--asp。
+- 供应管理系统（L378），work--supply-management-system。
+- 长表单（L378），work--long-form。
+- 伯纳德·巴鲁克（L380），person--bernard-baruch。
+- 战时生产委员会（L382），institution--war-production-board。
+- 唐纳德·纳尔逊（L384），person--donald-nelson。
+- 斯蒂庞克（美国）（L386），institution--studebaker-us。
+- 诺斯罗普（L386），institution--northrop。
+- 波音（L386），institution--boeing。
+- 洛克希德（L386），institution--lockheed。
+- 格鲁曼（L386），institution--grumman。
+- 道格拉斯（L386），institution--douglas-aircraft。
+- 纳什·凯尔文纳（L386），institution--nash-kelvinator。
+- 雷明顿兰德（L386），institution--remington-rand。
+- 威洛飞机制造厂（L388），institution--willow-run。
+- B-24解放者（L388），work--b-24-liberator。
+- 亨利·凯泽（L390），person--henry-kaiser。
+- 自由舰（L390），work--liberty-ship。
+- 胡佛大坝（L390），work--hoover-dam。
+- 威利斯吉普车（L396），work--willys-jeep。
+- 班塔姆（L398），institution--bantam。
+- 威利斯（L398），institution--willys-overland。
+- 卡尔·普洛斯特（L398），person--karl-probst。
+- M2坦克（L408），work--m2-tank。
+- M3坦克（L408），work--m3-tank。
+- 斯佩里（L408），institution--sperry。
+- 希金斯登陆舰（L412），work--lcvp-higgins。
+- 安德烈·杰克逊·希金斯（L412），person--andrew-higgins。
+- 希金斯工业公司（L414），institution--higgins-industries。
+- LCPL登陆舰（L414），work--lcpl。
+- A-1空降救生艇（L414），work--a-1-airborne-rescue-boat。
+- F4F野猫（L419），work--f4f-wildcat。
+- F6F地狱猫（L419），work--f6f-hellcat。
+- 柯蒂斯·赖特C-46（L424），work--curtiss-c46。
+- 乔治·A.佩奇（L424），person--george-page。
+- 柯蒂斯CW-20（L424），work--curtiss-cw-20。
+- 亨利·阿诺德（L424），person--henry-arnold。
+- C-47空中列车（L426），work--c-47-skytrain。
+- B-17飞行堡垒（L428），work--b-17-flying-fortress。
+- 罗门哈斯（L428），institution--rohm-and-haas。
+- B-29超级空中堡垒（L432），work--b-29-superfortress。
+- 火箭筒（L442），work--bazooka。
+- 罗伯特·戈达德（L442），person--robert-goddard。
+- 爱德华·乌尔（L442），person--edward-uhl。
+- 高尔文制造公司（L444），institution--galvin-manufacturing。
+- 摩托罗拉（L444），institution--motorola。
+- SCR-536报话机（L444），work--scr-536。
+- 唐纳德·米切尔（L444），person--donald-mitchell。
+- SCR-300手提无线电话机（L444），work--scr-300。
+- 梅·韦斯特救生背心（L446），work--mae-west-vest。
+- 安德鲁·托蒂（L446），person--andrew-toti。
+- 雷·伊姆斯（L461），person--ray-eames。
+- 鳗鱼夹板（L461），work--eames-splint。
+- 伊文斯产品设计公司（L461），institution--evans-products。
+- 沃尔特·多温·蒂格（L470），person--walter-dorwin-teague。
+- 维克多·斯里肯（L470），person--viktor-schreckengost。
+- 唐·沃拉斯（L470），person--don-wallace。
+- 比尔·多诺凡（L472），person--bill-donovan。
+- 战略服务办公室（L472），institution--oss。
+- 路易斯·卡恩（L472），person--louis-kahn。
+- 伯特兰·戈德堡（L472），person--bertrand-goldberg。
+- 唐纳德·麦克劳林（L474），person--donal-mclaughlin。
+- 巴里·凯茨（L474），person--barry-katz。
+- 乔·梅尔齐纳（L474），person--jo-mielziner。
+- 三藩会议（L474），event--san-francisco-conference。
+- 纽伦堡战争罪行审判（L474），event--nuremberg-trials。
+- 国家发展与改革委员会（L478），institution--ndrc。
+- 万尼瓦尔·布什（L478），person--vannevar-bush。
+- 微分分析器（L478），work--differential-analyzer。
+- 科学研究和发展办公室（L478），institution--osrd。
+- 麻省理工学院辐射实验室（L480），institution--mit-radiation-lab。
+- SCR-720机载雷达（L480），work--scr-720。
+- SCR-584雷达（L480），work--scr-584。
+- 近炸引信（L480），work--proximity-fuse。
+- 伊万·盖亭（L480），person--ivan-getting。
+- 系统集成（L482），concept--systems-integration。
+- 马克56火力控制系统（L482），work--mark-56-gun-fire-control。
+- 哈罗德·哈森（L484），person--harold-hazen。
+- 戈登·S.布朗（L486），person--gordon-brown。
+- 伺服系统实验室（L486），institution--servomechanisms-lab。
+- 杰伊·弗雷斯特（L486），person--jay-forrester。
+- 旋风项目（L486），work--whirlwind-project。
+- 增长极限（L486），publication--limits-to-growth。
+- 查尔斯·斯塔克·德拉普尔（L488），person--charles-draper。
+- 仪表实验室（L488），institution--instrumentation-lab。
+- 马克14瞄准器（L488），work--mark-14-sight。
+- 曼哈顿计划（L490），event--manhattan-project。
+- SCR-625地雷探测器（L492），work--scr-625。
+- 哈泽尔顿（L492），institution--hazeltine。
+- 便携式喷火器（L492），work--portable-flamethrower。
+- 空军航空医学实验室（L494），institution--aero-medical-lab。
+- 阿尔方斯·查帕尼斯（L494），person--alphonse-chapanis。
+- 形状编码（L494），concept--shape-coding。
+- 保罗·费茨（L501），person--paul-fitts。
+- 杜克两栖装甲车（L503），work--dukw。
+- 小史蒂芬斯（L503），person--rod-stephens-jr。
+- 丹尼斯·普利斯顿（L503），person--dennis-puleston。
+- 弗兰克·W.斯皮尔（L503），person--frank-speir。
+- 反潜艇作战行动研究小组（L509），institution--asworg。
+- 作战研究小组（L509），institution--operations-research-group-us。
+- 第8航空军（L511），institution--eighth-air-force。
+- 瞄准尾部（L511），concept--tail-watching。
+- 射程表（L515），work--range-table。
+- 马克一号（L517），work--mark-i-computer。
+- 霍华德·艾肯（L517），person--howard-aiken。
+- 托马斯·沃森（L517），person--thomas-watson。
+- 复杂数字计数机（L521），work--complex-number-calculator。
+- 乔治·R.斯蒂比兹（L521），person--george-stibitz。
+- M-9火炮指挥仪（L521），work--m-9-director。
+- 电子数字积分计算机（L523），work--eniac。
+- 宾夕法尼亚大学穆尔工程学院（L525），institution--moore-school。
+- 约翰·莫克里（L525），person--john-mauchly。
+- J.普锐斯伯·艾克特（L525），person--presper-eckert。
+- 弹道研究实验室（L525），institution--ballistic-research-laboratory。
+- 偏二氯乙烯（L529），concept--saran。
+- 赛璐酚（L529），concept--cellophane。
+- 布鲁克·史蒂芬斯（L533），person--brook-stevens。
+- 泡泡车（L533），work--bubble-car。
+- 美丽新世界一瞥（L533），publication--glimpse-of-a-brighter-world。
+- 明日之屋（L535），concept--house-of-tomorrow。
+- 未来厨房（L535），work--kitchen-of-the-future。
+- H.科雷斯顿·多纳（L535），person--h-creston-doner。
+- 利比-欧文斯-福特玻璃公司（L535），institution--lowe-glass。
+- 黑色宣传（L543），concept--black-propaganda。
+- 人民教育与宣传部（L549），institution--propaganda-ministry。
+- 生存空间（L549），concept--lebensraum。
+- 欧洲堡垒（L549），concept--festung-europa。
+- 全面战争（L549），concept--total-war。
+- 帝国宣传办公室（L551），institution--reichspropagandaamt。
+- 国防军最高统帅部（L551），institution--okw。
+- 政治海报：心理反思（L553），publication--political-poster-psychology。
+- 艾文·休克尔（L553），person--erwin-schockel。
+- 纳粹党墙报（L555），publication--parole-der-woche。
+- 阿道夫·希特勒必胜海报（L559），work--hitler-is-the-victory-poster。
+- 鲁道夫·格哈德·齐尔（L559），person--rudolf-zill。
+- 埃里希·L.斯塔尔（L566），person--erich-stahl。
+- 弗兰兹·O.希弗斯（L566），person--franz-schiffers。
+- 犹太人苏斯（L568），work--jud-suss。
+- 哈兰（L568），person--veit-harlan。
+- 迈克尔尼尔（L572），person--mjolnir。
+- 西奥·马泰科（L572），person--theo-matejko。
+- 奥托·弗莱克特纳（L576），person--otto-flechtner。
+- 赫尔曼·威特（L576），person--herman-witte。
+- 永恒的犹太人和布尔什维克主义展览（L578），event--eternal-jew-exhibition。
+- 苏联的天堂展览（L578），event--soviet-paradise-exhibition。
+- 黑体疣（L580），publication--ns-frauen-warte。
+- 全国社会主义妇女联盟（L580），institution--ns-frauenschaft。
+- 全景（L580），publication--panorama。
+- 插图观察（L580），publication--illustrierter-beobachter。
+- 鹰（L580），publication--der-adler。
+- 信号（L582），publication--signal-magazine。
+- 哈索·冯·韦德尔（L582），person--hasso-von-wedel。
+- 哥特式字体（L584），concept--fraktur。
+- 马丁·鲍曼（L584），person--martin-bormann。
+- 罗马字字体（L584），concept--roman-type。
+- 武装党卫队（L590），institution--waffen-ss。
+- 争取胜利运动（L597），event--v-for-victory。
+- 英国广播公司（L597），institution--bbc。
+- 自由法国（L599），institution--free-france。
+- 夏尔·戴高乐（L599），person--charles-de-gaulle。
+- 维希政权（L607），political-entity--vichy-france。
+- 菲利普·贝当（L607），person--philippe-petain。
+- 米歇尔·W.拉西科（L609），person--michel-wlasiko。
+- 卡桑德雷（L609），person--cassandre。
+- 简·阿德里安·梅西耶（L611），person--jean-mercier。
+- 瑞尼·佩伦（L611），person--rene-peron。
+- 马克斯·庞蒂（L611），person--max-ponty。
+- 罗兰·休根（L611），person--roland-hugon。
+- 埃德加·德鲁埃（L611），person--edgar-derouet。
+- 埃斯特里·卡斯特尔（L611），person--eric-castel。
+- 阿兰-弗尼尔小组（L611），institution--groupe-alain-fournier。
+- 简·德马克（L615），person--jean-demachy。
+- 格劳·德·拉·加德（L615），person--geraud-de-la-garde。
+- 菲利普·诺耶（L615），person--phillipe-noyer。
+- 法国战斗军团（L617），institution--french-combat-legions。
+- 法国民兵（L617），institution--french-militia。
+- 弗朗西斯运动（L617），institution--franciste-party。
+- 米歇尔·贾科特（L617），person--michel-jacquot。
+- 反布尔什维克行动委员会（L617），institution--comite-antivolchevique。
+- 犹太人问题研究所（L617），institution--institut-detude-des-questions-juives。
+- 犹太人展览（L617），event--le-juif-et-la-france-exhibition。
+- 布尔什维克主义与欧洲展览（L617），event--bolchevism-and-europe-exhibition。
+- 马克西米利安·沃克斯（L619），person--maximillian-vox。
+- 理性主义印刷办公室（L619），institution--bureau-de-typographie-rationnelle。
+- 法国的新工作（L619），publication--nouveaux-travaux-de-france。
+- 国家社会主义运动（L621），institution--nsb。
+- 安东·马瑟特（L621），person--anton-mussert。
+- 阿伦德·梅耶（L621），person--arend-meijer。
+- 简·拉维斯（L621），person--jan-lavies。
+- 马里努斯·阿德里亚努斯·科克科克（L621），person--marinus-koekkoek。
+- 国家风暴（L621），institution--national-storm。
+- 莱恩·德格雷尔（L625），person--leon-degrelle。
+- 瓦隆军团（L625），institution--walloon-legion。
+- VNV（L625），institution--vnv。
+- 圣朗马克旅（L625），institution--langemarck-legion。
+- 维基弗-庞登（L637），publication--vijf-ponden。
+- A.A.巴克马（L631），person--aa-balkema。
+- 奥托·特鲁曼（L637），person--otto-treumann。
+- 实验作品（L637），publication--experiments。
+- H.N.沃克曼（L637），person--h-n-werkman。
+- 蓝色的驳船（L637），publication--der-blauwe-schuit。
+- 维克多·艾曼纽（L641），person--victor-emmanuel。
+- 战争编年史（L643），publication--cronaca-di-guerra。
+- 费德齐奥·法西斯塔·乌尔贝（L643），institution--federazione-fascista-dellurbe。
+- 奥雷里奥·贝蒂利亚（L645），person--aurelio-bertiglia。
+- 阿尔比·斯特勒（L653），person--albe-steiner。
+- 莉卡·斯特勒（L653），person--lica-steiner。
+- 图形字体工作室（L653），institution--grafica-foto。
+- 新闻部（L659），institution--ministry-of-information-uk。
+- 对敌宣传部（L659），institution--ministry-of-foreign-publicity。
+- 政治战争行政部（L659），institution--political-warfare-executive。
+- 常规宣传部门（L663），institution--gpd。
+- 埃德温·恩布尔顿（L663），person--edwin-embleton。
+- 不可战胜的灵魂展览（L665），event--unconquerable-spirit-exhibition。
+- 设计研究院（L667），institution--design-research-unit。
+- 你的英国，为她而战海报（L671），work--your-britain-poster。
+- 骄傲的城市海报（L671），work--proud-city-poster。
+- 沃尔特·斯普拉德伯里（L671），person--walter-spradbery。
+- 胜利菜园（L677），concept--victory-garden。
+- 福格斯（L682），person--fougasse。
+- 西里尔·肯尼斯·伯特（L682），person--cyril-bird。
+- 漫不经心地谈话海报（L682），work--careless-talk-poster。
+- 布鲁斯·班斯法瑟（L682），person--bruce-bairnsfather。
+- 奥利·比尔（L682），work--ole-bill。
+- 伯特·托马斯（L682），person--bert-thomas。
+- 尚流（L682），publication--tatler。
+- 浪费虫（L682），work--squander-bug。
+- 菲利普·博伊德尔（L682），person--phillip-boydell。
+- 大卫·洛（L684），person--david-low。
+- 澳大利亚《公报》（L684），publication--bulletin-australia。
+- 伦敦晚报（L684），publication--evening-standard。
+- 雷金纳德·芒特（L686），person--reginald-mount。
+- 夜间邮件海报（L688），work--night-mail-poster。
+- 官方战争海报设计师（L690），concept--official-war-poster-designer。
+- 你说的话可能会杀死你的同志海报（L695），work--your-talk-may-kill-poster。
+- 明天的目标（L697），publication--targets-for-tomorrow。
+- 图片邮报（L699），publication--picture-post。
+- 卡尔·赫顿（L701），person--karl-hutton。
+- 汤姆·霍普金斯（L701），person--tom-hopkins。
+- 英国计划（L701），publication--british-plan。
+- 小人国（L701），publication--lilliput。
+- 基蒙·埃文·马伦戈（L703），person--kimon-marengo。
+- 凯姆（L703），person--kem-marengo。
+- 公共新闻局（L705），institution--bureau-of-public-information-canada。
+- 国家战争服务部（L705），institution--national-war-services-department。
+- 战争新闻局（L705），institution--war-information-bureau-canada。
+- 艾伯特·克劳蒂（L707），person--albert-cloutier。
+- 亨利·埃弗利（L707），person--henry-eveleigh。
+- 埃里克·阿尔德温克尔（L707），person--eric-aldwinckle。
+- 加油，加拿大！海报（L707），work--go-canada-poster。
+- 加拿大国家电影局（L709），institution--national-film-board-canada。
+- 世界在行动（L726），work--world-in-action。
+- 哈里·梅耶洛维奇（L726），person--harry-mayerovitch。
+- 梅奥（L726），person--mayo-mayerovitch。
+- 煤矿海报（L726），work--coal-mine-poster。
+- 艾伯特·詹姆斯·奥迪（L728），person--albert-james-odea。
+- 胜利的贷款海报（L728），work--victory-loan-poster。
+- B.E.派克（L728），person--be-pike。
+- 弗拉迪米尔·丹尼索夫斯基（L732），person--vladimir-denisovsky。
+- 帕维尔·索科洛夫·斯卡利亚（L732），person--pavel-sokolov-skalia。
+- 亚历山大·杰拉西莫夫（L732），person--alexander-gerasimov。
+- 苏联艺术家联盟（L732），institution--artists-union-ussr。
+- 鳄鱼（L732），publication--krokodil。
+- 塔斯工作室（L734），institution--tass-studio。
+- 库拉金（L734），person--kulagin。
+- 维克多·伊万诺夫（L738），person--victor-ivanov。
+- 尤里·皮门诺夫（L738），person--yuri-pimenov。
+- 米哈伊尔·诺维奇（L738），person--mikhail-soloviev。
+- 自由奥斯特艺术家团队（L738），institution--ost-group。
+- 库克利尼科斯基（L740），institution--kukryniksy。
+- 波尔弗里·克雷洛夫（L740），person--porfiry-krylov。
+- 米哈伊尔·库普里亚诺夫（L740），person--mikhail-kuprianov。
+- 尼古拉·索科洛夫（L740），person--nikolai-sokolov。
+- 维克多·丹尼（L740），person--victor-deni。
+- 鲍里斯·埃菲莫夫（L740），person--boris-efimov。
+- 彼得·萨尔基安（L740），person--peter-sarkisian。
+- 伊斯库斯托出版社（L742），institution--iskusstvo。
+- 阿列克谢·科尔科金（L742），person--alexei-kokorekin。
+- 西莫里诺夫（L742），person--dementy-shmarinov。
+- 维克多·科雷茨基（L742），person--victor-koretsky。
+- 托兹（L742），person--irakly-toidze。
+- 亚历山大·苏沃洛夫（L744），person--alexander-suvorov。
+- 瓦西里·恰巴耶夫（L744），person--vasily-chapayev。
+- 米哈伊尔·库图佐夫（L744），person--mikhail-kutuzov。
+- 生产更多的坦克海报（L748），work--produce-more-tanks-poster。
+- 三方协议（L752），event--tripartite-pact。
+- 信息与宣传委员会（L756），institution--information-and-propaganda-committee。
+- 内阁信息局（L756），institution--cabinet-information-bureau。
+- 媒体技术研究协会（L758），institution--hoken。
+- Yamana Ayao（L758），person--ayao-yamana。
+- Arai Seiichiro（L758），person--seiichiro-arai。
+- Tada Hokuu（L758），person--hokuu-tada。
+- Kiichi Akabane（L758），person--kiichi-akabane。
+- 防止间谍海报（L758），work--prevent-spies-poster。
+- 帝国规则援助协会（L760），institution--imperial-rule-assistance-association-japan。
+- 日本图画周刊（L764），publication--shashin-shuho-japan。
+- Domon Ken（L764），person--ken-domon。
+- Kimura Ihee（L764），person--ihee-kimura。
+- 日本（L764），publication--nihon-magazine。
+- 前线（L766），publication--front-magazine。
+- 远东公司（L766），institution--tohosha。
+- 大田真雄（L768），person--tatsuo-hayashi。
+- 滨崎浩（L768），person--hiroshi-hamaya。
+- 草井幸子（L768），person--shigeo-hayashi。
+- 菊田顺一（L768），person--shunkichi-kikuchi。
+- 小野清孝（L768），person--kiyoshi-sonobe。
+- 日本潘趣（L770），publication--japan-punch。
+- 新漫画家协会（L770），institution--new-cartoonists-association。
+- 漫画（L770），publication--manga-magazine。
+- Kondo Hidezo（L770），person--hidezo-kondo。
+- 东京顽童（L770），publication--tokyo-puck。
+- 读卖新闻（L770），publication--yomiuri-shimbun。
+- 漫画战（L774），concept--cartoon-war。
+- 王敦庆（L774），person--wang-dunqing。
+- 救亡漫画协会（L774），institution--national-salvation-cartoonists-association。
+- 漫画宣传队（L774），institution--cartoon-propaganda-team。
+- 王先生（漫画）（L774），work--mr-wang-comic。
+- 抗战漫画（L774），publication--kangzhan-manhua。
+- 木刻漫画（L776），concept--woodcut-cartoon。
+- 解画（L776），concept--jiehua。
+- 沈逸千（L778），person--shen-yiqian。
+- 赵望云（L778），person--zhao-wangyun。
+- 战争信息办公室（L782），institution--owi。
+- 应急信息管理办公室（L782），institution--oem。
+- 公民防御办公室（L782），institution--office-of-civilian-defense。
+- 威廉姆·多诺万（L784），person--william-donovan。
+- 信息协调办公室（L784），institution--oco。
+- 国外信息服务中心（L784），institution--foreign-information-service。
+- 美国之音（L784），institution--voice-of-america。
+- 罗伯特·舍伍德（L784），person--robert-sherwood。
+- 美洲事务协调办公室（L786），institution--ocia。
+- 纳尔逊·洛克菲勒（L786），person--nelson-rockefeller。
+- 事实与数字办公室（L788），institution--off。
+- 阿奇博尔特·麦克利什（L788），person--archibald-macleish。
+- 艾莫尔·戴维斯（L788），person--elmer-davis。
+- 瞧（L795），publication--look-magazine。
+- 小加德纳·考尔斯（L795），person--gardner-cowles。
+- 弗朗西斯·布伦南（L797），person--frances-brennan。
+- 为12月7日复仇海报（L799），work--revenge-for-december-7-poster。
+- 伯纳德·佩林（L799），person--bernard-perlin。
+- 戴维·斯通·马丁（L799），person--david-stone-martin。
+- 日本佬，你是下一个海报（L799），work--jap-is-next-poster。
+- 约翰·阿瑟顿（L801），person--john-atherton。
+- 小心你的谈话海报（L807），work--watch-your-talk-poster。
+- 斯蒂文·多哈诺斯（L807），person--stevan-dohanos。
+- 我们能做到！海报（L811），work--we-can-do-it-poster。
+- 霍华德·米勒（L811），person--howard-miller。
+- 团结就是胜利海报（L811），work--united-we-are-strong-poster。
+- 本·沙恩（L816），person--ben-shahn。
+- 这是纳粹的暴行海报（L816），work--this-is-nazi-brutality-poster。
+- 四大自由（L816），work--four-freedoms。
+- 布拉德伯里·汤普森（L818），person--bradbury-thompson。
+- 托拜厄斯·莫斯（L818），person--tobias-moss。
+- 胜利（L818），publication--victory-magazine。
+- 美国（L818），publication--america-magazine。
+- 美国人（L820），publication--the-american。
+- 杰克·科金斯（L820），person--jack-coggins。
+- 罗伯特·格林哈尔（L820），person--robert-greenhalgh。
+- 霍华德·布罗迪（L820），person--howard-brodie。
+- 特种部队（L820），publication--g-i-comics。
+- 乔治·贝克（L820），person--george-baker。
+- 冒失鬼（L820），work--sad-sack。
+- 玛丽莲·梦露（L822），person--marilyn-monroe。
+- 像个单身汉海报（L828），work--like-a-bachelor-poster。
+- 哈西亚·拉·维多利亚（L828），work--hacia-la-victoria。
+- 卡尔·桑德堡（L828），person--carl-sandburg。
+- 李奥·李奥尼（L832），person--leo-lionni。
+- 美国的答案！生产！海报（L832），work--american-answer-production-poster。
+- 查尔斯·勒波特（L832），person--charles-leupot。
+- 老大哥在看着你海报（L832），work--big-brother-is-watching-poster。
+- 格伦·高仪（L832），person--glenn-grohe。
+- CD标识（L834），work--cd-emblem。
+- 国家战争基金会（L834），institution--national-war-fund。
+- 蓝鹰（L834），work--blue-eagle。
+- 马修·利鲍维茨（L839），person--matthew-liebowitz。
+- 保罗·诺纳斯特（L839），person--paul-nonnast。
+- 国防宣传海报比赛（L841），event--defense-poster-competition。
+- 全国战争海报比赛（L841），event--national-war-poster-competition。
+- 卡尔·科勒（L841），person--karl-koehler。
+- 维克多·安科纳（L841），person--victor-ancona。
+- 敌人海报（L841），work--the-enemy-poster。
+- 亨利·凯尔纳（L841），person--henry-koerner。
+- 有人在说话海报（L841），work--someone-talked-poster。
+- 胜利之路展览（L843），event--road-to-victory-exhibition。
+- 飞向和平展览（L845），event--flight-to-peace-exhibition。
+- 门罗·惠勒（L845），person--monroe-wheeler。
+- 这是我们的战争展览（L845），event--this-is-our-war-exhibition。
+- 敌人的本质展览（L845），event--nature-of-the-enemy-exhibition。
+- 阿勒玛那文化组织（L849），institution--liga-pro-cultura-alemana。
+- 胜利海报（L851），work--victoria-poster-bracho。
+- 自由德国（L853），institution--freies-deutschland。
+- 自由书（L853），institution--freie-buch。
+- 欧洲的纳粹恐怖主义黑皮书（L853），publication--black-book-of-nazi-terror。
+- 弗兰斯·麦绥莱勒（L853），person--frans-masereel。
+- 威廉·格罗珀（L853），person--william-gropper。
+- 墨西哥自由艺术家（L855），institution--artistas-libres-de-mexico。
+- 胡里奥·普列托（L855），person--julio-prieto。
+- 桑托斯·巴尔莫里（L855），person--santos-balmori。
+- 何塞·查韦斯·马查多（L855），person--jose-chavez-machado。
+- 纳粹主义者海报（L874），work--el-nazismo-poster。
+
+### 逐块核查结果
+
+| 块 | 原文范围 | 具体对象或原文标签 | 决策及理由 |
+|---|---|---|---|
+| ch37-b01 | L1-L6 | 章名与年份 | 未建卡。章名只标记全章范围，不单独构成知识元。 |
+| ch37-b02 | L7-L20 | ## · 简介、二战的爆发刺激了设计的发展，特别是各类新式武器装备的设计生产，更是取得了巨大的发展。大量新的科技发明因战争而催生出来，这些新的科技发明在战争结束后的和平时期依然对工业生产起着重要的作用。从1939年德、在德国秘密研制军事武器的同时，法、英、美等国对于新式军用武器的研制工作却显得消极而缓慢。1939年，英 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b03 | L21-L80 | ## · 德国、短短几年中，德国通过先期的军备努力所形成的强大军备优势已经由被迫宣战而进入战备集结状态的英国和美国所取代。1936年，德国抛出了一个四年计划，表面上是以加强经济建设为目标，而实际上是为了进一步的武器生、面对沉重的军事生产目标，斯佩尔遇到极大的困难和压力，其中包括配合海军和空军的军事扩张规模生产配套武器的 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b04 | L81 | 重复节标题 | 未建卡。L81 为上节标题延续空行，无独立对象，不建卡。 |
+| ch37-b05 | L82-L98 | ## ·意大利、1939年5月，意大利与德国签署了所谓钢铁条约的军事同盟条约。在1943年以前，意大利一直宣称两国共同进退，互相提供军事支援。而事实上，意大利的前外交官和军官，时任意大利军备生产副部长的卡洛·法瓦格罗、意大利皇家陆军在二战开始时就显得能量枯竭。它的坦克质量很差，它的火炮多是第一次世界大战中所遗留下来的。 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b06 | L99-L158 | ## ·英国、早在德国拒绝从波兰撤军以前，英国就已经开始了其全方位的战前军事准备，并于1939年9月正式对德宣战。作为一个岛国，英国并不担心陆上入侵，而是将战略防备的重点放在空袭和海战方面。英国对自己的海上作战能力、无论在战前还是在战争期间，英国的军事努力都显得庞杂丰富。海军部、陆军部和皇家空军除研制常规武器之外，同时 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b07 | L159-L202 | 为了响应温斯顿·丘吉尔在1940年中期提出的设计可以承载至少三辆重型坦克的两栖舰艇的要求，三军培训与发展中心开发了LCT马克一号登陆艇坦克（LCT Mark1）。这项发明在1941年英国从希腊克里特岛、英军从敦刻尔克撤离，损失了大量武器，大量新的机枪急需迅速补充。在艾菲尔德式小武器工厂工作的两个平民，R. V. 沙伯特 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b08 | L203-L227 | ## 运筹学、运筹学起源于通过分析雷达信号来识别和反击敌军空袭的方法，它很快得到迅速传播。英国人将这一技术运用于完善全国预警系统和防御战略。因此虽然最初运筹学是由英国皇家空军所使用，但是很快就扩展到了其他领域。到了、运筹学的第一次运用被认为是在比金山机场（Riggin Hill Airfield），1936年在这里进行 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b09 | L228-L255 | ## 家庭实用方案和其他措施、英国贸易部大臣休·道尔顿（Hugh Dalton）1942年创立的实用家具计划有两个目的：一个就是在确立一系列法律规章为那些因为轰炸而住所受损的民众以及刚刚成家的新婚夫妇提供廉价家具；第二个就是通过贸、英国贸易部的第二个目标在其1937年发布的报告《工人阶级之家：家具和设备》中与第一个目标 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b10 | L256-L261 | ## 经济实用服装方案与战时服装、在战争期间，使用何种服装材料，以及如何利用可用的资源来设计服装是贸易部的主要关注点。事实上，贸易部在1941年到1945年期间即任命了一位“便服主管”托马斯·巴洛（Thomas “Tommy” Bar、另一项政府主导的设计方案于1941年实施，它是由棉质品公司（Cotton Board | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b11 | L262-L291 | ## ·苏联、德国于 1941 年 6 月入侵苏联，整个苏联为之震惊。因为德国公然撕毁了仅仅在两年前才签订的互不侵犯条约。因此在二战期间，苏联并没有积极地增强其军事能力，而仅仅采取了一些基本措施以防备一旦入侵发生时、在1936年年底，苏联成立了国防工业人民委员会来监督坦克、飞机、武力装备和其他军事装备的设计和生产。德国 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b12 | L292-L301 | ## · 日本、第一次世界大战中盟军的胜利，使得日本得以扩大其在亚洲，特别是在中国的势力范围。一战之后，日本领导人开始了一个多管齐下的方案，为未来冲突做好准备。政府的考虑范围包括了确保充足的自然资源供应，因为日本作为、日本自1931开始在亚洲大肆采取军事行动，包括攻击了中国东北的中国部队。中国战败之后，日本人建立了傀儡 | 未建卡。来源注册阶段：已完成逐行块划分，尚未进行候选决策与逐块核查。 |
+| ch37-b13 | L302-L333 | 日本帝国陆军、日本帝国海军、大阪军火库、陆军技术局、阿里萨卡·纳利亚吉拉、三八式步枪、南阜十四式手枪、南阜基次郎、南阜武器制造公司、哈拉·托米奥、87式坦克、89式中型坦克、95式坦克、97式坦克、诺门罕战役、SP霍罗自行火炮、三菱A6M零式战斗机、堀次弘郎、超硬铝、川崎飞机公司、川崎Ki-45屠龙、川崎Ki-48、横须贺海军航空技术厂、MXY-7自杀式攻击机、大田三郎、神风特攻队 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b14 | L334-L361 | 三木、大政翼赞会文化部、国内统一服装、柳成泽、民艺运动、日本民间工艺美术协会、新民艺、本地手工艺品促进协会、工艺美术研究所、简约而健康的物品竞赛、高岛屋、国内家居用品展览会、大岛优子菊池、卡瓦伊藤次郎、日本竹床制造有限公司、皇民化政策、竹躺椅、传统—选择—创造展览、卡苏米·玛萨鲁、肯莫奇·伊萨穆 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b15 | L362-L363 | 美国节标题 | 未建卡。L362-L363 只有节标题与空行，具体对象在 b16-b24，不建卡。 |
+| ch37-b16 | L364-L393 | 人机工程学、系统理论、乔治·C.马歇尔、陆军地面部队、陆军航空队、陆军服务队、船舶局、航空局、军械局、海军飞机工厂、军械部、布里恩·萨默维尔、军队供应计划处、供应管理系统、长表单、伯纳德·巴鲁克、战时生产委员会、唐纳德·纳尔逊、斯蒂庞克（美国）、诺斯罗普、波音、洛克希德、格鲁曼、道格拉斯、纳什·凯尔文纳、雷明顿兰德、威洛飞机制造厂、B-24解放者、亨利·凯泽、自由舰、胡佛大坝 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b17 | L394-L416 | 威利斯吉普车、班塔姆、威利斯、卡尔·普洛斯特、M2坦克、M3坦克、斯佩里、希金斯登陆舰、安德烈·杰克逊·希金斯、希金斯工业公司、LCPL登陆舰、A-1空降救生艇 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b18 | L417-L439 | F4F野猫、F6F地狱猫、柯蒂斯·赖特C-46、乔治·A.佩奇、柯蒂斯CW-20、亨利·阿诺德、C-47空中列车、B-17飞行堡垒、罗门哈斯、B-29超级空中堡垒 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b19 | L440-L458 | 火箭筒、罗伯特·戈达德、爱德华·乌尔、高尔文制造公司、摩托罗拉、SCR-536报话机、唐纳德·米切尔、SCR-300手提无线电话机、梅·韦斯特救生背心、安德鲁·托蒂 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b20 | L459-L475 | 雷·伊姆斯、鳗鱼夹板、伊文斯产品设计公司、沃尔特·多温·蒂格、维克多·斯里肯、唐·沃拉斯、比尔·多诺凡、战略服务办公室、路易斯·卡恩、伯特兰·戈德堡、唐纳德·麦克劳林、巴里·凯茨、乔·梅尔齐纳、三藩会议、纽伦堡战争罪行审判 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b21 | L476-L504 | 国家发展与改革委员会、万尼瓦尔·布什、微分分析器、科学研究和发展办公室、麻省理工学院辐射实验室、SCR-720机载雷达、SCR-584雷达、近炸引信、伊万·盖亭、系统集成、马克56火力控制系统、哈罗德·哈森、戈登·S.布朗、伺服系统实验室、杰伊·弗雷斯特、旋风项目、增长极限、查尔斯·斯塔克·德拉普尔、仪表实验室、马克14瞄准器、曼哈顿计划、SCR-625地雷探测器、哈泽尔顿、便携式喷火器、空军航空医学实验室、阿尔方斯·查帕尼斯、形状编码、保罗·费茨、杜克两栖装甲车、小史蒂芬斯、丹尼斯·普利斯顿、弗兰克·W.斯皮尔 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b22 | L505-L512 | 反潜艇作战行动研究小组、作战研究小组、第8航空军、瞄准尾部 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b23 | L513-L526 | 射程表、马克一号、霍华德·艾肯、托马斯·沃森、复杂数字计数机、乔治·R.斯蒂比兹、M-9火炮指挥仪、电子数字积分计算机、宾夕法尼亚大学穆尔工程学院、约翰·莫克里、J.普锐斯伯·艾克特、弹道研究实验室 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b24 | L527-L536 | 偏二氯乙烯、赛璐酚、布鲁克·史蒂芬斯、泡泡车、美丽新世界一瞥、明日之屋、未来厨房、H.科雷斯顿·多纳、利比-欧文斯-福特玻璃公司 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b25 | L537-L546 | 黑色宣传 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b26 | L547-L585 | 人民教育与宣传部、生存空间、欧洲堡垒、全面战争、帝国宣传办公室、国防军最高统帅部、政治海报：心理反思、艾文·休克尔、纳粹党墙报、阿道夫·希特勒必胜海报、鲁道夫·格哈德·齐尔、埃里希·L.斯塔尔、弗兰兹·O.希弗斯、犹太人苏斯、哈兰、迈克尔尼尔、西奥·马泰科、奥托·弗莱克特纳、赫尔曼·威特、永恒的犹太人和布尔什维克主义展览、苏联的天堂展览、黑体疣、全国社会主义妇女联盟、全景、插图观察、鹰、信号、哈索·冯·韦德尔、哥特式字体、马丁·鲍曼、罗马字字体 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b27 | L586-L638 | 武装党卫队、争取胜利运动、英国广播公司、自由法国、夏尔·戴高乐、维希政权、菲利普·贝当、米歇尔·W.拉西科、卡桑德雷、简·阿德里安·梅西耶、瑞尼·佩伦、马克斯·庞蒂、罗兰·休根、埃德加·德鲁埃、埃斯特里·卡斯特尔、阿兰-弗尼尔小组、简·德马克、格劳·德·拉·加德、菲利普·诺耶、法国战斗军团、法国民兵、弗朗西斯运动、米歇尔·贾科特、反布尔什维克行动委员会、犹太人问题研究所、犹太人展览、布尔什维克主义与欧洲展览、马克西米利安·沃克斯、理性主义印刷办公室、法国的新工作、国家社会主义运动、安东·马瑟特、阿伦德·梅耶、简·拉维斯、马里努斯·阿德里亚努斯·科克科克、国家风暴、莱恩·德格雷尔、瓦隆军团、VNV、圣朗马克旅、维基弗-庞登、A.A.巴克马、奥托·特鲁曼、实验作品、H.N.沃克曼、蓝色的驳船 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b28 | L639-L656 | 维克多·艾曼纽、战争编年史、费德齐奥·法西斯塔·乌尔贝、奥雷里奥·贝蒂利亚、阿尔比·斯特勒、莉卡·斯特勒、图形字体工作室 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b29 | L657-L716 | 新闻部、对敌宣传部、政治战争行政部、常规宣传部门、埃德温·恩布尔顿、不可战胜的灵魂展览、设计研究院、你的英国，为她而战海报、骄傲的城市海报、沃尔特·斯普拉德伯里、胜利菜园、福格斯、西里尔·肯尼斯·伯特、漫不经心地谈话海报、布鲁斯·班斯法瑟、奥利·比尔、伯特·托马斯、尚流、浪费虫、菲利普·博伊德尔、大卫·洛、澳大利亚《公报》、伦敦晚报、雷金纳德·芒特、夜间邮件海报、官方战争海报设计师、你说的话可能会杀死你的同志海报、明天的目标、图片邮报、卡尔·赫顿、汤姆·霍普金斯、英国计划、小人国、基蒙·埃文·马伦戈、凯姆、公共新闻局、国家战争服务部、战争新闻局、艾伯特·克劳蒂、亨利·埃弗利、埃里克·阿尔德温克尔、加油，加拿大！海报、加拿大国家电影局 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b30 | L717-L729 | 世界在行动、哈里·梅耶洛维奇、梅奥、煤矿海报、艾伯特·詹姆斯·奥迪、胜利的贷款海报、B.E.派克 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b31 | L730-L749 | 弗拉迪米尔·丹尼索夫斯基、帕维尔·索科洛夫·斯卡利亚、亚历山大·杰拉西莫夫、苏联艺术家联盟、鳄鱼、塔斯工作室、库拉金、维克多·伊万诺夫、尤里·皮门诺夫、米哈伊尔·诺维奇、自由奥斯特艺术家团队、库克利尼科斯基、波尔弗里·克雷洛夫、米哈伊尔·库普里亚诺夫、尼古拉·索科洛夫、维克多·丹尼、鲍里斯·埃菲莫夫、彼得·萨尔基安、伊斯库斯托出版社、阿列克谢·科尔科金、西莫里诺夫、维克多·科雷茨基、托兹、亚历山大·苏沃洛夫、瓦西里·恰巴耶夫、米哈伊尔·库图佐夫、生产更多的坦克海报 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b32 | L750-L771 | 三方协议、信息与宣传委员会、内阁信息局、媒体技术研究协会、Yamana Ayao、Arai Seiichiro、Tada Hokuu、Kiichi Akabane、防止间谍海报、帝国规则援助协会、日本图画周刊、Domon Ken、Kimura Ihee、日本、前线、远东公司、大田真雄、滨崎浩、草井幸子、菊田顺一、小野清孝、日本潘趣、新漫画家协会、漫画、Kondo Hidezo、东京顽童、读卖新闻 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b33 | L772-L779 | 漫画战、王敦庆、救亡漫画协会、漫画宣传队、王先生（漫画）、抗战漫画、木刻漫画、解画、沈逸千、赵望云 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b34 | L780-L839 | 战争信息办公室、应急信息管理办公室、公民防御办公室、威廉姆·多诺万、信息协调办公室、国外信息服务中心、美国之音、罗伯特·舍伍德、美洲事务协调办公室、纳尔逊·洛克菲勒、事实与数字办公室、阿奇博尔特·麦克利什、艾莫尔·戴维斯、瞧、小加德纳·考尔斯、弗朗西斯·布伦南、为12月7日复仇海报、伯纳德·佩林、戴维·斯通·马丁、日本佬，你是下一个海报、约翰·阿瑟顿、小心你的谈话海报、斯蒂文·多哈诺斯、我们能做到！海报、霍华德·米勒、团结就是胜利海报、本·沙恩、这是纳粹的暴行海报、四大自由、布拉德伯里·汤普森、托拜厄斯·莫斯、胜利、美国、美国人、杰克·科金斯、罗伯特·格林哈尔、霍华德·布罗迪、特种部队、乔治·贝克、冒失鬼、玛丽莲·梦露、像个单身汉海报、哈西亚·拉·维多利亚、卡尔·桑德堡、李奥·李奥尼、美国的答案！生产！海报、查尔斯·勒波特、老大哥在看着你海报、格伦·高仪、CD标识、国家战争基金会、蓝鹰、马修·利鲍维茨、保罗·诺纳斯特 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b35 | L840-L846 | 国防宣传海报比赛、全国战争海报比赛、卡尔·科勒、维克多·安科纳、敌人海报、亨利·凯尔纳、有人在说话海报、胜利之路展览、飞向和平展览、门罗·惠勒、这是我们的战争展览、敌人的本质展览 | 有准入对象。列明可独立定位的对象。 |
+| ch37-b36 | L847-L877 | 阿勒玛那文化组织、胜利海报、自由德国、自由书、欧洲的纳粹恐怖主义黑皮书、弗兰斯·麦绥莱勒、威廉·格罗珀、墨西哥自由艺术家、胡里奥·普列托、桑托斯·巴尔莫里、何塞·查韦斯·马查多、纳粹主义者海报 | 有准入对象。列明可独立定位的对象。 |
+
+### 去重保留
+
+- L318 三菱重工。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L326 中岛飞机公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L328 爱知飞机公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L352 夏洛特·佩里安。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L354 勒·科布西埃。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L354 皮埃尔·纳雷。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L354 坂仓俊佐。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L354 布鲁诺·陶特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L360 山本伊沃。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L380 富兰克林·罗斯福。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L386 克莱斯勒。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L386 北极。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L426 DC-3。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 查尔斯·伊姆斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 克兰布鲁克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 艾罗·萨里宁。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 有机设计家具比赛。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L461 艾略特·诺伊斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L470 亨利·德雷夫斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L470 贝尔实验室。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L470 诺尔曼·贝尔·盖迪斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L472 雷蒙德·洛伊。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L472 巴克明斯特·富勒。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L472 李·西蒙森。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L472 沃尔特·迪士尼。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L533 杜邦。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L549 约瑟夫·戈培尔（宣传部长）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L572 汉斯·施伟策。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L572 路德维希·霍尔维恩。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L576 威利·彼得罗德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L582 建设中的苏联。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L599 让·卡吕（自由法国）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L611 伯纳德·维莱莫。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L625 瑞克斯特运动。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L631 扬·凡·克里森。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L637 迪克·埃尔弗斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L637 威廉·桑德伯格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L647 基诺·博卡希尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L659 北岩勋爵。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L665 米沙·布莱克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L665 米尔内·格雷。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L665 F.H.K.亨利安。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L667 赫博特·瑞德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L667 工业设计公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L671 弗兰克·纽博尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L682 潘趣。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L682 H.M.贝特曼。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L686 简·莱维特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L686 乔治·黑姆。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L686 汉斯·施莱格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L686 汤姆·埃克斯利。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L686 詹姆斯·费顿。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L688 帕特·凯利。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L688 阿布拉姆·盖姆斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L699 埃米吉尔·斯蒂芬·劳伦特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L699 费利克斯·曼。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L701 插图画家。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L707 罗杰·库里亚德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L726 约翰·格里尔逊。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L728 佩尔西·特罗姆夫。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L728 詹姆斯·诺斯菲尔德。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L728 诺尔曼·林赛。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L728 马库斯·金。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L732 米哈伊尔·切列姆内赫。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L732 罗斯塔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L734 欧西普·布里克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L734 LEF。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L734 亚历山大·罗德琴科。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L734 弗拉基米尔·马雅可夫斯基。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L748 埃尔·利西茨基。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L748 尼古拉·罗辛。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L768 冈田索佐。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L768 Hara Hiromu。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L774 叶浅予。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L776 丰子恺。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L797 财富。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L799 詹姆斯·蒙哥马利·弗拉格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L811 西屋公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L816 洛曼·洛克威尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L816 星期六晚邮报。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L818 威廉·戈登。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L818 威尔·伯丁。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L828 麦克莱特·考福尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L828 安东尼奥·阿里亚斯·贝纳尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L828 莱斯特·比尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L828 爱德华·史泰钦。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L830 卡洛斯·科纳。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L832 赫伯特·玛特。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L832 让·卡吕（美国）。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L832 保罗·科林。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L839 芝加哥集装箱公司。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L839 埃格博特·雅各布森。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L839 费尔南德·莱格。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L839 曼·雷。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L841 约瑟夫·宾德尔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L849 热门图形工作室。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L851 莱奥波多·米恩德斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L851 巴勃罗·奥希金斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L851 阿尔弗雷多·扎尔斯。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L851 恩格尔·布拉克。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L853 汉斯·迈耶。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L853 凯斯·科尔维茨。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L855 加布里埃尔·费尔南德斯·莱德斯马。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。
+- L855 曼努埃尔·阿维拉·卡马乔。本章该对象与既有卡重复，仅作背景或补述提及，沿用既有卡不覆写。

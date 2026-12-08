@@ -1,0 +1,5 @@
+# 证据：马克斯·纽菲尔德
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--max-neufield-001 | units/persons/person--max-neufield | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L622 | 很有可能，来自美国和欧洲的海报以及苏联的斯坦伯格兄弟（Stenberg Brothers）设计的海报影响了特拉维夫市的艺术家们。从这个意义上说，特拉维夫市电影海报里的形象远远不同于“新希伯来人”，由弗朗兹（Franz Krausz）、鲁迪（Rudy Deutsch）、奥特（Otte Wallish）等设计师在广告和宣传海报中设计的形象。特拉维夫海报中的形象可以分为以下几种：煽情的场景、男女主角的单个或多个画像或爱的场景。希尔施（Israel Hirsch）为《克佩尼克区的上尉》（The Captain from Köpenick）和《普多夫金在亚洲的暴风雨》（Pudovkin's Storm Over Asia）设计的几张海报，通过对单个人物的精神深处刻画强烈的画像，表达电影的戏剧化。这些丰富的肖像在特拉维夫的所有电影海报中是很少见的，尽管其他海报也很引人入胜，但是普遍较肤浅。马克斯·纽菲尔德（Max Neufield）的电影《给你一些爱》（Ein Bischen Liebe für Dich）的一幅海报同样描绘了主角的画像，另一方面也展示了浮雕印刷工艺带来的浓郁色彩（图32.38）。20世纪30年代末，彩色的浮雕海报不再制作。设计师、评论家戴维（David Tartakover）指出，影院老板自己组织并规范他们的广告形式，将图像换成文字，减小海报的尺寸，将电影海报变成文字印刷。就此结束了特拉维夫电影广告独具特色的一个时代。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

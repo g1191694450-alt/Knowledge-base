@@ -1,0 +1,73 @@
+version: 1
+doc_id: 2015-margolin-world-design-history
+independence_group: book_2015-margolin-world-design-history
+claims:
+  claim-C1:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 全部证据同属一本书的同一章，不构成独立第二来源。
+  claim-C2:
+    outcome: partial
+    source_count: 1
+    ku_ids:
+    - culture--rock-art
+    - term--visual-representation
+    - term--writing-system
+    note: 全部证据同属一本书的同一章，不构成独立第二来源。
+  claim-C3:
+    outcome: partial
+    source_count: 1
+    ku_ids:
+    - publication--world-history-of-design-vol1
+    - term--design
+    note: 全部证据同属一本书的同一章，不构成独立第二来源。
+  claim-C4:
+    outcome: partial
+    source_count: 1
+    ku_ids:
+    - person--marek-kohn
+    - person--steven-mithen
+    - term--handaxe
+    - work--acheulean-handaxe
+    note: 全部证据同属一本书的同一章，不构成独立第二来源。
+  claim-C5:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C6:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C7:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C8:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C9:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C10:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C11:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。
+  claim-C12:
+    outcome: partial
+    source_count: 1
+    ku_ids: []
+    note: 本章单源转述；不构成独立第二来源。

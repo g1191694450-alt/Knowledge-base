@@ -1,0 +1,85 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch08",
+  "title": "第8章 欧洲与美国的工业化时代",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch08.md",
+  "source_sha256": "b32155bba82e4cc9adeee7a88fbe42c821fb753bc84abbf022e03e22b2cec465",
+  "lines": 793,
+  "non_empty": 445,
+  "blocks": 73,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第二批重跑：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 26,
+    "blocks_no_candidate": 47,
+    "blocks_pending": 0,
+    "semantic_units": 26,
+    "candidates": 168,
+    "admit": 149,
+    "pending": 0,
+    "reject": 19,
+    "applied": 149,
+    "new_cards": 4,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch08.md",
+      "sha256": "sha256:b32155bba82e4cc9adeee7a88fbe42c821fb753bc84abbf022e03e22b2cec465"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch08.md"
+    ]
+  },
+  "input_fingerprint": "sha256:9c2d7198d0db708e864e50f6539a104370b1e0d10fd6928680981d322100ee1c",
+  "coverage": {
+    "source_blocks_total": 73,
+    "source_blocks_reviewed": 73,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 793,
+    "scope_lines_reviewed": 793
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:9bd5159c52c19e7adb9e1cae74a6fceda8d2ae23403246ea1948edbbcc355dd6",
+    "semantic-units.jsonl": "sha256:7392050f94716b638e634da800ead8c45dcc2d0eac562250281852084e0f8d01",
+    "candidate-ledger.jsonl": "sha256:50d6bee22c615b82b915992c5d88a87c5592bcd0d60395511b939afa6c95dacf",
+    "summary.md": "sha256:97afc59760d811156609a0a7ed28cea71697474f324c0e88ba29d4d6f5a96d00"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:9c2d7198d0db708e864e50f6539a104370b1e0d10fd6928680981d322100ee1c",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "batch_followup": {
+    "new_cards": 3,
+    "current_cards": 99,
+    "without_ku": 58,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 50,
+    "current_cards": 149,
+    "without_ku": 47,
+    "date": "2026-12-08",
+    "reference_interval": [
+      146,
+      175
+    ],
+    "active_chapter_cards_with_cross_references": 149,
+    "new_evidence_verified": 50
+  }
+}

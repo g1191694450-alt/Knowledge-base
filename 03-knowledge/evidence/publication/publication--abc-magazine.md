@@ -1,0 +1,5 @@
+# 证据：ABC杂志
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-publication--abc-magazine-001 | units/publications/publication--abc-magazine | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L614 | 这些艺术家绘制插图的出版物各不相同。一些是在共和国建立不久后创办的，而另一些直到20世纪20年代初期，甚至军事政变前后才出现。这一时期出版的杂志有普通杂志ABC（图27.40），以及两名建筑师考提奈力·太摩（Cottinelli Telmo, 1897—1948）和曼努埃尔·奥利维拉·拉莫斯（Manuel Oliveira Ramos，生卒不详）管理的儿童杂志ABC-Zinho；《插图》杂志；以爱德华多·特谢拉·科埃略（Eduardo Teixera Coelho, 1919—2005）的连环画为特色的讽刺周刊《始终安全》（Sempre Fixe）；以及建筑师何塞·帕切科（José Pacheco, 1885—1934）担任文学和艺术总监的《同期》（Contemporaneous）杂志，他曾经为Orpheu设计过第一期封面，后来创办了《同期》作为接替的杂志。除了上述插画家和艺术总监，这些新杂志还吸引了一些更年轻的艺术家，如贝尔纳多·雷罗·马克斯洛（Bernardo Loureiro Marques, 1898—1962），卡洛斯·博特略（Carlos Botelho, 1899—1982）和詹姆·马丁斯·巴拉塔（Jaime Martins Barata, 1899—1970），还有出版漫画时使用笔名“汤姆”的托马斯·德·梅洛（Thomaz de Mello, 1906—1990）。除了为周刊和月刊绘制插图，这些艺术家也设计书籍封面，为商业公司设计海报。他们中许多人都是葡萄牙第一代现代主义画家，并且一些人也为武装政变之后的新政权工作。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

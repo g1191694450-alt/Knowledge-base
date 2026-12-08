@@ -1,0 +1,12 @@
+# 证据：古斯塔夫·斯迪克里（Gustave Stickley）
+
+- ku_id：`units/persons/person--gustave-stickley`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 12 'Art Nouveau and the Urge to Decorate' (Chinese translation).
+- 说明：第 12 章第一遍写回，引文为 `full-ch12.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--gustave-stickley-001 | units/persons/person--gustave-stickley | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L2525-L2531 | 作为对英国艺术与手工艺运动的美国回应，古斯<br>塔夫•斯迪克里(Gustave Stickley )创造了传教<br>士风格(Mission style )的家具，他已在巴黎见<br>过希格菲尔德•宾，在他的杂志《工匠》(Ze<br>Craftsman ) 1903年的一期中，斯迪克里邀请宾<br>就之前几期已经发起的关于新艺术的辩论作最后<br>陈述。在他的回复中，宾展示了对于这场运动的 | basic_fact | book_2015-margolin-world-design-history | — |
+| evd-person--gustave-stickley-002 | units/persons/person--gustave-stickley | 第13章补充证据 | 2015-margolin-world-design-history | full-ch13.md L231 | 斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具。尽管震颤派的简朴风格在斯蒂克利的设计中是有所显现的，但他们那种从简的美学在那些大型的橡木椅子、桌子、靠椅和柜子中却不怎么看得到，斯蒂克利将其称作“布道”（Mission），这或许和加利福尼亚的西班牙布道所那厚重的家具有关（图13.09）。这些家具是按中世纪庄园的自耕农风格设计而成的，它们有结实的框架和略薄的板条做椅背和柜门。其他生产商很快就采用和推广了这种设计风格，其中还包括他的两个兄弟，利奥波德（Leopold）和J.乔治（J.George）。两兄弟的设计与他的很相似，尽管在制作和材料方面略逊一筹。在大急流域，一个家具业报刊指出，“布道看起来是那么简洁、优雅和实用，或许会像有些评论家所说，只是一时的流行，然而它一定会在未来家具的风格上留下它的印记”。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |
+| evd-person--gustave-stickley-003 | units/persons/person--gustave-stickley | 第13章补充证据 | 2015-margolin-world-design-history | full-ch13.md L233 | 斯蒂克利在1901年创办了自己的杂志《手《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。该杂志提供了他思想和实践的最重要的解读，他在杂志中大谈其作为“民主艺术”（democratic art）的家具，认为它是俭朴生活的关键。他希望人们要建立自己的家园，制作自己的家具。他在杂志上提供了他所有主要的商业生产家具的设计图和木料清单，以便人们可以自己制作这些家具。他还创制和刊登了一系列自建家居的图纸，专为中产阶级消费者设计，采用并普及了开放式格局和起居室。诸如弗兰克·劳埃德·赖特（Frank Lloyd Wright）一类的建筑师已开始为他们那些有钱的客户们设计这种格局和起居室了。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |
+| evd-person--gustave-stickley-004 | units/persons/person--gustave-stickley | 第13章补充证据 | 2015-margolin-world-design-history | full-ch13.md L333 | 相比之下，芝加哥的托比家具公司（Tobey Furniture Company）则试图销售更为货真价实的工艺美术运动风格的家具。一开始，托比公司销售了一个批次的古斯塔夫·斯蒂克利设计的“布道”家具，但公司也推出了自己职员约瑟夫·泰曼（Joseph Twyman, 1842—1904年）的产品，这是工艺美术运动理念在美国最杰出的诠释者。泰曼自1898年开始统领托比公司的装饰部，他费尽心力地向公司的客户们介绍莫里斯风格的家具装饰。泰曼与奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）都是芝加哥威廉·莫里斯社团的创始者，他还在托比公司的门店里设立了莫里斯纪念室，里面满是莫里斯及其公司成员所设计的壁纸、织物、纺织品、彩色玻璃和各式家具。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

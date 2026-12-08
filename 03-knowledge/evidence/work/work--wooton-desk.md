@@ -1,0 +1,7 @@
+# 证据：伍顿秘书办公桌
+
+- ku_id：`units/works/work--wooton-desk`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-work--wooton-desk-001 | units/works/work--wooton-desk | 形制；判断 | 2015-margolin-world-design-history | full-ch13.md L80, L85 | 百年博览会鲜明地展示出美国在机器方面的巨大进步与所展出的廉价产品的充裕之间的联系，这些廉价产品标志着大众消费社会的到来。美国家具的数量是巨大的。评论家们发现这些物件的做工和抛光都近于完美，但也指出其缺少原创性，并且有些附庸欧洲品位。到处都有法国风格的痕迹，其他还有哥特复兴和文艺复兴的影响。来自维也纳的葛布里德·索耐特公司（Gebrüder Thonet）和雅各布与约瑟夫·科恩公司（Jacob & Joseph Kohn）以少量的弯木家具首次侵入美国市场，它们刚刚进入纽约和芝加哥。这里展出的一件非同寻常的家具，是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）。合起来的时候，它看起来就像一件笨重的哥特式餐柜，但打开时，它会展示出许多隔间、抽屉、搁架以及文件柜，可以充当高效的归档系统。桌子的衍生外观与它独具匠心的内置组构之间缺少连贯，这说明制造商对于设计的理解是支离破碎的，一幅参照前工业时代的装饰华贵的外立面遮蔽了提高用户管理效率的渐进尝试。<br>图 13.03: 伍顿秘书办公桌，1876 年。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

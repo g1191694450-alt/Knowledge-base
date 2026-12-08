@@ -1,0 +1,5 @@
+# 证据：nacistas意识形态
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-concept--nacistas-001 | units/concepts/concept--nacistas | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L19 | 左派和中立派在政治上进行联合，如今有了很好的理由，那就是共同与20世纪30年代在智利涌现的本土法西斯运动做斗争。其中最早出现的是智利国家社会主义运动（Movimiento Nacional-Socialista de Chile，MNS），由律师豪尔赫·冈萨雷斯·冯·马雷斯（Jorge González von Marées）和经济学家卡洛斯·凯勒（Carlos Keller）于1932年发起。该组织的意识形态被称为nacistas，源自德国纳粹党以及意大利法西斯，其中也加入了一些本土想法。与欧洲纳粹一样，他们宣传组织理念的方法主要是通过统一制服，或是采用类似的策略，如街头示威、自行出版《工作》（Trabajo）之类的日报等。智利国家社会主义运动也有自己的旗帜，即在原来智利国旗的基础上，增加了一道呈对角线画过的闪电。到了20世纪30年代末，MNS好争斗的态度有所软化，因为该组织的领导人试图在全国政治辩论中占有一席之地。1938年，另一个名字直接取自意大利法西斯党的集团，国家法西斯党（Partido Nacional Facista，简称PNF）出台了一个反犹太人的方案，比原来MNS采取的策略更甚。PNF也拥有自己的出版物《祖国》（La Patria），但它在成立几年后就垮台了，而其追随者也屈指可数。1940年，第三个党派，国家社会主义运动（Movimiento Nacional Socialista）出现了，但就像它之前的PNF一样，该组织不仅追随者寥寥，而且也没有持续多久。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

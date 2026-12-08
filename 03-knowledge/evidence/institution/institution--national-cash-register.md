@@ -1,0 +1,7 @@
+# 证据：国家收银机公司
+
+- ku_id：`units/institutions/institution--national-cash-register`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--national-cash-register-001 | units/institutions/institution--national-cash-register | 创立；改进；电动化 | 2015-margolin-world-design-history | full-ch17.md L513 | 收银机加速了顾客结账的过程。收银机是由名叫詹姆斯（James, 1836—1918年）和约翰·瑞迪（John Ritty，约1834—1914年）的两兄弟在1879年发明的。他们创建了一个小公司生产机械，但是公司运营欠佳，最终交由约翰·亨利·帕特森（John Henry Patterson, 1844—1922年）管理。他创建了国家收银机公司（National Cash Register Company），并引进激进的销售策略去对新产品在全国进行促销。帕特森通过给收银机加上纸卷去记录交易，改进了收银机。因此，让职员直接把订单的钱款记入到收款机，并由机器自动出示收据，而不再需要人手记录。1906年，国家收银机公司开始推销第一部电动收银机，这个收银机由查尔斯·凯特灵（Charles Kettering）设计，之前已经提及过，他在1904年加入该公司。凯特灵成为国家收银机公司研发部的领军人物，他在那里一直工作到1909年。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

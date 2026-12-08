@@ -1,0 +1,5 @@
+# 证据：史蒂芬孙与合伙人公司
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--robert-stephenson-and-company-001 | units/institutions/institution--robert-stephenson-and-company | 描述与知识主体 | 2015-margolin-world-design-history | full-ch08.md L33, L650 | 铁路公司从史蒂芬孙那里订购了八台机车，全部由其在纽卡斯尔的公司制造。虽然“史蒂芬孙与合伙人公司”是成功的铁路机车制造商，但史蒂芬孙在英国铁路发展中扮演了更为重要的角色，他忙于铁路建设、桥梁设计和铁路车辆生产问题，这些工作已经远远超越了他最初所关注的机车设计问题。<br>美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。该车配备了典型的美国本土化改良——排障器，即架设在火车头前方用于将离群动物从铁轨上推开的设备。铁路铺设的成功吸引了大量美国本土公司涌入了机车制造业，生产出规格和载重量都不断增大的火车头来牵引大型车辆，而且还制造出了行驶距离更远的火车车身，这一切都超过了欧洲的铁路发展进程。马蒂亚斯·威廉·鲍德温（Matthias William Baldwin, 1795—1866年）是美国机车制造业的翘楚，他看到了新技术中蕴含的机遇。在为查尔斯·威尔逊·皮尔（Charles Wilson Peale）博物馆制造一种微型机车的订单上，他压上了全部身家，并最终创办了一家制造真正机车的成功企业。快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州（New Hampshire）曼彻斯特（Manchester）的阿莫斯克亚格（Amoskeag）机车制造厂等其他公司提供了现成的市场。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

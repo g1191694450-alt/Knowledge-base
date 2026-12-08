@@ -1,0 +1,64 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "chapter_id": "ch34",
+  "title": "第34章 亚洲：印度、缅甸及其他地区",
+  "source_file": "02-sources/2015-margolin-world-design-history-vol2/full-ch34.md",
+  "source_sha256": "01a7bb038d08edde0184bd152f8e7576a72e5042acd4e834e6995a3fff080e46",
+  "lines": 425,
+  "non_empty": 224,
+  "blocks": 22,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "逐块核查与建卡",
+  "counts": {
+    "blocks_read": 13,
+    "blocks_no_candidate": 9,
+    "blocks_pending": 22,
+    "semantic_units": 22,
+    "candidates": 189,
+    "new_cards": 167,
+    "admit": 167,
+    "reject": 22,
+    "applied": 167
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history-vol2/full-ch34.md"
+    ]
+  },
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history-vol2/full-ch34.md",
+      "sha256": "sha256:01a7bb038d08edde0184bd152f8e7576a72e5042acd4e834e6995a3fff080e46"
+    }
+  ],
+  "input_fingerprint": "sha256:9eb963362e85944317d1335fc67489abb45d280722f4b2cc86dff3157eda3c28",
+  "coverage": {
+    "source_blocks_total": 22,
+    "source_blocks_reviewed": 22,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 425,
+    "scope_lines_reviewed": 425
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:75870a13be9391b8f33b127752492784460f2afd76ff8fc7d525e6e12fec6844",
+    "semantic-units.jsonl": "sha256:d6d6eb684bb948bdb64da6eaa0b1c57876f6eb58bfa891a5ff15c93ded3418de",
+    "candidate-ledger.jsonl": "sha256:525ea0c7bc9baccced63e94bef7f4dd2d1e65699dedbe1a2543cdb4f7b5f4cc3",
+    "summary.md": "sha256:728bb655ff0cb12ee4ed798d4927b8b1d3dd7eefe870fff8a6dcf1f7b2332538"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:9eb963362e85944317d1335fc67489abb45d280722f4b2cc86dff3157eda3c28",
+    "omission_count": 0,
+    "acceptance_boundary": "逐块核对原文行范围、候选落点与新增证据引文；仅核对本地转写，未比对图像或PDF。"
+  }
+}

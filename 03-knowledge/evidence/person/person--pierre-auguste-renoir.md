@@ -1,0 +1,9 @@
+# 证据：皮埃尔·奥古斯特·雷诺阿
+
+- ku_id：`units/persons/person--pierre-auguste-renoir`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 18 'The Modern Design Movements' (Chinese translation).
+- 说明：第 18 章第一遍写回，引文为 `full-ch18.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--pierre-auguste-renoir-001 | units/persons/person--pierre-auguste-renoir | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L9 | 法国是绘画和文学先锋派人士的中心试验田。在众多艺术家中，居斯塔夫·库尔贝（Gustave Courbet, 1819—1877年）关于现实主义的乡村社会的绘画，还有爱德华·马奈（Édouard Manet, 1832—1883年）早期艺术的当代版本，这些早期艺术响应查尔斯·波德莱尔（Charles Baudelaire）的号召去描绘现实生活。虽然印象派画家也描绘他们周围的世界，但他们的画风没有那么写实。奥古斯特·雷诺阿（Auguste Renoir, 1841—1919年）用手势笔触描绘了法国中产阶级的休闲生活，这要求作画者对绘画方式非常注意。克劳德·莫奈（Claude Monet, 1840—1926年）探索了光线变化的特质，因为白天和黑夜不同的时间段，照射在普通的干草堆上的光是不同的。印象派画家对色彩学说有浓厚的兴趣，他们让赏画者更加容易注意到自然风景画呈现的是经过有机整合的事物，而不是显而易见随便整合的东西。当印象派画家的重心从画中素材的重要性转移到画画的技巧时，其他画派的艺术家则开始强调布局均匀的结构。乔治·修拉（Georges Seurat, 1859—1891年）对颜色间的关系进行了缜密的分析，得出了画是由成千上万的小点构成的结论。而保罗·塞尚（Paul Cézanne, 1839—1906年）在普罗旺斯艾克斯，通过用平色画蒙特·圣-维克多（Mont Sainte-Victoire），激进地改变了错觉图片空间的传统。这些试验颠覆了主体素材和技巧间的关系，使得乔治·修拉或保罗·塞尚的作品可以更容易被理解成是颜色、线条和平面的有机结合，这也适用于描绘具象的物体。最后，主体素材与技巧间的关系将被完全切断。这样，艺术家就可以给抽象图案的形式和颜色予以全新的意义。 | basic_fact | book_2015-margolin-world-design-history | — |

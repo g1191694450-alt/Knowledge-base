@@ -1,0 +1,73 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch18",
+  "title": "第18章 现代设计运动（1917—1940）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch18.md",
+  "source_sha256": "ba18e08446474f14ddd7c7ac33dc1367f0a58c5a241693c561b079ab42aaa286",
+  "lines": 630,
+  "non_empty": 373,
+  "blocks": 30,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 9,
+    "blocks_no_candidate": 21,
+    "blocks_pending": 0,
+    "semantic_units": 9,
+    "candidates": 115,
+    "admit": 109,
+    "pending": 0,
+    "reject": 6,
+    "applied": 109,
+    "new_cards": 0,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch18.md",
+      "sha256": "sha256:ba18e08446474f14ddd7c7ac33dc1367f0a58c5a241693c561b079ab42aaa286"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch18.md"
+    ]
+  },
+  "input_fingerprint": "sha256:00473229bf106eed786df8e054f442b4b2c3a2dfe0b5f6108a93425bdda7f81c",
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 630,
+    "scope_lines_reviewed": 630
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:214425c9ffa3f4933fc815ff5956929a2580b35416a0e164020df95bd4e55e1d",
+    "semantic-units.jsonl": "sha256:1d9bd2693d92e34c1cb3aca1d34f334ff9bc1e9dc797b6555bca224abe1cc0f3",
+    "candidate-ledger.jsonl": "sha256:f9a8b123ff40bb6f493d6e195dba877038e3e8d26e12aabca99e8140b1dfa32f",
+    "summary.md": "sha256:9c816b8a37fde3c1ef40790cbc1d3aaa5613d49255172e1072f07088aa70e5a9"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:00473229bf106eed786df8e054f442b4b2c3a2dfe0b5f6108a93425bdda7f81c",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "deep_rerun": {
+    "new_cards": 0,
+    "current_cards": 109,
+    "without_ku": 21,
+    "date": "2026-12-08"
+  }
+}

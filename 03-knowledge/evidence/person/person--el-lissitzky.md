@@ -1,0 +1,5 @@
+# 证据：埃尔·利西茨基
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--el-lissitzky-001 | units/persons/person--el-lissitzky | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L86, L93 | 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt）研究建筑。在利西茨基回俄一段时间后，他作为一个犹太人积极参与到建立犹太人的世俗文化运动中。1919年，他采用调整后的立体派（Cubist）画风为传统的逾越节（Passover）故事《小山羊》（Had Gadya）以及其他犹太儿童故事书作了插图。画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。<br>利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares），画中的红黑色正方形源自马列维奇的作画形式（彩图02）。他于1920年在维特伯斯克创作了这本书，但是直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书。在利西茨基的故事中，两个正方形来到了地球上，目睹了一场横扫一切的风暴。风暴过后，一个三维的红色结构植入到了黑色的土地上。在最后一幅漫画中，黑色正方形飞离了地面，留下了红色的正方形覆盖在三维结构上。据猜测红色正方形可能代表共产主义，而黑色正方形代表至上主义，但是没有任何迹象证实此种猜测。事实上，红色正方形也可能代表至上主义。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

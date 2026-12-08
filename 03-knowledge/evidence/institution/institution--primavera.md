@@ -1,0 +1,5 @@
+# 证据：“普里马韦拉”工作室
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--primavera-001 | units/institutions/institution--primavera | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L19 | 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。这些工作室在知名装饰艺术家和艺术家-装饰家协会活跃分子的领导下，为中产阶级提供室内设计服务和限量版家具。“巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera），由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立，他任命自己的妻子夏洛特·乔森特-吉列尔（Charlotte Chaucet-Guillere, 1878—1964）担任美术总监。乔森特-吉列尔早期学习绘画，为“巴黎春天”设计餐厅和卧室用品系列。毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise），而保罗·福洛（Paul Follot, 1877—1941）负责乐蓬马歇百货公司的工作室“波莫纳”（Pomone）。杜弗莱纳曾在19世纪90年代管理过朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室，而福洛为迈耶-格雷夫设计铜器、珠宝和纺织品。他们两位都是多才多艺的设计师，尽管两者都没有独特的风格。其他一些百货公司的工作室还有“斯塔迪”工作室（Studium），它附属于卢浮尔大型百货商场，由两位年轻的设计师领导，他们是艾蒂尔·科尔曼（Étienne Kohlmann, 1903—1988）和毛里斯·玛泰特（Maurice Matet, 1903—1989）。这些百货公司工作室定期在SDA沙龙办展览，通常按照功能主题，展示一系列装饰过的房间。因此他们也有这种需求，在1925年国家艺术装饰与现代工业博览会设计和建造自己的展厅。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

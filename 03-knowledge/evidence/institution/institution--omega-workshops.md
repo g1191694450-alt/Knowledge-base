@@ -1,0 +1,7 @@
+# 证据：欧米茄工坊
+
+- ku_id：`units/institutions/institution--omega-workshops`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--omega-workshops-001 | units/institutions/institution--omega-workshops | 产品；方法；意义；评价 | 2015-margolin-world-design-history | full-ch17.md L331-L340 | 另一个工艺工作室,是由艺术评论家罗杰·弗莱（Roger Fry, 1866—1934 年）于 1913 年成立<br>![](images/1f5f89b6addde85cf093dbdbba6a575818b15c299c91322ee763d0192b58dffa.jpg)<br>图 17.18: 本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅，1907年。<br>版权信息：Leicester Museum & Art Gallery, Leicestershire, UK/The Bridgeman Art Library<br>的欧米茄工坊（Omega Workshops），它是一个不怎么以商业市场为中心的组织。作为一个法国后印象派和立体派艺术的拥护者，弗莱的企业仿照了维也纳工坊和保罗·波烈的马丁工作室。欧米茄工坊由邓肯·格兰特（Duncan Grant, 1885—1978年）和瓦妮·莎贝尔（Vanessa Bell, 1879—1961年）共同指导，他们都是包括小说家弗吉尼亚·伍尔夫（Virginia Woolf）和批评家克莱夫·贝尔（Clive Bell）在内的布鲁姆斯伯里文学社（Bloomsbury literary group）的成员。欧米茄工坊为装饰艺术创建了新设计，包括面料、油漆家具、陶瓷、彩色玻璃、地毯、壁画，甚至菜单卡片等很大的范围。本着马蒂斯的精神，弗莱宣布：“艺术家的创作不仅满足需要，更为满足精神的快乐。”欧米茄很多的作品只是简单地给屏幕、盒子或椅子上色。他们的装饰有很大的意义，而不是他们的设计。但欧米茄工坊的重要性是基于对法国现代艺术的流派——马蒂斯流派，野兽般强烈的颜色和立体的多面平面塑料形象，这在英国应用艺术家以及手工艺者中几乎是独一无二的。工作室取得更广泛的商业成功的产品是纺织品，这被法国刊载并被英国其他公司模仿。突出的例子包括“阿蒙诺菲斯”（Amenophis），由罗杰·弗莱设计的具有鲜艳颜色的旋转图案（彩图63）。<br>欧米茄工坊在伦敦开设了自己的商店，售卖范围广泛的产品。委托人与供应商合作，比如德律阿得斯手工艺公司提供结合原始木框架装有藤条座椅和靠背的椅子，其他公司制造的地毯、丝绸和陶器。阿什比和他的艺术和手工艺朋友憎恨强烈的欧米茄设计风格。阿什比称它们“只是一个违背真理与美的犯罪”。然而，艺术史学家伊莎·贝尔斯科（Isabelle Anscombe）指出，欧米茄工坊在现代英国设计史上具有重要的地位。与欧洲其他地方发生的新艺术运动相比，它的产品是面对少数人的。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

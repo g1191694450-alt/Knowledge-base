@@ -1,0 +1,108 @@
+building     | building--palace-of-phaistos               | 斐斯托斯宫殿（Palace of Phaistos）     | 被建造、不可移动、可进入的宫殿群。
+building     | building--tomb-of-tutankhamen              | 图坦卡蒙陵墓（Tomb of Tutankhamen）    | 被建造、不可移动、可进入；1922年发现，含大量家具。
+concept      | concept--afterlife                         | 来世（Afterlife）                  | 埃及对死后世界的重视，解释象形文字用途、随葬家具与奢侈品，属多术语思想整体。
+concept      | concept--confucianism                      | 儒家思想（Confucianism）             | 强调个人美德的中国哲学思想。
+concept      | concept--daoism                            | 道家（Daoism）                     | 强调人和宇宙关系的中国哲学思想。
+concept      | concept--legalism                          | 法家（Legalism）                   | 认为只有严厉法律才能管理人民生活的思想。
+concept      | concept--market-economy                    | 市场经济（Market Economy）           | 由农业剩余、工艺品、文字与钱币构成的初级经济体系，属多术语思想整体。
+culture      | culture--banpo                             | 半坡文化（Banpo）                    | 仰韶文化村落，有专门制陶区与彩陶符号。
+culture      | culture--cishan                            | 磁山文化（Cishan）                   | 中国最古老的新石器文化之一，约前7000。
+culture      | culture--cycladic                          | 基克拉迪文化（Cycladic）               | 前3000—前1600的岛屿考古文化，属爱琴海文明早期。
+culture      | culture--dawenkou                          | 大汶口文化（Dawenkou）                | 前4100—前2600，以白黏土三足大口陶器与玉、象牙工艺品著称。
+culture      | culture--erligang                          | 二里岗文化（Erligang）                | 前1600—前1400，延续二里头青铜铸造，器型更统一。
+culture      | culture--erlitou                           | 二里头文化（Erlitou）                 | 前2000—前1500早期青铜时代社会，有宫殿城市与青铜工坊。
+culture      | culture--harappan                          | 哈拉帕文化（Harappan）                | 印度河流域早期文化，后来发展出哈拉帕、摩亨佐达罗等城市。
+culture      | culture--longshan                          | 龙山文化（Longshan）                 | 前3000—前1900，黄河流域最晚新石器文化，夯土城墙、护城河、薄壁黑陶、养蚕。
+culture      | culture--olmec                             | 奥尔梅克文化（Olmec）                  | 约前1400中美洲文化，以玉、黑曜石、磁铁矿奢侈品与文字/历法闻名。
+culture      | culture--peiligang                         | 裴李岗文化（Peiligang）               | 约前7000，最早生产陶器的文化之一，典型为带小把手红陶壶。
+culture      | culture--phoenicians                       | 腓尼基文化（Phoenicians）             | 本章明确称“腓尼基文化”，以城市、贸易、工艺与字母文字共享，无统一国家边界。
+culture      | culture--ubaid                             | 奥贝德文化（Ubaid）                   | 前国家阶段的聚居农业文化，符合考古学文化。
+culture      | culture--urnfield                          | 瓮棺文化（Urnfield Culture）         | 约前1300—前750，金属器具分布广，含战车与丧葬马车。
+culture      | culture--uruk                              | 乌鲁克文化（Uruk）                    | 前4000—前3100的考古学文化，与早期苏美尔文明重叠。
+culture      | culture--yangshao                          | 仰韶文化（Yangshao）                 | 前5200—前3000黄河流域定居农耕文化，以彩陶著称。
+event        | event--bantu-migration                     | 班图迁徙（Bantu Migration）          | 前1000—前500人口从尼日利亚、喀麦隆迁往中非与南非。
+event        | event--battle-of-kadesh                    | 卡迭石之战（Battle of Kadesh）        | 前1274年赫梯对抗埃及，一次性事件，有参与方与战车数量。
+event        | event--qin-script-unification              | 秦始皇统一文字（Qin Script Unificati   | 前2世纪秦始皇统一中国各地字体为小篆。
+person       | person--ahiram                             | 阿希雷姆（Ahiram）                   | 比布鲁斯国王；其石棺刻有现存最早腓尼基字母铭文之一。
+person       | person--cheops                             | 基奥普斯/胡夫（Cheops）                | 法老，吉萨大金字塔建造者，赫特弗瑞丝之子。
+person       | person--croesus                            | 克利萨斯王（Croesus）                 | 吕底亚国王，前560—前546在位；铸造牛狮相对图案硬币。
+person       | person--cyrus-the-great                    | 居鲁士大帝（Cyrus the Great）         | 前539年发动战争，波斯人征服巴比伦。
+person       | person--darius-i                           | 大流士一世（Darius I）                | 波斯国王；统治伊始硬币刻国王肖像，表明经济受其控制。
+person       | person--hetepheres                         | 赫特弗瑞丝（Hetepheres）              | 王后，基奥普斯之母；其家具碎片在吉萨大金字塔附近发现。
+person       | person--minos                              | 弥诺斯王（King Minos）               | 克里特文明得名于他；本章只给这一命名关系。
+person       | person--tutankhamen                        | 图坦卡蒙（Tutankhamen）              | 新王朝法老，前1333—前1323；1922年发现其陵墓与家具。
+place        | place--aegean                              | 爱琴海（Aegean）                    | 爱琴海文明所在的地理区域。
+place        | place--britain                             | 英国（Britain）                    | 青铜时代约前2100—前700，工艺品丰富。
+place        | place--byblos                              | 比布鲁斯（Byblos）                   | 主要腓尼基城市；阿希雷姆石棺出土地。
+place        | place--chanhu-daro                         | 昌胡达罗（Chanhu-Daro）              | 印度河流域城市之一。
+place        | place--cornwall                            | 康沃尔（Cornwall）                  | 西欧陶罐来源地。
+place        | place--crete                               | 克里特岛（Crete）                    | 米诺斯文明所在地。
+place        | place--cyclades                            | 基克拉迪群岛（Cyclades）               | 爱琴海文明早期发源的群岛。
+place        | place--fertile-crescent                    | 新月沃地（Fertile Crescent）         | 可回答“在……之内”的地理区域，包含美索不达米亚与腓尼基。
+place        | place--giza                                | 吉萨（Giza）                       | 大金字塔与赫特弗瑞丝家具发现地，地理实体。
+place        | place--harappa                             | 哈拉帕（Harappa）                   | 印度河流域城市之一。
+place        | place--indus-river                         | 印度河（Indus River）               | 印度河流域文明所在的河流与地理区域。
+place        | place--jiangzhai                           | 姜寨（Jiangzhai）                  | 仰韶文化遗址，出土带符号陶器。
+place        | place--kamares-cave                        | 卡马瑞斯洞穴（Kamares Cave）           | 卡马瑞斯陶罐发现地，可俯瞰斐斯托斯宫殿群。
+place        | place--knossos                             | 克诺索斯（Knossos）                  | 克里特岛地点，弥诺斯宫殿所在地。
+place        | place--mesopotamia                         | 美索不达米亚（Mesopotamia）            | 底格里斯河与幼发拉底河之间的地理实体，可回答“在……之内”。
+place        | place--niger                               | 尼日尔（Niger）                     | 发现前1500铜铁工艺品与前800熔炉。
+place        | place--nile                                | 尼罗河（Nile）                      | 埃及文明发源的地理实体，可回答“在……之内”。
+place        | place--north-wales                         | 北威尔士（North Wales）              | 铜矿开采重要地区。
+place        | place--phaistos                            | 斐斯托斯（Phaistos）                 | 克里特岛地点，有宫殿群。
+place        | place--scandinavia                         | 斯堪的纳维亚（Scandinavia）            | 北欧地区，青铜时代依赖铜锡进口，发展丰富装饰语汇。
+place        | place--sidon                               | 西顿（Sidon）                      | 主要腓尼基城市之一。
+place        | place--tyre                                | 泰尔（Tyre）                       | 主要腓尼基城市之一。
+place        | place--xian                                | 西安（Xi'an）                      | 半坡村落所在地区。
+place        | place--yellow-river                        | 黄河（Yellow River）               | 仰韶、大汶口、龙山等文化所在的黄河流域。
+procedure    | procedure--coil-building                   | 泥条盘筑法（Coil Building）           | 仰韶制陶使用的泥条盘筑法，可重复、有步骤。
+procedure    | procedure--oracle-bone-divination          | 甲骨占卜（Oracle Bone Divination）   | 灸热甲骨至裂纹，祭司据裂纹用青铜针刻卜辞。
+procedure    | procedure--sericulture                     | 养蚕制丝（Sericulture）              | 龙山文化饲养驯化桑蚕生产丝绸，可重复。
+procedure    | procedure--shipbuilding                    | 造船（Shipbuilding）               | b04 给出船体、装配、机械知识与跨工种协调，工序成立。
+publication  | publication--a-short-history-of-africa     | 《非洲简史》（A Short History of Af   | Robert Oliver & J. D. Fage, 1962, Penguin；非洲参考书。
+publication  | publication--allan-erlitou                 | 《二里头和中国文明的形成》（Erlitou and th   | Sarah Allan, Journal of Asian Studies 66:2, 2007；二里头与夏商理论。
+publication  | publication--alpern-iron-in-sub-saharan-africa | 《他们是否发明了它？撒哈拉以南非洲的铁》（Did The   | Stanley Alpern, History in Africa 32, 2005；非洲冶铁争论。
+publication  | publication--barbieri-low-wheeled-vehicles | 《中国青铜时代的轮动车辆》（Wheeled Vehicl   | Anthony Barbieri-Low, Sino-Platonic Papers 99, 2000；网络文章。
+publication  | publication--beale-bevelled-rim-bowls      | 《斜边碗及其对公元前四千纪晚期变化与经济组织的意义》（B   | Thomas Beale, Journal of Near Eastern Studies 37:4, 1978；乌鲁克斜边碗。
+publication  | publication--chinese-arts-and-crafts       | 《中国传统工艺》（Chinese Arts & Craf   | 杭间、郭秋惠，2006，China Intercontinental Press；中国早期手工艺参考。
+publication  | publication--furniture-a-concise-history   | '《家具简史》（Furniture: A Concise   | Edward Lucie-Smith, 1979, Oxford University Press；埃及家具参考。
+publication  | publication--kaogong-ji                    | 《考工记》（Kaogong Ji）              | 中国手工业史最早书籍，分6大类30种工作，检验评估工匠。
+publication  | publication--stig-sorensen-scandinavia-bronze | 《青铜时代的斯堪的纳维亚》（Scandinavia in   | Marie Louise Stig-Sørensen；北欧青铜时代网络文章。
+publication  | publication--technology-in-the-ancient-world | 《古代世界的科技》（Technology in the    | Henry Hodges, 1970, Barnes & Noble；本章参考书。
+term         | term--artisan                              | 工匠（Artisan）                    | 全职制造者，与大规模项目设计者分化，是苏美尔社会特征。
+term         | term--bamboo-slip                          | 竹简（Bamboo Slip）                | 纸前用于记录长信息的竹片，用皮绳或丝弦串连。
+term         | term--bireme                               | 双排桨快艇（Bireme）                  | 腓尼基战船类型，每边两排桨手，有桅杆船帆。
+term         | term--black-pottery                        | 黑陶（Black Pottery）              | 龙山文化磨光薄壁黑陶，带优雅长柄。
+term         | term--bronze-age                           | 青铜时代（Bronze Age）               | 欧洲以工具发展为代表，地区时期不同；英国前2100—前700。
+term         | term--bronze-inscription                   | 金文（Bronze Inscription）         | 铸刻于青铜器上的文字，也见于钱币与印章。
+term         | term--brush                                | 毛笔（Brush）                      | 中国书法家的书写工具，通过笔画变化创造书法。
+term         | term--bullock-cart                         | 牛车（Bullock Cart）               | 木轮、公牛拉动，有座椅式与载货式，纵横木梁挽具。
+term         | term--chariot                              | 战车（Chariot）                    | 可下定义的车辆类别；由轮车发展而来，用于军事。
+term         | term--chopsticks                           | 筷子（Chopsticks）                 | 商朝以青铜制作的第一双筷子。
+term         | term--clay-tablet                          | 泥板文书（Clay Tablet）              | 可下定义的文献载体；用于商业、行政、学校与宗教。
+term         | term--cretan-script                        | 克里特线形文字（Cretan Script）         | 爱琴海文明未破译的文字系统总称。
+term         | term--glazed-pottery                       | 硬质带釉陶器（Glazed Pottery）         | 周初白陶消失后出现的硬质带釉陶器。
+term         | term--iron-age                             | 铁器时代（Iron Age）                 | 非洲直接从石器时代进入铁器时代；铁用于农具、武器等。
+term         | term--lacquerware                          | 漆器（Lacquerware）                | 发源于中国的器物，二里头已见早期样例，周朝延续传统。
+term         | term--large-seal-script                    | 大篆（Large Seal Script）          | 周代主要书写文字，由曲线直线组成，后用于印章。
+term         | term--linear-a                             | 线形文字A（Linear A）                | 前1700—前1550的连续音节文字。
+term         | term--logographic-script                   | 语标文字（Logographic Script）       | 每字代表事物或语法要素的文字系统。
+term         | term--long-count                           | 长历法（Long Count）                | 奥尔梅克人可能是创造者，拉丁美洲早期文化采用的历法系统之一。
+term         | term--painted-pottery                      | 彩陶（Painted Pottery）            | 可下定义的器物类别，需制陶与上釉两道工序。
+term         | term--plow                                 | 犁（Plow）                        | 可下定义的工具类别；可能是第一个动物驱动的复合工具。
+term         | term--potter-wheel                         | 陶轮（Potter's Wheel）             | 可下定义的装置类别，含慢轮与快轮；被一些学者视为第一个机械装置。
+term         | term--proto-bantu                          | 原始班图语（Proto-Bantu）             | 尼日利亚、喀麦隆地区语言，衍生出撒哈拉以南大部分语言。
+term         | term--red-pottery                          | 红陶（Red Pottery）                | 裴李岗典型红陶壶与仰韶红陶，可下定义。
+term         | term--regular-script                       | 楷书（Regular Script）             | 最后一阶段字体，使用近2000年，比先前更流畅。
+term         | term--shipwright                           | 造船师（Shipwright）                | 介于工匠与建筑师之间的设计者，需机械知识与跨工种沟通。
+term         | term--silk                                 | 丝绸（Silk）                       | 龙山文化养蚕驯化桑蚕生产丝绸，可下定义。
+term         | term--small-seal-script                    | 小篆（Small Seal Script）          | 前2世纪秦始皇统一文字后的字体，比先前更抽象。
+term         | term--tyrian-purple                        | 叙利亚紫（Tyrian Purple）            | 从海螺提取的紫色染料，腓尼基出口品，可下定义。
+term         | term--warring-states-period                | 战国时代（Warring States Period）    | 周代末期，科技与知识文化生活繁荣。
+term         | term--wheel                                | 轮子（Wheel）                      | 可下定义的装置；木制、有轴孔，是轮车与战车的基础。
+term         | term--white-pottery                        | 白陶（White Pottery）              | 大汶口白黏土陶器；商朝白陶在周初消失。
+work         | work--athenian-trireme-relief              | 雅典三排桨座战船浮雕（Athenian Trireme    | 图2.05的具体浅浮雕，希腊，前400年。
+work         | work--clay-cart-model                      | 黏土牛车模型（Clay Cart Model）        | 图2.09的具体牛车模型，摩亨佐达罗，约前2400。
+work         | work--isleham-hoard                        | 埃斯勒姆宝库（Isleham Hoard）          | 剑桥郡埃斯勒姆最大青铜器宝库，前1000左右，含剑、矛、斧、盔甲、马具。
+work         | work--oracle-bone                          | 甲骨（Oracle Bone）                | 图2.11的商朝甲骨，刻有卜辞。
+work         | work--sumerian-akkadian-inscription        | 苏美尔-阿卡德双语楔形铭文（Sumerian-Akkad   | 图2.02的具体铭文，巴比伦，前4—前1世纪。

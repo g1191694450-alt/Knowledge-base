@@ -1,0 +1,5 @@
+# 证据：伊拉·沃罗卡
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--ilarie-voronca-001 | units/persons/person--ilarie-voronca | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L674 | 两年后，《现代》对罗马尼亚前卫派的说法受到《75 HP》的挑战，《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳（Victor版权信息：Biblioteca Academiei Romane. | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

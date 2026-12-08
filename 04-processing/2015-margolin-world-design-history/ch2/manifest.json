@@ -1,0 +1,74 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch2",
+  "title": "第2章 早期文明",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch02.md",
+  "source_sha256": "c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22",
+  "lines": 278,
+  "non_empty": 149,
+  "blocks": 15,
+  "status": "completed",
+  "created": "2026-12-06",
+  "stage": "语义验收已通过",
+  "counts": {
+    "blocks_read": 13,
+    "blocks_no_candidate": 2,
+    "blocks_pending": 0,
+    "semantic_units": 78,
+    "candidates": 239,
+    "admit": 181,
+    "pending": 27,
+    "reject": 31,
+    "applied": 181,
+    "new_cards": 172,
+    "merged_into_existing": 9
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch02.md",
+      "sha256": "sha256:c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch02.md"
+    ]
+  },
+  "input_fingerprint": "sha256:521bbf6dd018a4a8d0f0e065442256f7d547aca1f7e3f6a5ca9bfa95a8b95f45",
+  "coverage": {
+    "source_blocks_total": 15,
+    "source_blocks_reviewed": 15,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 278,
+    "scope_lines_reviewed": 278
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c6f8a1923dcf367bd53b6e5a53901e3af07c6e84ea5ebb9a07ae8fdbdfc37ce4",
+    "semantic-units.jsonl": "sha256:a71e757cfc71796180ee3d5082e93a1bbe8600b223e6e252f234fa8cb24129ff",
+    "candidate-ledger.jsonl": "sha256:2eaec51e80fe9d54e5a66fabb0afe247dc978aae01d39262f152b7507989c0b8",
+    "summary.md": "sha256:662bcbd41ed2b190bea149d0f2278ea7ddc109896dd4b837c01d87c37437e78f"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-06",
+    "source_version": "sha256:521bbf6dd018a4a8d0f0e065442256f7d547aca1f7e3f6a5ca9bfa95a8b95f45",
+    "omission_count": 0,
+    "acceptance_boundary": "范围：full-ch02.md 全部 278 行、15 个 block（13 read + 2 no_candidate）；78 个 semantic unit、239 个候选、181 个 applied（172 张新卡 + 9 张既有卡补足）。边界：本次验收确认覆盖与候选召回，不确认卡片陈述真伪；108 张新卡仍为第一遍薄卡，27 个候选仍 pending，claim-C5–C12 均 partial；未做独立外部核实。"
+  },
+  "batch_1_review": {
+    "full_source_han": 15144,
+    "body_han": 14746,
+    "included_blocks": 13,
+    "added_cards": 0,
+    "chapter_cards": 183,
+    "active_cards": 183
+  }
+}

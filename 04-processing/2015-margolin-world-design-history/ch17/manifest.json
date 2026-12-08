@@ -1,0 +1,71 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch17",
+  "title": "第17章 欧美现代设计",
+  "profile": "compact-v4",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch17.md",
+      "sha256": "sha256:3480e2b8935627e5b9daab29735beafb6fd44c5b9ca0949ea611ed124e0231f1"
+    }
+  ],
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch17.md",
+  "source_sha256": "3480e2b8935627e5b9daab29735beafb6fd44c5b9ca0949ea611ed124e0231f1",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch17.md"
+    ]
+  },
+  "input_fingerprint": "sha256:a3ab4e5f319cd3f9de4343c6422ec084e46ee26f14cdce04c77a5962ea629b1e",
+  "coverage": {
+    "source_blocks_total": 42,
+    "source_blocks_reviewed": 42,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 829,
+    "scope_lines_reviewed": 829
+  },
+  "counts": {
+    "semantic_units": 42,
+    "candidates": 25,
+    "admit": 25,
+    "reject": 0,
+    "pending": 0,
+    "applied": 25,
+    "deferred": 0,
+    "new_cards": 0,
+    "existing_kus": 22,
+    "existing_relations": 3,
+    "new_relations": 0,
+    "blocks_read": 42,
+    "blocks_no_candidate": 29
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:a3ab4e5f319cd3f9de4343c6422ec084e46ee26f14cdce04c77a5962ea629b1e",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:8095d6183e38df08e0b68b3ee8836e3373c48509c7ddbf241504758ba98b5346",
+    "semantic-units.jsonl": "sha256:375eff52509a258e530a5cd9c0cdea432b27f4b214aeef524cd00699ca3271a9",
+    "candidate-ledger.jsonl": "sha256:6f1f6832300244e271f7e61ad2e3da02b75998a8ac66dda099dabe9d348738ca",
+    "summary.md": "sha256:0a76eca72bfdc472b3b76ba61dfde3b378ff9c98b2fc61a54ac7b533fb8eb844"
+  },
+  "stage": "第三批：独立对象与空块复审",
+  "deep_rerun": {
+    "new_cards": 0,
+    "current_cards": 249,
+    "without_ku": 29,
+    "date": "2026-12-08"
+  }
+}

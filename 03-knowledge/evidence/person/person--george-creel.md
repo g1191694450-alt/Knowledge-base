@@ -1,0 +1,9 @@
+# 证据：乔治·克瑞尔
+
+- ku_id：`units/persons/person--george-creel`
+- 来源：Victor Margolin, World History of Design, Vol. 1, 2015, ch. 19 'World War I' (Chinese translation).
+- 说明：第 19 章第一遍写回，引文为 `full-ch19.md` 对应行逐字摘录。
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--george-creel-001 | units/persons/person--george-creel | 描述；知识主体；来源语境 | 2015-margolin-world-design-history | L67, L71 | 战争开始不久，德国发起宣传攻势以保持前线和后方士气。这个宣传是由战时办公室或战时新闻办公室发出的，同时，德国媒体也会发布新闻。在得知了德国的计划后，英国在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下建立了一个战时宣传部。其目的是寻求国内外对这场战争的支持。凭借他们在新闻业方面的专长，英国人很快超过了德国人。同时，作家赫伯特·乔治·威尔斯（H.G.Wells, 1866—1946年）和小说家阿瑟·柯南道尔（Arthur Conan Doyle, 1859—1930年）也在这个宣传部中发挥了与照片宣传同等重要的作用。战时宣传部发行的第一本小册子中展示了荷兰画家、漫画家路易斯·雷马克斯（Louis Raemakers, 1869—1956年）所作的有关德国士兵的贬义漫画插图。这些插图旨在指控那些支持德国军队对比利时公民进行恐怖活动的人。在1917年初，英国政府成立了一个信息科，全面负责小册子、报纸照片、战争画和电影等相关材料信息的宣传。在一年之内，该信息科升级为国家级的政府信息部，并由加拿大报业大亨比弗布鲁克勋爵（Lord Beaverbrook, 1879—1954年）负责。在布鲁克的领导下，信息部作为一个专门对敌国宣传的单位。洛德·诺斯克利夫（Lord Northcliffe, 1865—1922年），另一个报纸大亨，拥有《伦敦时报》和一些其他报纸，也是这个信息部的一个领导。<br>1917年宣战后，美国政府立即成立了一个综合性的宣传机构——公共信息委员会（Committee on Public Information），以促进战争宣传。机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领，该委员会由大约20个部门组成，覆盖所有媒体报纸和杂志上的广告、公共演讲、漫画和电影。克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导。当时，吉布森正担任插画家协会主席，该协会成立于1901年。吉布森从这个协会里招募了许多设计战时海报的艺术家。包括国内一些主要的插画家，如霍华德·钱德勒·克里斯蒂、詹姆斯·蒙哥马利·弗拉格、约瑟夫·里因德克（Joseph C.Leyendecker, 1874—1951年）、路易·费彻（Louis Fancher, 1844—1944年）、罗伯特·怀尔德克（Robert Wildhack, 1881—1940年）和弗雷德·库珀（Fred Cooper, 1883—1961年）。尽管美国是最后一个加入战争的大国，但其制作的海报比其他任何国家都多，估计高达2,500幅。吉布森批评一些部门最初的海报设计太过文字化，呼吁设计更多形象化的海报，“形象化的海报能够生动地描绘国家的需求，不管是在乡村、公路，还是美国的其他地方都应该随处可见”。 | basic_fact | book_2015-margolin-world-design-history | — |

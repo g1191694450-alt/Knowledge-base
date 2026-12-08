@@ -1,0 +1,7 @@
+# 证据：朱利叶斯·克林格尔（Julius Klinger）
+
+- ku_id：`units/persons/person--julius-klinger`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--julius-klinger-001 | units/persons/person--julius-klinger | 供稿 | 2015-margolin-world-design-history | full-ch17.md L212 | 大概是格罗瓦尔德将伯恩哈德在豪乐鲍姆和施密特工作时的同事组合到了一起，而这其中就包含了汉斯·鲁迪·尔特（Hans Rudi Erdt, 1881—1918年），来柏林之前，他曾在慕尼黑学习实用艺术。朱利叶斯·吉普开斯·尔特（Julius Gipkens.Erdt, 1881—1918年），他是尔特的一位学徒。朱利叶斯·克林格尔（Julius Klinger, 1876—1942年）则是一位为《青年》图 17.13: 卢西恩·伯恩哈德，西文粗体字字体，小册子，1913 年。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

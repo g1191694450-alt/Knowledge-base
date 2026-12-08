@@ -1,0 +1,5 @@
+# 证据：塞尔瓦多·巴尔托洛齐
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--salvador-bartolozzi-001 | units/persons/person--salvador-bartolozzi | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L625 | 法国的影响力在马德里的三个顶尖设计师的作品中体现得尤为明显，他们是费德里科·里巴斯（Federico Ribas, 1890—1952）、塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）、拉斐尔·佩纳戈斯（Rafael de Penagos, 1889—1954）。这些设计师都是以艺术家身份转入设计领域的。在1914年第一次世界大战爆发，里巴斯返回西班牙之前，他在插画、漫画领域取得了成功，并担任布宜诺斯艾利斯和巴黎的时尚杂志的艺术总监。在马德里，他担任“芬芳少女”（Perfumería Gal）的艺术总监，并在那里工作了很多年。“芬芳少女”是一家为女性制作香水和化妆品的公司。他为公司设计包装、广告和海报时所采用的装饰风格，参考了厄特（Erté）在巴黎为一些法国时尚杂志设计的时装插图和杂志封面（见第22章）以及法国世纪之交的艺术家朱尔斯·谢雷特（Jules Chéret）设计的海报。里巴斯对装饰的重视也体现在为其他香水和洗浴用品的制造商设计的包装和广告中，如圣塞巴斯蒂安的“Perfumería Calber”，巴塞罗那的“Myrurgia”，后者的艺术总监是爱德华多·詹纳（Eduardo Jenner, 1882—1967）。马德里的“Perfumería Floralia”也是其中之一，里巴斯的对手塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）为这家公司设计了广告和海报。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

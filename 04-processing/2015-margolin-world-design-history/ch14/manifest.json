@@ -1,0 +1,79 @@
+{
+  "doc_id": "2015-margolin-world-design-history",
+  "chapter_id": "ch14",
+  "title": "第14章 加拿大、澳大利亚和新西兰（1300—1900）",
+  "source_file": "02-sources/2015-margolin-world-design-history/full-ch14.md",
+  "source_sha256": "0daa2e3e3a2aabe0e9b9fade244d1b669a40ea757b52f6f90e5ce8d74d57fb4f",
+  "lines": 503,
+  "non_empty": 267,
+  "blocks": 24,
+  "status": "completed",
+  "created": "2026-12-08",
+  "stage": "第三批：独立对象与空块复审",
+  "counts": {
+    "blocks_read": 13,
+    "blocks_no_candidate": 11,
+    "blocks_pending": 0,
+    "semantic_units": 13,
+    "candidates": 159,
+    "admit": 153,
+    "pending": 0,
+    "reject": 6,
+    "applied": 153,
+    "new_cards": 91,
+    "merged_into_existing": 0
+  },
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-margolin-world-design-history/full-ch14.md",
+      "sha256": "sha256:0daa2e3e3a2aabe0e9b9fade244d1b669a40ea757b52f6f90e5ce8d74d57fb4f"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-margolin-world-design-history/full-ch14.md"
+    ]
+  },
+  "input_fingerprint": "sha256:d54a7afb47711c13fc5a42385583b4b5c917085f337d82a2cf9414915af9eb13",
+  "coverage": {
+    "source_blocks_total": 24,
+    "source_blocks_reviewed": 24,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 503,
+    "scope_lines_reviewed": 503
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:8577bc5323f77f3153ae9f804f74a6212af4a81d27e22b64e14abb68d1150829",
+    "semantic-units.jsonl": "sha256:c98c1c98cc5fef5aab7057ef5e9c2a091758f80520f96eea2b883aa23d35c208",
+    "candidate-ledger.jsonl": "sha256:acae74d6fd3bd43a6bceb39ce91bf6ab9a12968de33b50a7012dca6f4ee9dff9",
+    "summary.md": "sha256:a4b255ffd52541b3a7ba3529c832d71f98f46129c63d791e015dc295fd5796cf"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "codex",
+    "reviewed_at": "2026-12-08",
+    "source_version": "sha256:d54a7afb47711c13fc5a42385583b4b5c917085f337d82a2cf9414915af9eb13",
+    "omission_count": 0,
+    "acceptance_boundary": "复核原包的块与卡片落点，逐项列出未建块的对象、原文行号和排除理由，复读所有新增卡的证据行。仅核对本地转写；未比对图像或PDF。"
+  },
+  "profile": "compact-v4",
+  "reverse_audit": {
+    "new_cards": 2,
+    "current_cards": 62,
+    "without_ku": 12,
+    "date": "2026-12-08"
+  },
+  "deep_rerun": {
+    "new_cards": 91,
+    "current_cards": 153,
+    "without_ku": 11,
+    "date": "2026-12-08"
+  }
+}

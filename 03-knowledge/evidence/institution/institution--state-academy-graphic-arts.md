@@ -1,0 +1,5 @@
+# 证据：国家图形艺术学院
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--state-academy-graphic-arts-001 | units/institutions/institution--state-academy-graphic-arts | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L419 | 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。奇肖尔德曾在莱比锡城的国家图形艺术学院（State Academy for the Graphic Arts）学习书法与传统版式，版式和书籍装帧设计师沃尔特·蒂曼（Walter Tiemann, 1876—1951）是这里的校长。1923年，奇肖尔德在魏玛参观了正在进行中的包豪斯展，并受现代设计影响转变自己的设计风格，其中最强烈的影响当来自莫霍利·纳吉在新版式上所做的尝试，莫霍利在这里清楚地说明了版式设计的主要目的，指定摄影是插图最为精确的表现手段，并且放宽了版式排线的限定。俄罗斯艺术家艾尔·李西茨基出版于柏林的革新性专著《关于两个正方形》（About Two Squares）和《为了声音》（For the Voice）也对奇肖尔德产生了影响。如同李西茨基的版式革新与其多元素的绘画作品“普朗恩”（Proun）有关一样，莫霍利也从他的构成主义艺术作品中获得了版式的设计法则。奇肖尔德在他的基本排版法则中同时引入了李西茨基和莫霍利·纳吉的思想，这个结论第一次公开于1925年10月出版的德国印刷期刊《版式传播》（Typographic Communication）特刊上，奇肖尔德的十项准则是对莫霍利·纳吉有关于“新版式当有目的”之说发出的回声，在此之外，他还添加了几条特别的规则：禁止使用装饰；所有字体都应无衬线；按照非对称的方式排列。为了强调其准则的正确性，奇肖尔德还以包括李西茨基、莫霍利·纳吉、库尔特·施维特斯、赫伯特·拜耳和马克斯·布肖茨（Max Burchartz）在内的先锋派艺术家和设计师为例。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

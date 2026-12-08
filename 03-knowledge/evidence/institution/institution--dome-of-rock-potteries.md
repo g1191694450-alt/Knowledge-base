@@ -1,0 +1,5 @@
+# 证据：圆顶清真寺陶瓷
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--dome-of-rock-potteries-001 | units/institutions/institution--dome-of-rock-potteries | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L357 | 阿什比（Ashbee）建立了一家编织工作室——耶路撒冷纺织厂，大量的学徒使用红十字会捐献的织布机进行练习。他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业。在阿什比（Ashbee）看来，吹制玻璃是最优美、最富特色的巴基斯坦手工艺之一。他谴责了该行业在西方工业化影响下的衰败，鼓励对其进行恢复，如同面对工业竞争的影响而不断削弱本地手工业的情况下，对本地手工业进行复兴的主张。阿什比（Ashbee）复兴传统手工艺最雄心勃勃的行为，是创建圆顶清真寺陶瓷（Dome of the Rock Potteries）来为圣殿山的圆顶清真寺修补瓷砖，此处是耶路撒冷最神圣的圣地所在。按照耶路撒冷支持社团的请求，来自土耳其的工匠并非巴勒斯坦的阿拉伯人，而是亚美尼亚人（Armenians）。戴维·欧迪安（David Ohannessian, 1884—1963）、陶瓷家尼沙恩·贝利昂（Neshan Balian, 1882—1964）和他的妻子塔库希（Takuhi, 1885—1961）以及画家马格蒂斯·卡拉卡施安（Megerdish Karakashian, 1895—1963）开始尝试修复圆顶清真寺的瓷砖。由于技术和资金问题，这项工程并没有如期进行，最后，这些亚美尼亚人建立了两个自己的手工作坊，并均称为巴勒斯坦陶器厂，其一为卡拉卡施安（Karakashian）和贝利昂（Balian）合作，另外一家由欧迪安（Ohannessian）建立。这两家作坊主要制作陶瓷片、瓷砖和瓷器，通过多种途径选择装饰图案，其中包括伊兹尼克的传统土耳其陶瓷（Iznik）。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

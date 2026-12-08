@@ -1,0 +1,5 @@
+# 证据：亚历山大·罗德琴科
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--alexander-rodchenko-001 | units/persons/person--alexander-rodchenko | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L99, L147 | 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了近2000场扫盲活动。奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）领导艺术与生产分部（Art and Production Subsection），她之前与俄国未来主义关系密切。后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）曾协助她的工作。他们的成就之一就是重建了某些在内战期间停止运转的工艺车间并开设了一些新车间。另一个成就是组织召开了1919年的第一届全俄艺术与生产会议（First All-Russian Conference on Art and Production）。<br>罗德琴科主管“金工系”（Metfak），他同时也教授基础课。作为甘的构成主义宣言的支持者，罗德琴科相信恰当的设计问题及其解决方法可以诠释共产主义特色。他并不把设计看成一个美学问题，而是强调创作意图、创作技巧和材料的结合。作为一位艺术家，罗德琴科设计了苏联第一套工业设计课程。他教他的学生先画出精确图纸，再做出模型，对于实验家具更是如此。他对具有多种功能的物品格外感兴趣。在金工系中还有一位工程师，他负责教授生产技术领域的知识和引导学生思考工程方面的问题。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

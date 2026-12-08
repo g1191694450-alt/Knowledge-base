@@ -1,0 +1,5 @@
+# 证据：胡里奥·马拉加·格列奈
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--julio-malaga-grenet-001 | units/persons/person--julio-malaga-grenet | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L232 | 多彩多姿的封面以幽默的图画或漫画为特色，而内页排版则变化很大，有从整页漫画到插图与文章、小说结合的各种排版。和排版一样，绘画质量也有波动，既有精细微妙的描绘也有一些拙劣的表现，例如在有的版面上，有时候会模仿新艺术风格的字体，并添上由边线组成的边框。一些艺术家采用的来自新艺术运动的绘画风格，在布宜诺斯艾利斯被称为现代艺术（arte moderno）。在1898年至1941年《面孔与面具》的发行年间，该杂志从阿根廷以及其他国家，包括西班牙、意大利、乌拉圭、玻利维亚和秘鲁等地吸引了许多杰出的漫画家、艺术家、插画家和记者。其中包括身为另一本周刊《现代生活》（La Vida Moderna）合伙人的乌拉圭艺术家奥雷利奥·希门尼斯（Aurelio Giménez, 1877—1910）；曾为包括《面孔与面具》在内的许多杂志工作过的高产艺术家，亚历杭德罗·鲁克斯（Alejandro Roux, 1902—1960）；以及后来成为报纸《国家》（La Nación）的艺术总监，并被认为是阿根廷第一批广告艺术家之一的秘鲁艺术家和漫画师胡里奥·马拉加·格列奈（Julio Málaga Grenet, 1886—1963）。为《面孔与面具》杂志进行设计的艺术家中最突出的当属何塞·马利亚·曹（José María Cao, 1862—1918）。他年轻时就从西班牙东北部的加利西亚省来到了布宜诺斯艾利斯。曹擅长政治漫画，在他职业生涯初期，还曾因为画了一位阿根廷政治领袖人物而被短期监禁。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

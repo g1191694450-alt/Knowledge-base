@@ -1,0 +1,7 @@
+# 证据：本茨三轮机动车（1886）
+
+- ku_id：`units/works/work--benz-patent-motorwagen`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-work--benz-patent-motorwagen-001 | units/works/work--benz-patent-motorwagen | 形制；图版 | 2015-margolin-world-design-history | full-ch17.md L28, L30 | 图 17.01：卡尔·弗里德里希·奔驰，第一辆汽油动力，三轮机动车，1886年。版权信息：INTERFOTO/Alamy<br>1834—1900年）、威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）以及卡尔·本茨（Karl Benz, 1844—1929年）在19世纪80年代中期完善了内燃机并制造出第一批机动车。内燃机的能量来源于燃料燃烧时大量气体的膨胀，这种膨胀驱动活塞以给车辆供能。虽然戴姆勒并不是内燃机的发明者，但他将内燃机变得更小更轻并提升了它的转速。戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利。同年，他们制造了一台摩托车，这也是世界上第一辆摩托车。次年，本茨设计制作了一辆由发动机驱动的三轮燃油汽车（图17.01），这在汽油动力汽车生产领域，本茨是功不可没的。起初众人对他的这项发明持怀疑态度，但在他妻子和两个儿子共乘完成了65英里的试驾之后，大众开始购买这款车。同在1886年，戴姆勒定制了一台车身并装上了高速引擎，将它变成了第一台四轮机动车。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-08 |

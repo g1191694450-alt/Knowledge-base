@@ -1,0 +1,7 @@
+# 证据：维拉尔·德·奥内库尔
+
+- ku_id：`units/persons/person--villard-de-honnecourt`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-person--villard-de-honnecourt-001 | units/persons/person--villard-de-honnecourt | 设计活动 | 2015-margolin-world-design-history | full-ch04.md L98 | 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存。一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集，他和几个世纪后的李奥纳多·达·芬奇（Leonardo da Vinci）一样兴趣广泛。他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置。他对机器十分感兴趣，并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰。他和达·芬奇一样对工程概念感兴趣，维拉尔设想通过运用螺丝和杠杆制成升降重物的机器。除此之外，他还思考一些更为古怪的问题，如在水下切割木材。他与后人一样，还设想出解放人力的永动机（图4.04）。维拉尔密切观察大自然并绘制大量有关动物、鸟类和昆虫的图画。除此之外，他还观察并绘制了人像，包括裸体画像。 | basic_fact | book_2015-margolin-world-design-history | 2026-12-07 |

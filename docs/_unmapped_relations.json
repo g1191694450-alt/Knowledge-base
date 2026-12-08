@@ -1,0 +1,968 @@
+[
+ [
+  "building--great-pyramid-of-giza",
+  "person--cheops",
+  "建造者 | status: needs_evidence | source_span: L105-L119 | 谓词表缺口，待补谓词",
+  "building",
+  "person"
+ ],
+ [
+  "building--great-pyramid-of-giza",
+  "person--hetepheres",
+  "其母 | status: needs_evidence | source_span: L105-L119 | 谓词表缺口，待补谓词",
+  "building",
+  "person"
+ ],
+ [
+  "civilization--aegean",
+  "place--crete",
+  "克里特岛 | status: needs_evidence | source_span: L138 | 谓词表缺口，待补谓词",
+  "civilization",
+  "place"
+ ],
+ [
+  "civilization--egypt",
+  "building--great-pyramid-of-giza",
+  "纪念性建筑 | status: needs_evidence | source_span: L101 | 谓词表缺口，待补谓词",
+  "civilization",
+  "building"
+ ],
+ [
+  "civilization--minoan",
+  "building--palace-of-knossos",
+  "弥诺斯宫殿 | status: needs_evidence | source_span: L138 | 谓词表缺口，待补谓词",
+  "civilization",
+  "building"
+ ],
+ [
+  "civilization--minoan",
+  "work--harvester-vase",
+  "滑石礼器 | status: needs_evidence | source_span: L138 | 谓词表缺口，待补谓词",
+  "civilization",
+  "work"
+ ],
+ [
+  "civilization--mycenaean",
+  "work--mycenae-dagger",
+  "镶嵌匕首 | status: needs_evidence | source_span: L138 | 谓词表缺口，待补谓词",
+  "civilization",
+  "work"
+ ],
+ [
+  "concept--multiregional-hypothesis",
+  "person--milford-wolpoff",
+  "提出者，尚未写入 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "concept",
+  "person"
+ ],
+ [
+  "concept--out-of-africa",
+  "event--out-of-africa-migration",
+  "迁徙事件，尚未写入 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "concept",
+  "event"
+ ],
+ [
+  "concept--out-of-africa",
+  "person--christopher-stringer",
+  "理论提出者，尚未写入 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "concept",
+  "person"
+ ],
+ [
+  "concept--three-age-system",
+  "person--christian-jurgensen-thomsen",
+  "体系总结者，尚未写入 | status: needs_evidence | source_span: L65 | 谓词表缺口，待补谓词",
+  "concept",
+  "person"
+ ],
+ [
+  "concept--three-age-system",
+  "person--daniel-wilson",
+  "向英语世界传播者，尚未写入 | status: needs_evidence | source_span: L65 | 谓词表缺口，待补谓词",
+  "concept",
+  "person"
+ ],
+ [
+  "event--out-of-africa-migration",
+  "concept--out-of-africa",
+  "走出非洲理论 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "event",
+  "concept"
+ ],
+ [
+  "event--out-of-africa-migration",
+  "concept--multiregional-hypothesis",
+  "竞争理论 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "event",
+  "concept"
+ ],
+ [
+  "event--out-of-africa-migration",
+  "term--homo-sapiens",
+  "迁徙主体 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "event",
+  "term"
+ ],
+ [
+  "person--christian-jurgensen-thomsen",
+  "person--daniel-wilson",
+  "三时代体系的传播者 | status: needs_evidence | source_span: L65 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "person--christopher-stringer",
+  "event--out-of-africa-migration",
+  "迁徙事件，尚未写入 | status: needs_evidence | source_span: L29 | 谓词表缺口，待补谓词",
+  "person",
+  "event"
+ ],
+ [
+  "person--daniel-wilson",
+  "person--christian-jurgensen-thomsen",
+  "三时代体系的总结者 | status: needs_evidence | source_span: L65 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "person--hugh-honour",
+  "person--john-fleming",
+  "合著者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "person--john-fleming",
+  "person--hugh-honour",
+  "合著者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "person--louis-leakey",
+  "event--olduvai-tool-discovery",
+  "发现事件，尚未写入 | status: needs_evidence | source_span: L37 | 谓词表缺口，待补谓词",
+  "person",
+  "event"
+ ],
+ [
+  "person--marek-kohn",
+  "person--steven-mithen",
+  "共同提出者 | status: needs_evidence | source_span: L45 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "person--sarah-allan",
+  "political-entity--xia",
+  "质疑对象 | status: needs_evidence | source_span: L178 | 谓词表缺口，待补谓词",
+  "person",
+  "political-entity"
+ ],
+ [
+  "person--sarah-allan",
+  "political-entity--shang",
+  "主张为第一个朝代 | status: needs_evidence | source_span: L178 | 谓词表缺口，待补谓词",
+  "person",
+  "political-entity"
+ ],
+ [
+  "person--steven-mithen",
+  "person--marek-kohn",
+  "共同提出者 | status: needs_evidence | source_span: L45 | 谓词表缺口，待补谓词",
+  "person",
+  "person"
+ ],
+ [
+  "place--altamira",
+  "place--lascaux",
+  "同列的法国洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--denmark",
+  "procedure--bow-making",
+  "制弓工艺 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "place",
+  "procedure"
+ ],
+ [
+  "place--denmark",
+  "term--composite-tool",
+  "关联知识元 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "place",
+  "term"
+ ],
+ [
+  "place--el-castillo",
+  "place--altamira",
+  "同列的西班牙洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--font-de-gaume",
+  "place--lascaux",
+  "同列的法国洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--langdale-pike",
+  "procedure--ground-stone-technology",
+  "对玄武岩、绿岩等的打磨与抛光 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "place",
+  "procedure"
+ ],
+ [
+  "place--lascaux",
+  "place--altamira",
+  "同列的西班牙洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--olduvai-gorge",
+  "event--olduvai-tool-discovery",
+  "20 世纪 30 年代的发现活动 | status: needs_evidence | source_span: L37 | 谓词表缺口，待补谓词",
+  "place",
+  "event"
+ ],
+ [
+  "place--pech-merle",
+  "place--lascaux",
+  "同列的法国洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--saint-acheul",
+  "event--saint-acheul-discovery",
+  "19 世纪的发现活动 | status: needs_evidence | source_span: L41 | 谓词表缺口，待补谓词",
+  "place",
+  "event"
+ ],
+ [
+  "place--tassili-najjer",
+  "place--sahara",
+  "本章对撒哈拉岩画的总体表述 | status: needs_evidence | source_span: L99 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "place--vallon-pont-darc",
+  "place--lascaux",
+  "同列的法国洞穴 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "place",
+  "place"
+ ],
+ [
+  "political-entity--assyria",
+  "term--iron",
+  "军事用铁 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "term"
+ ],
+ [
+  "political-entity--assyria",
+  "procedure--iron-smithing",
+  "铁器加工 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "procedure"
+ ],
+ [
+  "political-entity--assyria",
+  "political-entity--hittites",
+  "更早用铁的民族 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "political-entity"
+ ],
+ [
+  "political-entity--carthage",
+  "place--tyre",
+  "腓尼基母城 | status: needs_evidence | source_span: L76 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "place"
+ ],
+ [
+  "political-entity--hittites",
+  "term--iron",
+  "铁制武器 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "term"
+ ],
+ [
+  "political-entity--hittites",
+  "procedure--iron-smithing",
+  "铁器加工 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "procedure"
+ ],
+ [
+  "political-entity--hittites",
+  "event--battle-of-kadesh",
+  "卡迭石之战 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "event"
+ ],
+ [
+  "political-entity--hittites",
+  "political-entity--assyria",
+  "后来的铁器军事强权 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "political-entity"
+ ],
+ [
+  "political-entity--lydia",
+  "work--lydian-coin",
+  "吕底亚金币 | status: needs_evidence | source_span: L56-L58 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "work"
+ ],
+ [
+  "political-entity--lydia",
+  "person--croesus",
+  "国王 | status: needs_evidence | source_span: L56-L58 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "person"
+ ],
+ [
+  "political-entity--persia",
+  "person--cyrus-the-great",
+  "征服者 | status: needs_evidence | source_span: L70-L72 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "person"
+ ],
+ [
+  "political-entity--persia",
+  "person--darius-i",
+  "国王 | status: needs_evidence | source_span: L70-L72 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "person"
+ ],
+ [
+  "political-entity--persia",
+  "place--mesopotamia",
+  "征服地区 | status: needs_evidence | source_span: L70-L72 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "place"
+ ],
+ [
+  "political-entity--qin",
+  "concept--legalism",
+  "法家 | status: needs_evidence | source_span: L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "concept"
+ ],
+ [
+  "political-entity--shang",
+  "term--oracle-bone-script",
+  "甲骨文 | status: needs_evidence | source_span: L178-L188 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "term"
+ ],
+ [
+  "political-entity--shang",
+  "term--bronze",
+  "青铜 | status: needs_evidence | source_span: L178-L188 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "term"
+ ],
+ [
+  "political-entity--shang",
+  "work--bronze-square-ding",
+  "青铜方鼎 | status: needs_evidence | source_span: L178-L188 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "work"
+ ],
+ [
+  "political-entity--xia",
+  "person--sarah-allan",
+  "质疑者 | status: needs_evidence | source_span: L178 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "person"
+ ],
+ [
+  "political-entity--zhou",
+  "term--iron",
+  "铁器 | status: needs_evidence | source_span: L190-L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "term"
+ ],
+ [
+  "political-entity--zhou",
+  "publication--kaogong-ji",
+  "考工记 | status: needs_evidence | source_span: L190-L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "publication"
+ ],
+ [
+  "political-entity--zhou",
+  "concept--confucianism",
+  "儒家 | status: needs_evidence | source_span: L190-L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "concept"
+ ],
+ [
+  "political-entity--zhou",
+  "concept--daoism",
+  "道家 | status: needs_evidence | source_span: L190-L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "concept"
+ ],
+ [
+  "political-entity--zhou",
+  "concept--legalism",
+  "法家 | status: needs_evidence | source_span: L190-L204 | 谓词表缺口，待补谓词",
+  "political-entity",
+  "concept"
+ ],
+ [
+  "procedure--acheulean-bifacial-shaping",
+  "term--handaxe",
+  "阿舍利最典型的工具类型 | status: needs_evidence | source_span: L43 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--bow-making",
+  "work--holmgaard-bow",
+  "现存最古老的完好弓，尚未写入 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "procedure",
+  "work"
+ ],
+ [
+  "procedure--ground-stone-technology",
+  "term--adze",
+  "磨制的典型器物之一 | status: needs_evidence | source_span: L75 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--ground-stone-technology",
+  "work--langdale-greenstone-axe",
+  "磨制绿岩斧的具体器物，尚未写入 | status: needs_evidence | source_span: L75 | 谓词表缺口，待补谓词",
+  "procedure",
+  "work"
+ ],
+ [
+  "procedure--hafting",
+  "term--microlith",
+  "装柄的典型石质部件 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--iron-smithing",
+  "political-entity--hittites",
+  "可能最早用铁制武器 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "procedure",
+  "political-entity"
+ ],
+ [
+  "procedure--iron-smithing",
+  "political-entity--assyria",
+  "最有效将铁用于军事 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "procedure",
+  "political-entity"
+ ],
+ [
+  "procedure--iron-smithing",
+  "event--battle-of-kadesh",
+  "赫梯战车与铁器背景 | status: needs_evidence | source_span: L70 | 谓词表缺口，待补谓词",
+  "procedure",
+  "event"
+ ],
+ [
+  "procedure--levallois-technique",
+  "term--neanderthal",
+  "与莫斯特文化相关的人群 | status: needs_evidence | source_span: L59 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--oldowan-flaking",
+  "term--flake",
+  "打制的产物 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--oldowan-flaking",
+  "term--hammerstone",
+  "打制工具 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--oldowan-flaking",
+  "term--chopper",
+  "以岩心砍砸的工具 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--piece-mold-casting",
+  "term--ding",
+  "青铜礼器 | status: needs_evidence | source_span: L182 | 谓词表缺口，待补谓词",
+  "procedure",
+  "term"
+ ],
+ [
+  "procedure--piece-mold-casting",
+  "work--bronze-square-ding",
+  "范铸产物 | status: needs_evidence | source_span: L182 | 谓词表缺口，待补谓词",
+  "procedure",
+  "work"
+ ],
+ [
+  "procedure--piece-mold-casting",
+  "political-entity--shang",
+  "商朝 | status: needs_evidence | source_span: L182 | 谓词表缺口，待补谓词",
+  "procedure",
+  "political-entity"
+ ],
+ [
+  "publication--art-history",
+  "person--marilyn-stokstad",
+  "本书作者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "publication--history-of-the-world",
+  "person--jm-roberts",
+  "本书作者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "publication--transformations-of-man",
+  "person--lewis-mumford",
+  "本书作者 | status: needs_evidence | source_span: L15 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "publication--visual-arts-a-history",
+  "person--hugh-honour",
+  "合著者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "publication--visual-arts-a-history",
+  "person--john-fleming",
+  "合著者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "publication--world-history-new-perspective",
+  "person--clive-ponting",
+  "本书作者 | status: needs_evidence | source_span: L103 | 谓词表缺口，待补谓词",
+  "publication",
+  "person"
+ ],
+ [
+  "term--adze",
+  "procedure--ground-stone-technology",
+  "磨制斧头的工序 | status: needs_evidence | source_span: L75 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--biface",
+  "procedure--acheulean-bifacial-shaping",
+  "对称处理的步骤 | status: needs_evidence | source_span: L43 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--bronze",
+  "procedure--piece-mold-casting",
+  "中国青铜铸造法 | status: needs_evidence | source_span: L140-L144 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--bronze",
+  "work--bronze-square-ding",
+  "商朝青铜方鼎 | status: needs_evidence | source_span: L140-L144 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--bronze",
+  "political-entity--shang",
+  "青铜礼器的主要使用者 | status: needs_evidence | source_span: L140-L144 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--chopper",
+  "procedure--oldowan-flaking",
+  "砍斫器的制作工序 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--coin",
+  "work--lydian-coin",
+  "具体硬币 | status: needs_evidence | source_span: L56-L58 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--coin",
+  "political-entity--lydia",
+  "制造者 | status: needs_evidence | source_span: L56-L58 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--coin",
+  "person--croesus",
+  "吕底亚国王 | status: needs_evidence | source_span: L56-L58 | 谓词表缺口，待补谓词",
+  "term",
+  "person"
+ ],
+ [
+  "term--composite-tool",
+  "procedure--hafting",
+  "把石片装到杆上的工序 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--culture",
+  "person--lewis-mumford",
+  "该用法的提出者，尚未写入 | status: needs_evidence | source_span: L15 | 谓词表缺口，待补谓词",
+  "term",
+  "person"
+ ],
+ [
+  "term--cuneiform",
+  "place--mesopotamia",
+  "使用地区 | status: needs_evidence | source_span: L35 | 谓词表缺口，待补谓词",
+  "term",
+  "place"
+ ],
+ [
+  "term--cylinder-seal",
+  "work--sumerian-cylinder-seal",
+  "具体实例 | status: needs_evidence | source_span: L48-L54 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--ding",
+  "work--bronze-square-ding",
+  "商朝方鼎 | status: needs_evidence | source_span: L188 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--ding",
+  "political-entity--shang",
+  "商朝 | status: needs_evidence | source_span: L188 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--flake",
+  "procedure--oldowan-flaking",
+  "剥落鳞片石的工序 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--folding-chair",
+  "work--tutankhamen-folding-chair",
+  "具体实例 | status: needs_evidence | source_span: L123-L125 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--furniture",
+  "work--tutankhamen-throne",
+  "王室家具 | status: needs_evidence | source_span: L117-L129 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--furniture",
+  "work--hetepheres-furniture",
+  "王室家具群 | status: needs_evidence | source_span: L117-L129 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--furniture",
+  "work--tutankhamen-folding-chair",
+  "折叠椅实例 | status: needs_evidence | source_span: L117-L129 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--gui",
+  "political-entity--zhou",
+  "周朝 | status: needs_evidence | source_span: L196 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--hammerstone",
+  "procedure--oldowan-flaking",
+  "用石锤击打的工序 | status: needs_evidence | source_span: L39 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--handaxe",
+  "work--acheulean-handaxe",
+  "具体手斧器形，尚未写入 | status: needs_evidence | source_span: L41 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--headrest",
+  "work--hetepheres-furniture",
+  "王室家具群 | status: needs_evidence | source_span: L117 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--indus-script",
+  "work--indus-seal",
+  "具体印模 | status: needs_evidence | source_span: L160 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--iron",
+  "procedure--iron-smithing",
+  "铁器加工 | status: needs_evidence | source_span: L200 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--iron",
+  "political-entity--zhou",
+  "中国冶铁起始朝代 | status: needs_evidence | source_span: L200 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--kamares-ware",
+  "place--phaistos",
+  "俯瞰的宫殿群 | status: needs_evidence | source_span: L140 | 谓词表缺口，待补谓词",
+  "term",
+  "place"
+ ],
+ [
+  "term--kamares-ware",
+  "building--palace-of-phaistos",
+  "宫殿群 | status: needs_evidence | source_span: L140 | 谓词表缺口，待补谓词",
+  "term",
+  "building"
+ ],
+ [
+  "term--microlith",
+  "procedure--hafting",
+  "把石片固定到杆上的方法，尚未写入 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--microlith",
+  "work--holmgaard-bow",
+  "与弓箭相关的具体器物，尚未写入 | status: needs_evidence | source_span: L63 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--neanderthal",
+  "procedure--levallois-technique",
+  "莫斯特的关键技术 | status: needs_evidence | source_span: L59 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--neolithic",
+  "procedure--ground-stone-technology",
+  "磨制石器技术，尚未写入 | status: needs_evidence | source_span: L67 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--new-kingdom",
+  "person--tutankhamen",
+  "新王朝法老 | status: needs_evidence | source_span: L101 | 谓词表缺口，待补谓词",
+  "term",
+  "person"
+ ],
+ [
+  "term--obelisk",
+  "building--great-pyramid-of-giza",
+  "同属建造活动 | status: needs_evidence | source_span: L105 | 谓词表缺口，待补谓词",
+  "term",
+  "building"
+ ],
+ [
+  "term--old-kingdom",
+  "building--great-pyramid-of-giza",
+  "代表建筑 | status: needs_evidence | source_span: L101 | 谓词表缺口，待补谓词",
+  "term",
+  "building"
+ ],
+ [
+  "term--oracle-bone-script",
+  "political-entity--shang",
+  "商朝 | status: needs_evidence | source_span: L206 | 谓词表缺口，待补谓词",
+  "term",
+  "political-entity"
+ ],
+ [
+  "term--oracle-bone-script",
+  "procedure--oracle-bone-divination",
+  "占卜工序 | status: needs_evidence | source_span: L206 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--oracle-bone-script",
+  "work--oracle-bone",
+  "甲骨实物 | status: needs_evidence | source_span: L206 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--pharaoh",
+  "building--great-pyramid-of-giza",
+  "法老陵墓 | status: needs_evidence | source_span: L101-L103 | 谓词表缺口，待补谓词",
+  "term",
+  "building"
+ ],
+ [
+  "term--phoenician-alphabet",
+  "work--ahiram-sarcophagus",
+  "最早例证 | status: needs_evidence | source_span: L97 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--phoenician-alphabet",
+  "person--ahiram",
+  "石棺主人 | status: needs_evidence | source_span: L97 | 谓词表缺口，待补谓词",
+  "term",
+  "person"
+ ],
+ [
+  "term--pottery",
+  "procedure--pottery-making",
+  "黏土成型与烧制，尚未写入 | status: needs_evidence | source_span: L83 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--pottery",
+  "work--jomon-pottery-vessel",
+  "具体陶器，尚未写入 | status: needs_evidence | source_span: L83 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--pyramid",
+  "building--great-pyramid-of-giza",
+  "具体实例 | status: needs_evidence | source_span: L105 | 谓词表缺口，待补谓词",
+  "term",
+  "building"
+ ],
+ [
+  "term--scroll",
+  "work--book-of-the-dead",
+  "著名卷轴 | status: needs_evidence | source_span: L109 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--stamp-seal",
+  "work--indus-seal",
+  "具体印模 | status: needs_evidence | source_span: L154 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "term--trireme",
+  "procedure--shipbuilding",
+  "造船 | status: needs_evidence | source_span: L80-L88 | 谓词表缺口，待补谓词",
+  "term",
+  "procedure"
+ ],
+ [
+  "term--trireme",
+  "work--athenian-trireme-relief",
+  "图 2.05 浮雕 | status: needs_evidence | source_span: L80-L88 | 谓词表缺口，待补谓词",
+  "term",
+  "work"
+ ],
+ [
+  "work--altamira-cave-paintings",
+  "procedure--cave-painting-technique",
+  "关联知识元 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "work",
+  "procedure"
+ ],
+ [
+  "work--altamira-cave-paintings",
+  "work--lascaux-cave-paintings",
+  "同期的法国洞穴壁画 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "work",
+  "work"
+ ],
+ [
+  "work--bronze-square-ding",
+  "procedure--piece-mold-casting",
+  "铸造方法 | status: needs_evidence | source_span: L188-L194 | 谓词表缺口，待补谓词",
+  "work",
+  "procedure"
+ ],
+ [
+  "work--bronze-square-ding",
+  "political-entity--shang",
+  "商朝 | status: needs_evidence | source_span: L188-L194 | 谓词表缺口，待补谓词",
+  "work",
+  "political-entity"
+ ],
+ [
+  "work--jomon-pottery-vessel",
+  "institution--british-museum",
+  "图 1.05 版权方 | status: needs_evidence | source_span: L80 | 谓词表缺口，待补谓词",
+  "work",
+  "institution"
+ ],
+ [
+  "work--lascaux-cave-paintings",
+  "procedure--cave-painting-technique",
+  "壁画、石刻与浮雕的制作方式 | status: needs_evidence | source_span: L89 | 谓词表缺口，待补谓词",
+  "work",
+  "procedure"
+ ],
+ [
+  "work--lydian-coin",
+  "political-entity--lydia",
+  "制造政权 | status: needs_evidence | source_span: L58-L67 | 谓词表缺口，待补谓词",
+  "work",
+  "political-entity"
+ ],
+ [
+  "work--tassili-rock-art",
+  "work--lascaux-cave-paintings",
+  "题材上的对照作品 | status: needs_evidence | source_span: L99 | 谓词表缺口，待补谓词",
+  "work",
+  "work"
+ ]
+]

@@ -1,0 +1,4 @@
+# 证据：利比亚旅游业与酒店协会
+
+| evd-institution--etal-001 | units/institutions/institution--etal | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L402 | 法国私营企业在法属北非洲殖民地旅游业的发展过程中，占据着领先地位。利比亚的情况则不同，作为其社团主义政策的一部分，意大利法西斯政府控制着酒店建设、旅游路线的开发和对“旅游系统”有利的其他要素。主要的传播媒介是成立于1935年的利比亚旅游业与酒店协会（ETAL），这个组织取代了之前由政府监管民营旅游企业创办的制度。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |
+| evd-institution--etal-002 | units/institutions/institution--etal | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L217 | Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。在这些项目中，该学校为的黎波里苏克穆西尔(Suq al-Mushir)的手工区生产瓷砖，巴尔博设立该区的目的，是为了给利比亚旅游和酒店协会(Libyan Tourism and Hotel Association)从意大利争取来的大批游客创造一种“真实的”体验。“穆斯林土著工艺美术学校”也是根据法西斯社团主义模式（a Fascist corporatist model）重建利比亚工艺生产结构的更大努力的一部分，根据法西斯社团主义模式，殖民政府可以通过要求每家公司获得许可证和每位工人获得许可证来控制劳动力。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |

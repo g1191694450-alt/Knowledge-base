@@ -1,0 +1,162 @@
+{
+  "doc_id": "2015-margolin-world-design-history-vol2",
+  "title": "World History of Design, Vol. 2 (Chinese translation)",
+  "citation": "Victor Margolin, World History of Design, Vol. 2, 2015 (Chinese translation).",
+  "language": [
+    "zh",
+    "en"
+  ],
+  "source_type": "book",
+  "version": "2015",
+  "registered": "2026-12-08",
+  "status": "processed",
+  "original_location": "D:\\文献仓库\\世界设计史\\MinerU解析结果/",
+  "normalization": "MinerU full.md copied verbatim; no rewrite",
+  "chapters": [
+    {
+      "chapter_id": "ch20",
+      "title": "第20章 苏联",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 20 '苏联' (Chinese translation).",
+      "full_md": "full-ch20.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch20_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch21",
+      "title": "第21章 魏玛德国",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 21 '魏玛德国' (Chinese translation).",
+      "full_md": "full-ch21.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch21_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch22",
+      "title": "第22章 法国",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 22 '法国' (Chinese translation).",
+      "full_md": "full-ch22.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch22_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch23",
+      "title": "第23章 英国",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 23 '英国' (Chinese translation).",
+      "full_md": "full-ch23.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch23_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch24",
+      "title": "第24章 西欧与南欧",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 24 '西欧与南欧' (Chinese translation).",
+      "full_md": "full-ch24.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch24_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch25",
+      "title": "第25章 中欧和东欧",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 25 '中欧和东欧' (Chinese translation).",
+      "full_md": "full-ch25.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch25_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch26",
+      "title": "第26章 斯堪的纳维亚",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 26 '斯堪的纳维亚' (Chinese translation).",
+      "full_md": "full-ch26.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch26_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch27",
+      "title": "第27章 意大利、德国、苏联和葡萄牙",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 27 '意大利、德国、苏联和葡萄牙' (Chinese translation).",
+      "full_md": "full-ch27.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch27_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch28",
+      "title": "第28章 美国",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 28 '美国' (Chinese translation).",
+      "full_md": "full-ch28.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch28_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch29",
+      "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 29 '拉丁美洲：古巴、墨西哥和巴西' (Chinese translation).",
+      "full_md": "full-ch29.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch29_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch30",
+      "title": "第30章 拉丁美洲：智利、阿根廷",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 30 '拉丁美洲：智利、阿根廷' (Chinese translation).",
+      "full_md": "full-ch30.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch30_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch31",
+      "title": "第31章 英联邦国家：加拿大、澳大利亚和新西兰",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 31 '英联邦国家：加拿大、澳大利亚和新西兰' (Chinese translation).",
+      "full_md": "full-ch31.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch31_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch32",
+      "title": "第32章 近东及中东地区",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 32 '近东及中东地区' (Chinese translation).",
+      "full_md": "full-ch32.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch32_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch33",
+      "title": "第33章 非洲",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 33 '非洲' (Chinese translation).",
+      "full_md": "full-ch33.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch33_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch34",
+      "title": "第34章 亚洲：印度、缅甸及其他地区",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 34 '亚洲：印度、缅甸及其他地区' (Chinese translation).",
+      "full_md": "full-ch34.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch34_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch35",
+      "title": "第35章 亚洲：中国和暹罗",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 35 '亚洲：中国和暹罗' (Chinese translation).",
+      "full_md": "full-ch35.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch35_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch36",
+      "title": "第36章 亚洲：日本",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 36 '亚洲：日本' (Chinese translation).",
+      "full_md": "full-ch36.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch36_origin.pdf",
+      "status": "processed"
+    },
+    {
+      "chapter_id": "ch37",
+      "title": "第37章 二战时期",
+      "citation": "Victor Margolin, World History of Design, Vol. 2, 2015, ch. 37 '二战时期' (Chinese translation).",
+      "full_md": "full-ch37.md",
+      "original": "original/2015-margolin-world-design-history-vol2_ch37_origin.pdf",
+      "status": "processed"
+    }
+  ],
+  "updated": "2026-12-08"
+}

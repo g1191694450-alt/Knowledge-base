@@ -1,0 +1,5 @@
+# 证据：孟席斯酒店
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-institution--menzies-hotel-001 | units/institutions/institution--menzies-hotel | 描述；知识主体 | 2015-margolin-world-design-history-vol2 | L351 | 工艺美术运动所强调的协同合作可以在各种公共设计中看到，如墨尔本顺势疗法医院（Melbourne Homeopathic Hospital）儿童病房里的诸多艺术家壁画；建筑师哈罗德·德布罗恩-安尼尔（Harold Desbrowe-Annear, 1865—1933），即那位开办没多久便关门的T方俱乐部（T Square Club）的创始人，为墨尔本的孟席斯酒店（Menzies Hotel）设计的大型休息室；由美国建筑师瓦尔特·伯利·格里芬（Walter Burley Griffin, 1876—1937）和马里恩·马洪·格里芬（Marion Mahony Griffin, 1871—1961）于1916年设计的位于墨尔本的“澳大利亚咖啡厅”（the Café Australia），两人都曾为弗兰克·劳埃德·赖特（Frank Lloyd Wright）工作。咖啡厅的装潢既包括出现在柱子、墙壁、天花板、花窗玻璃、桌子和椅子上抽象和具象的预制装饰性构件，也包括一些由他们独立设计的木制品和藤制品。“澳大利亚咖啡厅”的曲线型简约家具在次年他们为隶属于墨尔本大学的纽曼学院（Newman College）所做的一个项目中得到了进一步的发展。沃尔特为餐厅设计了独特的座椅、桌子和书架，也为卧室设计了家具。简洁的线条、朴实的表面和简单的室内装潢，强化了家居家具简约的理念。正是以这样一种润物细无声的方式，帮助澳大利亚人从詹姆士一世时期的过度装饰和其他时期主导中上层阶级房屋内饰的装修风格中改变审美品位。 | basic_fact | book_2015-margolin-world-design-history-vol2 | 2026-12-08 |
