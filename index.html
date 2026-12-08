@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工艺美术运动专题知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e8;color:#242521;font:16px/1.65 system-ui,sans-serif}main,nav{max-width:1250px;margin:auto;padding:24px}nav{display:flex;gap:16px;flex-wrap:wrap;border-bottom:1px solid #b6ac98}a{color:#315647}h1,h2{font-family:Georgia,"Songti SC",serif}h1{font-size:clamp(1.9rem,5vw,3.8rem);line-height:1.2}h2{margin-top:0}section{padding:20px 0}table{width:100%;border-collapse:collapse;background:#fffdf6}td,th{text-align:left;padding:10px;border-bottom:1px solid #ddd4c3}button,input,select{font:inherit;padding:.32rem .65rem}button{cursor:pointer}svg{display:block;width:100%;min-width:800px} .canvas{overflow:auto;background:#fffdf6;border:1px solid #ccc2ab} .node{cursor:pointer}.node:hover rect,.node:focus rect{stroke:#222;stroke-width:2} #detail{min-height:3em} .stats{font-size:1.45rem} .controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px} [hidden]{display:none!important}
+</style>
+<nav aria-label="专题入口"><a href="#home">知识库首页</a><a href="#graph">知识图谱</a><a href="#concepts">概念表</a><a href="#index">知识元索引</a><a href="#hierarchy">层级总览</a></nav>
+<main><h1>工艺美术运动专题知识库</h1>
+<section id="home"><p>手工艺理想的兴起与流变（1851—1901）</p><p class="stats"><strong>28</strong> 个知识元　<strong>27</strong> 条存储关系</p><p>统计专题清单内两端均入选的有向记录。展示时按关系注释统一四条影响关系的方向，保留原谓词供复核。未录入关系的卡片仍计为知识元。</p><p>底本为 Victor Margolin《世界设计史》第 1 卷第 9、10、12、13 章。</p><a href="#graph">查看网络结构</a></section>
+<section id="graph" hidden><h2>知识图谱</h2><div class="controls"><label>网络范围 <select id="scope"><option value="all">全部关系</option><option value="uk">英国工坊与欧陆接受</option><option value="us">美国社团、出版与演讲</option></select></label></div><div class="canvas"><svg id="network" role="group" aria-label="专题关系网络"></svg></div><p id="detail" aria-live="polite">选择节点查看关系、库内谓词与来源行号。</p></section>
+<section id="concepts" hidden><h2>概念表</h2><div id="concept-list"></div></section>
+<section id="index" hidden><h2>知识元索引</h2><label>检索知识元 <input id="query" type="search" placeholder="名称或 ID"></label><div id="unit-list"></div></section>
+<section id="hierarchy" hidden><h2>层级总览</h2><p>以下层级用于组织专题浏览，连线对应的历史关系见知识图谱。</p><ul><li>领域 · 设计史论<ul><li>维度 · 设计思潮与生产组织<ul><li>主题 · 工艺美术运动<ul><li>专题 · 英美手工艺理想及欧陆接受<ul id="groups"></ul></li></ul></li></ul></li></ul></li></ul></section>
+</main>
+<script type="application/json" id="data">{"edges":[{"source":"concept--arts-and-crafts-movement","target":"institution--arts-and-crafts-exhibition-society","target_label":"institution--arts-and-crafts-exhibition-society","note":"术语即出自该协会命名 | predicate: part_of | status: supported | source_span: L176-L180","path":"../institutions/institution--arts-and-crafts-exhibition-society.md"},{"source":"event--wright-art-and-craft-of-the-machine-1901","target":"person--frank-lloyd-wright","target_label":"person--frank-lloyd-wright","note":"演讲者 | predicate: associated_person | status: supported | source_span: L335","path":"../persons/person--frank-lloyd-wright.md"},{"source":"event--wright-art-and-craft-of-the-machine-1901","target":"institution--chicago-arts-and-crafts-society","target_label":"institution--chicago-arts-and-crafts-society","note":"该社团是演讲面向的听众 | predicate: associated_institution | status: supported | source_span: L335","path":"../institutions/institution--chicago-arts-and-crafts-society.md"},{"source":"institution--boston-society-of-arts-and-crafts","target":"publication--handicraft-boston","target_label":"publication--handicraft-boston","note":"1902至1904年间出版期刊 | predicate: publisher_of | status: supported | source_span: L221","path":"../publications/publication--handicraft-boston.md"},{"source":"institution--craftsman-workshops","target":"person--william-morris","target_label":"person--william-morris","note":"明确以「推广莫里斯所建立的原则」为宗旨 | predicate: influenced | status: supported | source_span: L229","path":"../persons/person--william-morris.md"},{"source":"institution--hull-house","target":"event--wright-art-and-craft-of-the-machine-1901","target_label":"event--wright-art-and-craft-of-the-machine-1901","note":"演讲在霍尔馆举行 | predicate: host_of | status: supported | source_span: L335","path":"../events/event--wright-art-and-craft-of-the-machine-1901.md"},{"source":"institution--industrial-art-league-chicago","target":"person--oscar-lovell-triggs","target_label":"person--oscar-lovell-triggs","note":"1899年创办 | predicate: associated_person | status: supported | source_span: L225","path":"../persons/person--oscar-lovell-triggs.md"},{"source":"institution--jeffrey-and-co","target":"person--william-morris","target_label":"person--william-morris","note":"承印其壁纸 | predicate: associated_person | status: supported | source_span: L345-L353","path":"../persons/person--william-morris.md"},{"source":"institution--kelmscott-press","target":"person--william-morris","target_label":"person--william-morris","note":"创办人 | predicate: associated_person | status: supported | source_span: L1275-L1277","path":"../persons/person--william-morris.md"},{"source":"institution--morris-and-co","target":"institution--jeffrey-and-co","target_label":"institution--jeffrey-and-co","note":"承印其壁纸 | predicate: associated_institution | status: supported | source_span: L349-L353","path":"../institutions/institution--jeffrey-and-co.md"},{"source":"institution--morris-and-co","target":"person--william-morris","target_label":"person--william-morris","note":"创办人与所有人 | predicate: associated_person | status: supported | source_span: L329-L331","path":"../persons/person--william-morris.md"},{"source":"institution--roycroft-east-aurora","target":"person--elbert-hubbard","target_label":"person--elbert-hubbard","note":"创建并管控工作社群 | predicate: associated_person | status: supported | source_span: L318","path":"../persons/person--elbert-hubbard.md"},{"source":"institution--vereinigte-werkstaetten","target":"person--william-morris","target_label":"person--william-morris","note":"赞赏其工作室精神但不浪漫化工艺 | predicate: influenced_by | status: supported | source_span: L1514-L1517","path":"../persons/person--william-morris.md"},{"source":"institution--wiener-werkstaette","target":"institution--vereinigte-werkstaetten","target_label":"institution--vereinigte-werkstaetten","note":"受慕尼黑工作室联合会影响 | predicate: influenced_by | status: supported | source_span: L1774-L1777","path":"../institutions/institution--vereinigte-werkstaetten.md"},{"source":"institution--wiener-werkstaette","target":"person--william-morris","target_label":"person--william-morris","note":"自称继承莫里斯精神 | predicate: influenced_by | status: supported | source_span: L1783-L1786","path":"../persons/person--william-morris.md"},{"source":"institution--wiener-werkstaette","target":"institution--morris-and-co","target_label":"institution--morris-and-co","note":"以商行为先例 | predicate: successor_of | status: supported | source_span: L531-L537","path":"../institutions/institution--morris-and-co.md"},{"source":"person--elbert-hubbard","target":"person--william-morris","target_label":"person--william-morris","note":"参观莫里斯默顿修道院后转向工艺美术美学 | predicate: influenced | status: supported | source_span: L237","path":"../persons/person--william-morris.md"},{"source":"person--oscar-lovell-triggs","target":"person--william-morris","target_label":"person--william-morris","note":"其「新工业制度」主张承接拉斯金与莫里斯的小工坊理念 | predicate: influenced | status: supported | source_span: L225","path":"../persons/person--william-morris.md"},{"source":"person--oscar-lovell-triggs","target":"person--john-ruskin","target_label":"person--john-ruskin","note":"其主张承接拉斯金提倡的小工坊理念 | predicate: influenced | status: supported | source_span: L225","path":"../persons/person--john-ruskin.md"},{"source":"person--oscar-lovell-triggs","target":"publication--chapters-history-arts-and-crafts-movement","target_label":"publication--chapters-history-arts-and-crafts-movement","note":"著作作者 | predicate: author_of | status: supported | source_span: L225","path":"../publications/publication--chapters-history-arts-and-crafts-movement.md"},{"source":"person--william-morris","target":"institution--morris-and-co","target_label":"institution--morris-and-co","note":"1861 年创办并长期主持商行 | predicate: operates | status: supported | source_span: L243-L245","path":"../institutions/institution--morris-and-co.md"},{"source":"person--william-morris","target":"institution--kelmscott-press","target_label":"institution--kelmscott-press","note":"1891 年创办凯尔姆斯哥特印刷厂 | predicate: operates | status: supported | source_span: L1275-L1277","path":"../institutions/institution--kelmscott-press.md"},{"source":"person--william-morris","target":"person--john-ruskin","target_label":"person--john-ruskin","note":"受拉斯金著作影响 | predicate: influenced_by | status: supported | source_span: L193-L195","path":"../persons/person--john-ruskin.md"},{"source":"publication--the-two-paths-ruskin","target":"person--john-ruskin","target_label":"person--john-ruskin","note":"本节明确标识作者 | predicate: authored_by | status: supported | source_span: L219","path":"../persons/person--john-ruskin.md"},{"source":"work--acanthus-wallpaper","target":"institution--morris-and-co","target_label":"institution--morris-and-co","note":"商行产品 | predicate: associated_institution | status: supported | source_span: L329-L335","path":"../institutions/institution--morris-and-co.md"},{"source":"work--acanthus-wallpaper","target":"person--william-morris","target_label":"person--william-morris","note":"设计者 | predicate: created_by | status: supported | source_span: L333-L344","path":"../persons/person--william-morris.md"},{"source":"work--morris-chair","target":"institution--morris-and-co","target_label":"institution--morris-and-co","note":"商行产品 | predicate: associated_institution | status: supported | source_span: L421-L433","path":"../institutions/institution--morris-and-co.md"}],"nodes":[{"id":"event--great-exhibition-1851","type":"event","title":"1851 年万国工业博览会（The Great Exhibition）"},{"id":"event--centennial-exhibition-1876","type":"event","title":"费城百年博览会（1876）"},{"id":"event--wright-art-and-craft-of-the-machine-1901","type":"event","title":"赖特《机器的工艺美术》演讲"},{"id":"concept--arts-and-crafts-movement","type":"concept","title":"艺术与手工艺运动（Arts and Crafts Movement）"},{"id":"person--john-ruskin","type":"person","title":"约翰·拉斯金（John Ruskin）"},{"id":"person--william-morris","type":"person","title":"威廉·莫里斯（William Morris）"},{"id":"person--oscar-lovell-triggs","type":"person","title":"奥斯卡·洛弗尔·特里格斯"},{"id":"person--gustav-stickley","type":"person","title":"古斯塔夫·斯蒂克利"},{"id":"person--elbert-hubbard","type":"person","title":"阿尔伯特·哈伯德"},{"id":"person--frank-lloyd-wright","type":"person","title":"弗兰克·劳埃德·赖特"},{"id":"institution--morris-and-co","type":"institution","title":"莫里斯公司（Morris & Co.）"},{"id":"institution--jeffrey-and-co","type":"institution","title":"杰弗里公司（Jeffrey & Co.）"},{"id":"institution--kelmscott-press","type":"institution","title":"凯尔姆斯哥特印刷厂（Kelmscott Press）"},{"id":"institution--arts-and-crafts-exhibition-society","type":"institution","title":"艺术与手工艺展览协会"},{"id":"institution--boston-society-of-arts-and-crafts","type":"institution","title":"波士顿工艺美术社团"},{"id":"institution--chicago-arts-and-crafts-society","type":"institution","title":"芝加工艺美术社团"},{"id":"institution--hull-house","type":"institution","title":"霍尔馆"},{"id":"institution--industrial-art-league-chicago","type":"institution","title":"芝加哥工业艺术联盟"},{"id":"institution--craftsman-workshops","type":"institution","title":"手艺人工坊"},{"id":"institution--roycroft-east-aurora","type":"institution","title":"皇家佃农工艺社群"},{"id":"institution--vereinigte-werkstaetten","type":"institution","title":"手工艺术工作室联合会（Vereinigte Werkstätten für Kunst im Handwerk）"},{"id":"institution--wiener-werkstaette","type":"institution","title":"维也纳工作室（Wiener Werkstätte）"},{"id":"work--acanthus-wallpaper","type":"work","title":"莨苕壁纸（Acanthus）"},{"id":"work--morris-chair","type":"work","title":"莫里斯椅（Morris Chair）"},{"id":"publication--the-two-paths-ruskin","type":"publication","title":"《两条道路》"},{"id":"publication--handicraft-boston","type":"publication","title":"《手工艺》期刊"},{"id":"publication--chapters-history-arts-and-crafts-movement","type":"publication","title":"《工艺美术运动的篇章》"},{"id":"publication--the-craftsman-stickley","type":"publication","title":"《手工艺者》"}]}</script>
+<script>
+const {nodes,edges}=JSON.parse(document.querySelector('#data').textContent);
+const byId=new Map(nodes.map(n=>[n.id,n]));
+const names={event:'事件',concept:'观念',person:'人物',institution:'机构',work:'作品',publication:'出版物'};
+const palette={event:'#f3d6ae',concept:'#ead2dc',person:'#d5e3d7',institution:'#dbe4ed',work:'#ecdcc5',publication:'#e6def1'};
+const title=id=>byId.get(id).title;
+const direction=e=>e.note.includes('predicate: influenced |')?[e.target,e.source]:[e.source,e.target];
+function table(host,items){
+  host.replaceChildren();
+  if(!items.length){host.textContent='没有匹配的知识元。';return;}
+  const t=document.createElement('table');
+  t.innerHTML='<thead><tr><th>名称</th><th>类型</th><th>知识元 ID</th></tr></thead><tbody></tbody>';
+  items.forEach(n=>{const r=t.tBodies[0].insertRow();[n.title,names[n.type],n.id].forEach(v=>r.insertCell().textContent=v);});
+  host.append(t);
+}
+const query=document.querySelector('#query');
+const filter=()=>table(document.querySelector('#unit-list'),nodes.filter(n=>(n.title+' '+n.id).toLowerCase().includes(query.value.trim().toLowerCase())));
+query.addEventListener('input',filter);filter();
+table(document.querySelector('#concept-list'),nodes.filter(n=>n.type==='concept'));
+for(const [key,name] of Object.entries(names)){
+  const li=document.createElement('li'); const items=nodes.filter(n=>n.type===key);
+  li.textContent=name+'（'+items.length+'）'; const ul=document.createElement('ul');
+  items.forEach(n=>{const row=document.createElement('li');row.textContent=n.title;ul.append(row);});
+  li.append(ul);document.querySelector('#groups').append(li);
+}
+const svg=document.querySelector('#network'),scope=document.querySelector('#scope'),detail=document.querySelector('#detail');
+function make(parent,tag,attrs,value){
+  const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));
+  if(value)el.textContent=value;
+  parent.append(el);return el;
+}
+function draw(){
+  svg.replaceChildren();
+  const selected=edges.filter(e=>scope.value==='all'||(scope.value==='us')===/L(22[1579]|23[0-9]|318|335)(\D|$)/.test(e.note) && !e.source.includes('acanthus'));
+  const ids=new Set(selected.flatMap(e=>[e.source,e.target]));
+  const visible=scope.value==='all'?nodes:nodes.filter(n=>ids.has(n.id));
+  const points=new Map();
+  const groups=[['event','concept','publication'],['person'],['institution'],['work']];
+  const width=1240,height=Math.max(...groups.map(types=>visible.filter(n=>types.includes(n.type)).length))*53+45;
+  svg.setAttribute('viewBox','0 0 '+width+' '+height);
+  groups.forEach((types,col)=>{
+    const list=visible.filter(n=>types.includes(n.type));
+    list.forEach((n,i)=>points.set(n.id,[150+col*310,(i+1)*height/(list.length+1)]));
+  });
+  const defs=make(svg,'defs',{}),arrow=make(defs,'marker',{id:'arrow',markerWidth:8,markerHeight:8,refX:7,refY:4,orient:'auto'});
+  make(arrow,'path',{d:'M0 0L8 4L0 8Z',fill:'#68746b'});
+  const drawn=selected.map(e=>{
+    const [from,to]=direction(e),[x,y]=points.get(from),[a,b]=points.get(to);
+    const same=x===a, sign=Math.sign(a-x),sx=x+(same?113:113*sign),tx=a+(same?113:-117*sign);
+    const bend=same?Math.min(width-8,x+147):(sx+tx)/2;
+    const edge=make(svg,'path',{d:'M'+sx+' '+y+' C'+bend+' '+y+' '+bend+' '+b+' '+tx+' '+b,fill:'none',stroke:'#68746b','stroke-opacity':.38,'marker-end':'url(#arrow)'});
+    make(edge,'title',{},title(from)+' → '+title(to)+' · '+e.note);return edge;
+  });
+  visible.forEach(n=>{
+    const [x,y]=points.get(n.id);
+    const group=make(svg,'g',{class:'node',tabindex:0,role:'button','aria-label':n.title});
+    make(group,'rect',{x:x-113,y:y-17,width:226,height:34,rx:4,fill:palette[n.type],stroke:'#a09786'});
+    const short=n.title.split('（')[0];make(group,'text',{x,y:y+5,'text-anchor':'middle','font-size':14},short.length>15?short.slice(0,15)+'…':short);
+    make(group,'title',{},n.title);
+    function selectNode(){
+      detail.replaceChildren();
+      const strong=document.createElement('strong');strong.textContent=n.title;detail.append(strong);
+      const list=document.createElement('ul');
+      selected.forEach((e,i)=>{
+        const active=e.source===n.id||e.target===n.id;
+        drawn[i].setAttribute('stroke-opacity',active?'1':'.12');
+        if(active){const [from,to]=direction(e);const li=document.createElement('li');li.textContent=title(from)+' → '+title(to)+' · '+e.note;list.append(li);}
+      });
+      if(list.children.length)detail.append(list);else detail.append(' · 专题清单内暂无关系记录');
+    }
+    group.addEventListener('click',selectNode);
+    group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectNode();}});
+  });
+  detail.textContent='当前显示 '+visible.length+' 个知识元、'+selected.length+' 条关系。选择节点查看记录。';
+}
+scope.addEventListener('change',draw);draw();
+function route(){
+  const id=location.hash.slice(1);
+  document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==(document.querySelector('nav a[href="#'+CSS.escape(id)+'"]')?id:'home'));
+}
+window.addEventListener('hashchange',route);route();
+</script></html>
