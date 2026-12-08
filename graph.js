@@ -5,7 +5,7 @@ const svg=document.querySelector('#graph');
 const region=document.querySelector('#region');
 const finder=document.querySelector('#find');
 const detail=document.querySelector('#detail');
-const width=1080,height=670;
+const width=1000,height=635;
 let zoom=1, offsetX=0, offsetY=0, layer, currentNodes=[], currentEdges=[], nodeEls, edgeEls;
 let focusedId=null;
 let focusAnimation=0;
@@ -25,32 +25,88 @@ function scale(factor){
  offsetY=height/2-(height/2-offsetY)*ratio;
  zoom=next;transform();
 }
-function positions(nodes,edges,center){
- const points=new Map();
- const adjacency=new Set(edges.flatMap(e=>e.source===center?[e.target]:e.target===center?[e.source]:[]));
- const rings=center?[nodes.filter(n=>adjacency.has(n.id)),nodes.filter(n=>n.id!==center&&!adjacency.has(n.id))]:[
-   nodes.filter((n,i)=>i<36),nodes.filter((n,i)=>i>=36&&i<84),nodes.filter((n,i)=>i>=84&&i<144),nodes.filter((n,i)=>i>=144)];
- if(center)points.set(center,[width/2,height/2]);
- rings.forEach((ring,r)=>{
-  const fractions=center?[.71,.88]:[.31,.52,.73,.93];
-  ring.forEach((n,i)=>{
-   const angle=-Math.PI/2+2*Math.PI*i/ring.length+(r%2)*.085;
-   points.set(n.id,[width/2+Math.cos(angle)*width*.44*fractions[r],height/2+Math.sin(angle)*height*.43*fractions[r]]);
+function connections(nodes,edges){
+ const peers=new Map(nodes.map(n=>[n.id,new Set()]));
+ for(const e of edges){peers.get(e.source).add(e.target);peers.get(e.target).add(e.source);}
+ return peers;
+}
+function positions(nodes,edges,center,peers){
+ const points=new Map(), cx=width/2,cy=height/2;
+ if(focusedId){
+  points.set(center,[cx,cy]);
+  const neighbors=nodes.filter(n=>n.id!==center).sort((a,b)=>a.type.localeCompare(b.type)||a.title.localeCompare(b.title,'zh'));
+  neighbors.forEach((n,i)=>{
+   const a=-Math.PI/2+i*Math.PI*2/neighbors.length;
+   const rx=neighbors.length===1?220:width*.33,ry=height*.31;
+   points.set(n.id,neighbors.length===1?[cx+rx,cy]:[cx+Math.cos(a)*rx,cy+Math.sin(a)*ry]);
   });
+  return points;
+ }
+ const linked=nodes.filter(n=>peers.get(n.id).size).sort((a,b)=>peers.get(b.id).size-peers.get(a.id).size);
+ const isolated=nodes.filter(n=>!peers.get(n.id).size);
+ const local=nodes.length<30, span=local?1:.75;
+ linked.forEach((n,i)=>{
+  const a=i*2.39996,r=Math.sqrt((i+1)/linked.length);
+  points.set(n.id,[cx+Math.cos(a)*width*.35*r,cy+Math.sin(a)*height*.35*r*span]);
+ });
+ if(center)points.set(center,[cx,cy]);
+ const pairs=edges.filter((e,i)=>edges.findIndex(p=>p.source===e.source&&p.target===e.target||p.source===e.target&&p.target===e.source)===i);
+ for(let tick=0;tick<125;tick++){
+  const cooling=1-tick/148;
+  for(let i=0;i<linked.length;i++){
+   const a=linked[i],p=points.get(a.id);
+   for(let j=i+1;j<linked.length;j++){
+    const b=linked[j],q=points.get(b.id);
+    const dx=q[0]-p[0],dy=q[1]-p[1],length=Math.max(1,Math.hypot(dx,dy));
+    const ideal=local?126:48;
+    const push=Math.min(9,ideal*ideal/(length*length)*2.3)*cooling;
+    if(a.id!==center){p[0]-=dx/length*push;p[1]-=dy/length*push;}
+    if(b.id!==center){q[0]+=dx/length*push;q[1]+=dy/length*push;}
+   }
+  }
+  for(const e of pairs){
+   const p=points.get(e.source),q=points.get(e.target);
+   const dx=q[0]-p[0],dy=q[1]-p[1],length=Math.max(1,Math.hypot(dx,dy));
+   const pull=(length-(local?150:46))*.017*cooling;
+   if(e.source!==center){p[0]+=dx/length*pull;p[1]+=dy/length*pull;}
+   if(e.target!==center){q[0]-=dx/length*pull;q[1]-=dy/length*pull;}
+  }
+  for(const n of linked){
+   if(n.id===center)continue;
+   const p=points.get(n.id);
+   p[0]=Math.max(local?118:46,Math.min(width-(local?118:46),p[0]+(cx-p[0])*.009));
+   p[1]=Math.max(62,Math.min(height-(isolated.length?178:72),p[1]+(cy-p[1])*.009));
+  }
+ }
+ isolated.forEach((n,i)=>{
+  if(n.id===center)return;
+  const columns=Math.min(35,isolated.length);
+  points.set(n.id,[60+i%columns*(width-120)/Math.max(1,columns-1),height-80+Math.floor(i/columns)*14]);
  });
  return points;
 }
 function inspect(id){
  const node=byId.get(id);
  detail.replaceChildren();
- const heading=document.createElement('strong');heading.textContent=node.title+' · '+data.names[node.type];detail.append(heading);
+ const heading=document.createElement('strong');heading.textContent=node.title;detail.append(heading);
+ const meta=document.createElement('p');meta.className='meta';
+ meta.textContent=data.names[node.type]+' · '+currentEdges.filter(e=>e.source===id||e.target===id).length+' 条关系';
+ detail.append(meta);
  const neighbors=new Set([id]),list=document.createElement('ul');
  currentEdges.forEach((e,i)=>{
   const hit=e.source===id||e.target===id;
   edgeEls[i].setAttribute('stroke-opacity',hit?'.94':'.10');
   if(hit){
    neighbors.add(e.source);neighbors.add(e.target);
-   const row=document.createElement('li');row.textContent=byId.get(e.source).title+' → '+byId.get(e.target).title+'　'+e.note.replaceAll(' | ',' · ');list.append(row);
+   const row=document.createElement('li');
+   const other=e.source===id?e.target:e.source;
+   const link=document.createElement('button');link.type='button';link.className='node-link';
+   link.textContent=(e.source===id?'→ ':'← ')+byId.get(other).title;
+   link.addEventListener('click',()=>focusNode(other));row.append(link);
+   const meta=document.createElement('small');
+   const [relation]=e.note.split(' | ');
+   const span=e.note.match(/source_span: (.+)$/)?.[1];
+   meta.textContent=relation+(span?' · 第 12 章 '+span:'');row.append(meta);list.append(row);
   }
  });
  if(list.children.length)detail.append(list);else detail.append(' · 当前范围暂无关系');
@@ -93,28 +149,34 @@ function render(){
  if(focusedId)included.add(focusedId);
  currentNodes=focusedId||group?data.nodes.filter(n=>included.has(n.id)):data.nodes;
  const center=focusedId||group?.id;
- const coords=positions(currentNodes,currentEdges,center);
+ const peers=connections(currentNodes,currentEdges);
+ const coords=positions(currentNodes,currentEdges,center,peers);
  zoom=1;offsetX=0;offsetY=0;
  svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+width+' '+height);
  const defs=element(svg,'defs');
  const marker=element(defs,'marker',{id:'arrow',markerWidth:7,markerHeight:7,refX:6,refY:3.5,orient:'auto'});
- element(marker,'path',{d:'M0 0L7 3.5L0 7Z',fill:'#617065'});
+ element(marker,'path',{d:'M0 0L7 3.5L0 7Z',fill:'#c4a875'});
  layer=element(svg,'g');
- const radius=id=>center?id===center?25:15:5;
+ const radius=id=>id===center?24:Math.min(center?16:12,(center?9:3.8)+Math.sqrt(peers.get(id).size)*1.8);
  edgeEls=currentEdges.map(e=>{
   const [sx,sy]=coords.get(e.source),[tx,ty]=coords.get(e.target);
   const distance=Math.hypot(tx-sx,ty-sy);
   const ux=distance?(tx-sx)/distance:0,uy=distance?(ty-sy)/distance:0;
   const start=radius(e.source)+1,end=radius(e.target)+2;
-  const edge=element(layer,'line',{x1:sx+ux*start,y1:sy+uy*start,x2:tx-ux*end,y2:ty-uy*end,stroke:'#617065','stroke-width':center?1.4:.8,'stroke-opacity':center?.45:.24,'marker-end':'url(#arrow)'});
+  const bend=Math.min(34,distance*.15);
+  const mx=(sx+tx)/2-uy*bend,my=(sy+ty)/2+ux*bend;
+  const edge=element(layer,'path',{class:'edge',d:'M '+(sx+ux*start)+' '+(sy+uy*start)+' Q '+mx+' '+my+' '+(tx-ux*end)+' '+(ty-uy*end),fill:'none',stroke:'#b99f70','stroke-width':center?1.45:.85,'stroke-opacity':center?.56:.34,...(center?{'marker-end':'url(#arrow)'}:{})});
   element(edge,'title',{},e.note);return edge;
  });
  nodeEls=new Map();
  for(const n of currentNodes){
   const [x,y]=coords.get(n.id),r=radius(n.id);
   const node=element(layer,'g',{class:'node',tabindex:0,role:'button','aria-label':n.title});
-  element(node,'circle',{cx:x,cy:y,r,fill:data.palette[n.type],stroke:'#33493e','stroke-width':1});
-  if(center){
+  if(n.id===center){
+   element(node,'circle',{cx:x,cy:y,r:r+8,fill:'none',stroke:'#e4c78b','stroke-width':1.2,'aria-hidden':'true',class:'halo'});
+  }
+  element(node,'circle',{cx:x,cy:y,r,fill:data.palette[n.type],stroke:n.id===center?'#fae7b7':'#1b2a21','stroke-width':1.1,class:'node-dot'});
+  if(center||peers.get(n.id).size>=8){
    const label=n.title.split('（')[0];
    const active=n.id===center;
    element(node,'text',{x,y:y+r+19,'text-anchor':'middle','font-size':active?16:13,'font-weight':active?700:400,fill:'#252a24'},label.length>16?label.slice(0,16)+'…':label);
@@ -124,7 +186,12 @@ function render(){
   node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();focusNode(n.id);}});
   nodeEls.set(n.id,node);
  }
- detail.textContent='当前显示 '+currentNodes.length+' 个知识元、'+currentEdges.length+' 条关系。选择圆形节点查看相关关系和来源行号。';
+ detail.replaceChildren();
+ const counts=document.createElement('strong');
+ counts.textContent=currentNodes.length+' 个知识元 · '+currentEdges.length+' 条关系';
+ const hint=document.createElement('p');
+ hint.textContent='点选节点可展开直接关联。节点越大，当前范围内连接的对象越多。';
+ detail.append(counts,hint);
 }
 finder.addEventListener('input',()=>{
  const q=finder.value.trim().toLowerCase();
