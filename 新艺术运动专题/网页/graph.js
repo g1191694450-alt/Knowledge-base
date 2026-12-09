@@ -30,58 +30,70 @@ function connections(nodes,edges){
  for(const e of edges){peers.get(e.source).add(e.target);peers.get(e.target).add(e.source);}
  return peers;
 }
-function positions(nodes,edges,center,peers){
- const points=new Map(), cx=width/2,cy=height/2;
- if(focusedId){
-  points.set(center,[cx,cy]);
-  const neighbors=nodes.filter(n=>n.id!==center).sort((a,b)=>a.type.localeCompare(b.type)||a.title.localeCompare(b.title,'zh'));
-  neighbors.forEach((n,i)=>{
-   const a=-Math.PI/2+i*Math.PI*2/neighbors.length;
-   const rx=neighbors.length===1?220:width*.33,ry=height*.31;
-   points.set(n.id,neighbors.length===1?[cx+rx,cy]:[cx+Math.cos(a)*rx,cy+Math.sin(a)*ry]);
+function distancesFrom(hub, peers){
+ const depths=new Map([[hub,0]]), queue=[hub];
+ for(const id of queue){
+  for(const peer of peers.get(id)){
+   if(depths.has(peer))continue;
+   depths.set(peer,depths.get(id)+1);
+   queue.push(peer);
+  }
+ }
+ return depths;
+}
+function placeBurst(points, ids, x, y, depth, radiusX, radiusY, phase){
+ const layers=new Map();
+ for(const id of ids){
+  const level=Math.min(3,depth.get(id)??3);
+  if(!layers.has(level))layers.set(level,[]);
+  layers.get(level).push(id);
+ }
+ const maxDepth=Math.max(1,...layers.keys());
+ for(const [level,ring] of layers){
+  const fraction=maxDepth===1?1:.42+.58*level/maxDepth;
+  ring.forEach((id,i)=>{
+   const angle=phase+level*.33+i*Math.PI*2/ring.length;
+   const variance=1-(i%3)*.09;
+   points.set(id,[x+Math.cos(angle)*radiusX*fraction*variance,y+Math.sin(angle)*radiusY*fraction*variance]);
   });
+ }
+}
+function positions(nodes,center,peers){
+ const points=new Map();
+ if(center){
+  const depths=distancesFrom(center,peers);
+  points.set(center,[width/2,height/2]);
+  placeBurst(points,nodes.map(n=>n.id).filter(id=>id!==center),width/2,height/2,depths,360,228,-Math.PI/2);
   return points;
  }
- const linked=nodes.filter(n=>peers.get(n.id).size).sort((a,b)=>peers.get(b.id).size-peers.get(a.id).size);
- const isolated=nodes.filter(n=>!peers.get(n.id).size);
- const local=nodes.length<30, span=local?1:.75;
- linked.forEach((n,i)=>{
-  const a=i*2.39996,r=Math.sqrt((i+1)/linked.length);
-  points.set(n.id,[cx+Math.cos(a)*width*.35*r,cy+Math.sin(a)*height*.35*r*span]);
- });
- if(center)points.set(center,[cx,cy]);
- const pairs=edges.filter((e,i)=>edges.findIndex(p=>p.source===e.source&&p.target===e.target||p.source===e.target&&p.target===e.source)===i);
- for(let tick=0;tick<125;tick++){
-  const cooling=1-tick/148;
-  for(let i=0;i<linked.length;i++){
-   const a=linked[i],p=points.get(a.id);
-   for(let j=i+1;j<linked.length;j++){
-    const b=linked[j],q=points.get(b.id);
-    const dx=q[0]-p[0],dy=q[1]-p[1],length=Math.max(1,Math.hypot(dx,dy));
-    const ideal=local?126:48;
-    const push=Math.min(9,ideal*ideal/(length*length)*2.3)*cooling;
-    if(a.id!==center){p[0]-=dx/length*push;p[1]-=dy/length*push;}
-    if(b.id!==center){q[0]+=dx/length*push;q[1]+=dy/length*push;}
-   }
-  }
-  for(const e of pairs){
-   const p=points.get(e.source),q=points.get(e.target);
-   const dx=q[0]-p[0],dy=q[1]-p[1],length=Math.max(1,Math.hypot(dx,dy));
-   const pull=(length-(local?150:46))*.017*cooling;
-   if(e.source!==center){p[0]+=dx/length*pull;p[1]+=dy/length*pull;}
-   if(e.target!==center){q[0]-=dx/length*pull;q[1]-=dy/length*pull;}
-  }
-  for(const n of linked){
-   if(n.id===center)continue;
-   const p=points.get(n.id);
-   p[0]=Math.max(local?118:46,Math.min(width-(local?118:46),p[0]+(cx-p[0])*.009));
-   p[1]=Math.max(62,Math.min(height-(isolated.length?178:72),p[1]+(cy-p[1])*.009));
-  }
+ const ranked=nodes.map(n=>n.id).filter(id=>peers.get(id).size)
+  .sort((a,b)=>peers.get(b).size-peers.get(a).size);
+ const hubs=[];
+ for(const id of ranked){
+  if(hubs.length===6)break;
+  if(hubs.every(hub=>!peers.get(hub).has(id)))hubs.push(id);
  }
- isolated.forEach((n,i)=>{
-  if(n.id===center)return;
-  const columns=Math.min(35,isolated.length);
-  points.set(n.id,[60+i%columns*(width-120)/Math.max(1,columns-1),height-80+Math.floor(i/columns)*14]);
+ const clusters=hubs.map(hub=>({hub,depth:distancesFrom(hub,peers),ids:[]}));
+ const isolated=[];
+ for(const id of ranked){
+  if(hubs.includes(id))continue;
+  const cluster=clusters.reduce((best,candidate)=>{
+   const bestDistance=best.depth.get(id)??Infinity;
+   const distance=candidate.depth.get(id)??Infinity;
+   return distance<bestDistance||(distance===bestDistance&&candidate.ids.length<best.ids.length)?candidate:best;
+  });
+  cluster.ids.push(id);
+ }
+ nodes.filter(n=>!peers.get(n.id).size).forEach(n=>isolated.push(n.id));
+ const anchors=[[505,265],[235,175],[765,180],[239,401],[757,411],[503,465]];
+ clusters.forEach(({hub,depth,ids},i)=>{
+  const [x,y]=anchors[i];
+  points.set(hub,[x,y]);
+  placeBurst(points,ids,x,y,depth,i===0?145:112,i===0?115:88,i*.91);
+ });
+ isolated.forEach((id,i)=>{
+  const columns=Math.min(38,isolated.length);
+  points.set(id,[60+(i%columns)*880/Math.max(1,columns-1),555+Math.floor(i/columns)*17]);
  });
  return points;
 }
@@ -150,7 +162,7 @@ function render(){
  currentNodes=focusedId||group?data.nodes.filter(n=>included.has(n.id)):data.nodes;
  const center=focusedId||group?.id;
  const peers=connections(currentNodes,currentEdges);
- const coords=positions(currentNodes,currentEdges,center,peers);
+ const coords=positions(currentNodes,center,peers);
  zoom=1;offsetX=0;offsetY=0;
  svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+width+' '+height);
  const defs=element(svg,'defs');
@@ -165,15 +177,26 @@ function render(){
   const start=radius(e.source)+1,end=radius(e.target)+2;
   const bend=Math.min(34,distance*.15);
   const mx=(sx+tx)/2-uy*bend,my=(sy+ty)/2+ux*bend;
-  const edge=element(layer,'path',{class:'edge',d:'M '+(sx+ux*start)+' '+(sy+uy*start)+' Q '+mx+' '+my+' '+(tx-ux*end)+' '+(ty-uy*end),fill:'none',stroke:'#718b7e','stroke-width':center?1.45:.85,'stroke-opacity':center?.56:.34,...(center?{'marker-end':'url(#arrow)'}:{})});
+  const edge=element(layer,'path',{class:'edge',d:'M '+(sx+ux*start)+' '+(sy+uy*start)+' Q '+mx+' '+my+' '+(tx-ux*end)+' '+(ty-uy*end),fill:'none',stroke:data.palette[byId.get(e.source).type],'stroke-width':center?1.6:1,'stroke-opacity':center?.72:.44,...(center?{'marker-end':'url(#arrow)'}:{})});
   element(edge,'title',{},e.note);return edge;
  });
+ if(focusedId&&currentEdges.length<=9){
+  const labelled=new Set();
+  for(const [i,e] of currentEdges.entries()){
+   const other=e.source===focusedId?e.target:e.source;
+   if(labelled.has(other))continue;
+   labelled.add(other);
+   const note=e.note.split(' | ')[0];
+   const point=edgeEls[i].getPointAtLength(edgeEls[i].getTotalLength()*.56);
+   element(layer,'text',{x:point.x,y:point.y-4,'text-anchor':'middle','font-size':11},note.length>12?note.slice(0,12)+'…':note);
+  }
+ }
  nodeEls=new Map();
  for(const n of currentNodes){
   const [x,y]=coords.get(n.id),r=radius(n.id);
   const node=element(layer,'g',{class:'node',tabindex:0,role:'button','aria-label':n.title});
-  if(n.id===center){
-   element(node,'circle',{cx:x,cy:y,r:r+8,fill:'none',stroke:'#427963','stroke-width':1.2,'aria-hidden':'true',class:'halo'});
+  if(n.id===center||(!center&&peers.get(n.id).size>=8)){
+   element(node,'circle',{cx:x,cy:y,r:r+8,fill:'none',stroke:data.palette[n.type],'stroke-opacity':.4,'stroke-width':1.2,'aria-hidden':'true',class:'halo'});
   }
   element(node,'circle',{cx:x,cy:y,r,fill:data.palette[n.type],stroke:n.id===center?'#36644f':'#50695b','stroke-width':1.1,class:'node-dot'});
   if(center||peers.get(n.id).size>=8){
@@ -190,7 +213,7 @@ function render(){
  const counts=document.createElement('strong');
  counts.textContent=currentNodes.length+' 个知识元 · '+currentEdges.length+' 条关系';
  const hint=document.createElement('p');
- hint.textContent='点选节点可展开直接关联。节点越大，当前范围内连接的对象越多。';
+ hint.textContent='点选节点可展开直接关联。连线颜色对应起点类别，节点大小反映直接关联对象的数量。';
  detail.append(counts,hint);
 }
 finder.addEventListener('input',()=>{
@@ -220,4 +243,5 @@ svg.addEventListener('pointermove',e=>{
  offsetX=drag[2]+(e.clientX-drag[0])*ratio;offsetY=drag[3]+(e.clientY-drag[1])*ratio;transform();
 });
 for(const event of ['pointerup','pointercancel'])svg.addEventListener(event,()=>{drag=null;});
+region.value='all';
 render();
