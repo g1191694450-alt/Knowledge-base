@@ -7,10 +7,12 @@
 | 入口 | 内容 |
 | --- | --- |
 | [知识库首页](https://g1191694450-alt.github.io/Knowledge-base/) | 专题概览与浏览入口 |
-| [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html) | 交互查看节点、关系及局部网络 |
+| [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html) | 浅色放射布局，可搜索节点并展开局部关系 |
 | [概念表](https://g1191694450-alt.github.io/Knowledge-base/concept-table.html) | 浏览专题观念与术语 |
 | [知识元索引](https://g1191694450-alt.github.io/Knowledge-base/knowledge/index.html) | 查询人物、作品及其他知识元 |
 | [层级总览](https://g1191694450-alt.github.io/Knowledge-base/knowledge/hierarchy/) | 按类别浏览专题知识元 |
+
+[下载离线网页版](新艺术运动专题/新艺术运动知识库网页.zip)，解压后打开 `index.html`。
 
 ### 规模
 
