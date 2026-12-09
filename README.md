@@ -7,7 +7,7 @@
 | 入口 | 内容 |
 | --- | --- |
 | [知识库首页](https://g1191694450-alt.github.io/Knowledge-base/) | 专题概览与浏览入口 |
-| [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html) | 浅色放射布局，可搜索节点并展开局部关系 |
+| [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html?v=9282f429) | 默认显示全图，可搜索节点并展开局部关系 |
 | [概念表](https://g1191694450-alt.github.io/Knowledge-base/concept-table.html) | 浏览专题观念与术语 |
 | [知识元索引](https://g1191694450-alt.github.io/Knowledge-base/knowledge/index.html) | 查询人物、作品及其他知识元 |
 | [层级总览](https://g1191694450-alt.github.io/Knowledge-base/knowledge/hierarchy/) | 按类别浏览专题知识元 |
@@ -40,7 +40,7 @@
 
 ### 核验
 
-- **规模核对**。以在线图谱的节点和关系数据为准，可与知识元索引相互核对。 [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html)
+- **规模核对**。以在线图谱的节点和关系数据为准，可与知识元索引相互核对。 [知识图谱](https://g1191694450-alt.github.io/Knowledge-base/knowledge-graph.html?v=9282f429)
 - **出处复核**。根据知识元卡片及证据记录中的章节、行号，定位第 12 章转写文本。 [证据目录](03-knowledge/evidence) · [第 12 章转写](02-sources/2015-margolin-world-design-history/full-ch12.md)
 - **关系核对**。可对照知识元 ID 与图谱关系的起点、终点和谓词，核查图上连线所表达的关系。 [知识库图谱数据](03-knowledge/graph.json)
 
